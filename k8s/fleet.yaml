@@ -1,0 +1,79 @@
+# The same router and replicas as compose.yaml, run by Kubernetes.
+
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: replica}
+spec:
+  replicas: 3
+  selector: {matchLabels: {app: replica}}
+  strategy:
+    # During a release, start the new replica before stopping an old one.
+    rollingUpdate: {maxSurge: 1, maxUnavailable: 0}
+  template:
+    metadata: {labels: {app: replica}}
+    spec:
+      # Our replica needs about a second to drain. After ten, Kubernetes kills it.
+      terminationGracePeriodSeconds: 10
+      containers:
+        - name: replica
+          image: fleet-replica:1
+          imagePullPolicy: IfNotPresent # the image is loaded by hand, not downloaded
+          ports: [{containerPort: 8000}]
+          readinessProbe: # "can it take work?" If not, take it out of the service.
+            httpGet: {path: /readyz, port: 8000}
+            periodSeconds: 1
+          livenessProbe: # "is it stuck?" If so, restart it. Slower on purpose.
+            httpGet: {path: /livez, port: 8000}
+            initialDelaySeconds: 10
+            periodSeconds: 5
+            timeoutSeconds: 2
+          resources:
+            # What to reserve when choosing a machine. There is no CPU limit, because
+            # Kubernetes enforces one by pausing the process, and that shows up in p99.
+            requests: {cpu: 500m, memory: 256Mi}
+            limits: {memory: 512Mi}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: replica}
+spec:
+  # "None" makes the name return the address of every ready replica. A normal service would
+  # return one address and choose a replica itself, hiding them from our router.
+  clusterIP: None
+  selector: {app: replica}
+  ports: [{port: 8000}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: router}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: router}}
+  template:
+    metadata: {labels: {app: router}}
+    spec:
+      containers:
+        - name: router
+          image: fleet-router:1
+          imagePullPolicy: IfNotPresent
+          env: [{name: REPLICAS, value: "replica:8000"}]
+          ports: [{containerPort: 8080}]
+          readinessProbe:
+            httpGet: {path: /readyz, port: 8080}
+            periodSeconds: 1
+          livenessProbe:
+            httpGet: {path: /livez, port: 8080}
+            initialDelaySeconds: 10
+            periodSeconds: 5
+            timeoutSeconds: 2
+          resources:
+            requests: {cpu: 250m, memory: 256Mi}
+            limits: {memory: 512Mi}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: router}
+spec:
+  type: NodePort
+  selector: {app: router}
+  ports: [{port: 8080, nodePort: 30080}]

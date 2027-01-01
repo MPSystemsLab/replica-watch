@@ -1,0 +1,27 @@
+{
+  "how": "slow",
+  "where": "local processes",
+  "replicas": 3,
+  "rate": 90,
+  "hurt_at_s": 8,
+  "replicas_in_use": {
+    "run 1": [
+      [
+        0.05,
+        3
+      ]
+    ],
+    "run 2": [
+      [
+        0.05,
+        3
+      ]
+    ],
+    "run 3": [
+      [
+        0.05,
+        3
+      ]
+    ]
+  }
+}

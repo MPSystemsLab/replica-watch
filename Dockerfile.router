@@ -1,0 +1,16 @@
+# Built in two stages: the first has Maven and a compiler, the second only runs Java.
+FROM maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e AS build
+WORKDIR /app
+# Libraries change less often than our code, so fetch them first and let Docker reuse this step.
+COPY router/pom.xml ./
+RUN mvn -q -B dependency:go-offline
+COPY router/src ./src
+RUN mvn -q -B package
+
+FROM eclipse-temurin:21.0.13_9-jre-noble@sha256:b4f9d2a0bc273417cf5219b7b832bbf0493ed500b7b57d5001d9f83374659060
+WORKDIR /app
+COPY --from=build /app/target/router.jar ./
+USER 1000
+EXPOSE 8080
+ENV HOST=0.0.0.0
+CMD ["java", "-jar", "router.jar"]

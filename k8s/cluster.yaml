@@ -1,0 +1,9 @@
+# A one-node Kubernetes cluster inside Docker:  kind create cluster --config k8s/cluster.yaml
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: fleet
+nodes:
+  - role: control-plane
+    extraPortMappings:
+      # http://127.0.0.1:8088 on this computer leads to the router
+      - {hostPort: 8088, containerPort: 30080, listenAddress: 127.0.0.1}

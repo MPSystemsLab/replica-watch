@@ -1,0 +1,1189 @@
+round,setup,phase,scheduled_s,sent_s,outcome,first_token_s,tokens,tokens_per_s,ended_s
+1,limited line,overload,0.032,0.033,answered,0.087,64,42.22,1.58
+1,limited line,overload,0.45,0.451,answered,0.138,64,39.61,1.729
+1,limited line,overload,0.771,0.771,answered,0.122,64,36.79,1.835
+1,limited line,overload,0.836,0.836,answered,0.152,64,38.16,1.804
+1,limited line,overload,0.988,0.989,answered,0.764,64,36.51,2.491
+1,limited line,overload,1.121,1.122,answered,1.235,64,38.23,2.884
+1,limited line,overload,1.355,1.356,answered,1.388,64,38.38,3.03
+1,limited line,overload,1.7,1.701,answered,1.151,64,40.22,2.718
+1,limited line,overload,1.722,1.723,answered,1.886,64,36.9,3.594
+1,limited line,overload,1.729,1.729,refused,,0,,0.005
+1,limited line,overload,2.13,2.13,refused,,0,,0.005
+1,limited line,overload,2.256,2.257,answered,1.898,64,35.76,3.66
+1,limited line,overload,2.575,2.576,refused,,0,,0.009
+1,limited line,overload,2.576,2.577,refused,,0,,0.01
+1,limited line,overload,2.707,2.707,answered,1.853,64,35.55,3.626
+1,limited line,overload,2.991,2.991,answered,1.68,64,37.09,3.379
+1,limited line,overload,3.049,3.049,refused,,0,,0.007
+1,limited line,overload,3.694,3.695,answered,1.768,64,35.74,3.531
+1,limited line,overload,4.209,4.21,answered,1.906,64,38.4,3.547
+1,limited line,overload,4.216,4.217,refused,,0,,0.007
+1,limited line,overload,4.222,4.223,refused,,0,,0.006
+1,limited line,overload,4.395,4.396,answered,2.076,64,37.68,3.75
+1,limited line,overload,5.017,5.018,answered,1.584,64,39.82,3.166
+1,limited line,overload,5.124,5.124,refused,,0,,0.006
+1,limited line,overload,5.178,5.178,refused,,0,,0.006
+1,limited line,overload,5.3,5.301,refused,,0,,0.005
+1,limited line,overload,5.306,5.307,refused,,0,,0.005
+1,limited line,overload,5.362,5.363,answered,1.988,64,36.85,3.699
+1,limited line,overload,5.49,5.491,refused,,0,,0.007
+1,limited line,overload,5.642,5.643,refused,,0,,0.006
+1,limited line,overload,5.701,5.702,refused,,0,,0.005
+1,limited line,overload,5.76,5.762,refused,,0,,0.008
+1,limited line,overload,5.815,5.815,refused,,0,,0.006
+1,limited line,overload,5.951,5.952,answered,1.978,64,37.13,3.675
+1,limited line,overload,6.027,6.028,refused,,0,,0.007
+1,limited line,overload,6.032,6.032,refused,,0,,0.007
+1,limited line,overload,6.436,6.437,answered,1.9,64,36.67,3.619
+1,limited line,overload,6.617,6.617,answered,1.83,64,37.68,3.503
+1,limited line,overload,6.845,6.846,refused,,0,,0.007
+1,limited line,overload,6.891,6.892,refused,,0,,0.006
+1,limited line,overload,7.979,7.981,answered,1.227,64,35.73,2.991
+1,limited line,overload,8.416,8.417,answered,1.402,64,36.53,3.127
+1,limited line,overload,8.445,8.445,answered,1.787,64,36.59,3.509
+1,limited line,overload,8.535,8.535,answered,1.813,64,37.9,3.475
+1,limited line,overload,8.819,8.82,refused,,0,,0.007
+1,limited line,overload,9.095,9.095,answered,2.038,64,35.56,3.81
+1,limited line,overload,9.707,9.708,answered,2.032,64,36.74,3.747
+1,limited line,overload,9.829,9.83,refused,,0,,0.008
+1,limited line,overload,10.223,10.225,answered,1.908,64,36.0,3.659
+1,limited line,overload,10.47,10.47,answered,1.778,64,37.56,3.456
+1,limited line,overload,10.55,10.55,refused,,0,,0.007
+1,limited line,overload,10.747,10.747,refused,,0,,0.006
+1,limited line,overload,11.222,11.223,answered,1.82,64,33.19,3.719
+1,limited line,overload,11.639,11.639,answered,2.016,64,34.19,3.859
+1,limited line,overload,11.795,11.795,refused,,0,,0.009
+1,limited line,overload,11.993,11.993,answered,2.082,64,35.26,3.869
+1,limited line,overload,12.0,12.001,refused,,0,,0.008
+1,limited line,overload,12.062,12.064,answered,2.124,64,36.81,3.837
+1,limited line,overload,12.417,12.418,refused,,0,,0.007
+1,limited line,overload,12.536,12.537,refused,,0,,0.008
+1,limited line,overload,12.578,12.579,refused,,0,,0.007
+1,limited line,overload,12.755,12.755,refused,,0,,0.006
+1,limited line,overload,13.025,13.025,answered,2.058,64,37.31,3.747
+1,limited line,overload,13.274,13.275,refused,,0,,0.007
+1,limited line,overload,13.378,13.379,refused,,0,,0.007
+1,limited line,overload,13.507,13.508,answered,2.138,64,37.41,3.823
+1,limited line,overload,13.665,13.666,refused,,0,,0.007
+1,limited line,overload,14.0,14.0,answered,2.016,64,37.59,3.693
+1,limited line,overload,14.163,14.164,answered,1.989,64,40.02,3.564
+1,limited line,overload,14.274,14.275,refused,,0,,0.008
+1,limited line,overload,14.424,14.424,refused,,0,,0.007
+1,limited line,overload,14.43,14.431,refused,,0,,0.007
+1,limited line,overload,14.44,14.441,refused,,0,,0.006
+1,limited line,overload,14.71,14.712,refused,,0,,0.006
+1,limited line,overload,15.618,15.619,answered,1.284,64,38.22,2.934
+1,limited line,overload,15.818,15.819,answered,1.665,64,39.53,3.259
+1,limited line,overload,15.929,15.93,answered,1.897,64,38.97,3.514
+1,limited line,overload,15.971,15.971,answered,1.962,64,40.69,3.511
+1,limited line,overload,16.126,16.126,refused,,0,,0.006
+1,limited line,overload,17.019,17.02,answered,1.658,64,38.92,3.278
+1,limited line,overload,17.347,17.347,answered,1.889,64,39.39,3.489
+1,limited line,overload,17.519,17.52,refused,,0,,0.008
+1,limited line,overload,17.956,17.956,answered,1.628,64,38.51,3.265
+1,limited line,overload,18.015,18.016,answered,1.686,64,40.55,3.24
+1,limited line,overload,18.175,18.176,refused,,0,,0.007
+1,limited line,overload,18.852,18.853,answered,1.58,64,38.66,3.211
+1,limited line,overload,19.044,19.045,refused,,0,,0.007
+1,limited line,overload,19.18,19.181,answered,1.831,64,39.41,3.43
+1,limited line,overload,19.25,19.251,refused,,0,,0.008
+1,limited line,overload,19.427,19.427,refused,,0,,0.007
+1,limited line,overload,20.126,20.127,answered,1.229,64,38.85,2.851
+1,limited line,overload,20.128,20.128,answered,1.337,64,40.66,2.887
+1,limited line,overload,20.468,20.468,answered,1.727,64,36.86,3.437
+1,limited line,overload,20.85,20.851,answered,1.914,64,37.72,3.585
+1,limited line,overload,21.332,21.333,answered,1.786,64,37.12,3.484
+1,limited line,overload,21.632,21.633,answered,1.602,64,38.91,3.221
+1,limited line,overload,22.0,22.001,refused,,0,,0.007
+1,limited line,overload,22.163,22.163,answered,1.877,64,36.8,3.589
+1,limited line,overload,22.346,22.347,refused,,0,,0.007
+1,limited line,overload,22.469,22.47,refused,,0,,0.007
+1,limited line,overload,22.482,22.483,refused,,0,,0.007
+1,limited line,overload,22.936,22.936,answered,1.659,64,36.19,3.4
+1,limited line,overload,23.123,23.124,answered,1.878,64,36.83,3.589
+1,limited line,overload,23.173,23.173,answered,1.949,64,38.76,3.575
+1,limited line,overload,23.329,23.329,refused,,0,,0.008
+1,limited line,overload,23.476,23.477,refused,,0,,0.007
+1,limited line,overload,23.574,23.576,refused,,0,,0.008
+1,limited line,overload,23.669,23.67,refused,,0,,0.007
+1,limited line,overload,23.84,23.841,refused,,0,,0.006
+1,limited line,overload,24.058,24.058,answered,1.832,64,37.45,3.515
+1,limited line,overload,24.268,24.268,refused,,0,,0.006
+1,limited line,overload,24.404,24.405,refused,,0,,0.006
+1,limited line,overload,24.411,24.411,refused,,0,,0.006
+1,limited line,overload,24.469,24.47,answered,2.03,64,39.12,3.641
+1,limited line,overload,24.512,24.513,refused,,0,,0.006
+1,limited line,overload,24.707,24.708,refused,,0,,0.007
+1,limited line,overload,25.146,25.146,answered,1.718,64,38.69,3.347
+1,limited line,overload,25.502,25.502,answered,1.47,64,40.44,3.028
+1,limited line,overload,25.856,25.857,answered,1.851,64,37.41,3.536
+1,limited line,overload,26.233,26.233,refused,,0,,0.006
+1,limited line,overload,26.298,26.299,refused,,0,,0.007
+1,limited line,overload,26.708,26.709,answered,1.564,64,37.76,3.233
+1,limited line,overload,26.956,26.957,answered,1.67,64,36.99,3.373
+1,limited line,overload,26.976,26.976,answered,1.8,64,40.01,3.376
+1,limited line,overload,26.979,26.981,refused,,0,,0.009
+1,limited line,overload,26.983,26.983,refused,,0,,0.008
+1,limited line,overload,27.296,27.296,refused,,0,,0.007
+1,limited line,overload,27.36,27.36,refused,,0,,0.006
+1,limited line,overload,27.385,27.386,refused,,0,,0.005
+1,limited line,overload,27.603,27.603,answered,1.923,64,38.67,3.553
+1,limited line,overload,27.697,27.698,refused,,0,,0.006
+1,limited line,overload,27.713,27.714,refused,,0,,0.006
+1,limited line,overload,27.752,27.752,refused,,0,,0.005
+1,limited line,overload,27.918,27.918,refused,,0,,0.006
+1,limited line,overload,27.959,27.96,refused,,0,,0.006
+1,limited line,overload,28.03,28.03,refused,,0,,0.006
+1,limited line,overload,28.306,28.307,answered,1.808,64,40.13,3.379
+1,limited line,overload,28.441,28.442,refused,,0,,0.008
+1,limited line,overload,28.527,28.529,answered,1.922,64,39.14,3.532
+1,limited line,overload,28.67,28.671,answered,1.882,64,40.73,3.43
+1,limited line,overload,28.675,28.676,refused,,0,,0.006
+1,limited line,overload,28.784,28.785,refused,,0,,0.007
+1,limited line,overload,28.905,28.906,refused,,0,,0.006
+1,limited line,overload,28.952,28.952,refused,,0,,0.005
+1,limited line,overload,28.977,28.978,refused,,0,,0.006
+1,limited line,overload,29.489,29.489,answered,1.806,64,38.88,3.427
+1,limited line,overload,29.647,29.647,refused,,0,,0.007
+1,limited line,overload,29.699,29.7,refused,,0,,0.007
+1,limited line,overload,29.906,29.907,refused,,0,,0.006
+1,limited line,overload,30.283,30.285,answered,1.556,64,38.76,3.182
+1,limited line,overload,30.288,30.289,refused,,0,,0.006
+1,limited line,overload,30.292,30.293,refused,,0,,0.005
+1,limited line,overload,30.327,30.328,answered,1.87,64,38.18,3.521
+1,limited line,overload,30.609,30.611,answered,1.697,64,39.97,3.273
+1,limited line,overload,30.648,30.649,refused,,0,,0.007
+1,limited line,overload,30.919,30.919,refused,,0,,0.006
+1,limited line,overload,31.171,31.172,answered,1.897,64,37.62,3.572
+1,limited line,overload,31.346,31.347,refused,,0,,0.008
+1,limited line,overload,31.401,31.402,refused,,0,,0.006
+1,limited line,overload,32.226,32.227,answered,1.404,64,38.16,3.056
+1,limited line,overload,32.582,32.582,answered,1.436,64,38.61,3.068
+1,limited line,overload,32.743,32.744,answered,1.39,64,40.55,2.944
+1,limited line,overload,32.799,32.8,refused,,0,,0.007
+1,limited line,overload,33.032,33.032,answered,1.846,64,38.99,3.463
+1,limited line,overload,33.143,33.145,refused,,0,,0.007
+1,limited line,overload,33.334,33.334,refused,,0,,0.007
+1,limited line,overload,33.42,33.421,refused,,0,,0.006
+1,limited line,overload,33.641,33.642,answered,1.798,64,39.18,3.406
+1,limited line,overload,33.655,33.656,refused,,0,,0.007
+1,limited line,overload,33.734,33.734,refused,,0,,0.008
+1,limited line,overload,34.498,34.498,answered,1.292,64,38.66,2.922
+1,limited line,overload,34.961,34.961,answered,0.928,64,40.15,2.498
+1,limited line,overload,35.042,35.044,answered,1.609,64,36.4,3.34
+1,limited line,overload,35.477,35.478,answered,1.733,64,36.43,3.463
+1,limited line,overload,35.559,35.56,refused,,0,,0.007
+1,limited line,overload,36.182,36.183,answered,1.4,64,36.18,3.142
+1,limited line,overload,36.485,36.486,answered,1.218,64,38.0,2.877
+1,limited line,overload,36.604,36.607,answered,1.912,64,36.94,3.618
+1,limited line,overload,36.669,36.67,refused,,0,,0.011
+1,limited line,overload,36.671,36.671,refused,,0,,0.01
+1,limited line,overload,37.14,37.14,answered,1.962,64,38.0,3.62
+1,limited line,overload,37.148,37.149,refused,,0,,0.005
+1,limited line,overload,37.529,37.529,answered,1.965,64,37.96,3.626
+1,limited line,overload,38.256,38.257,answered,1.348,64,39.75,2.933
+1,limited line,overload,38.444,38.445,answered,1.915,64,38.24,3.564
+1,limited line,overload,38.486,38.486,refused,,0,,0.007
+1,limited line,overload,38.936,38.937,answered,2.003,64,39.53,3.597
+1,limited line,overload,39.745,39.746,answered,1.548,64,38.7,3.176
+1,limited line,overload,40.015,40.016,answered,1.389,64,40.5,2.945
+1,limited line,overload,40.173,40.174,refused,,0,,0.007
+1,limited line,overload,40.279,40.279,answered,1.858,64,37.93,3.52
+1,limited line,overload,40.373,40.375,refused,,0,,0.007
+1,limited line,overload,40.425,40.425,refused,,0,,0.005
+1,limited line,overload,40.674,40.675,refused,,0,,0.006
+1,limited line,overload,40.8,40.8,answered,1.902,64,37.99,3.561
+1,limited line,overload,40.848,40.848,refused,,0,,0.006
+1,limited line,overload,40.872,40.874,refused,,0,,0.006
+1,limited line,overload,41.116,41.116,refused,,0,,0.007
+1,limited line,overload,41.194,41.194,answered,1.877,64,37.64,3.551
+1,limited line,overload,41.348,41.349,answered,1.84,64,39.52,3.435
+1,limited line,overload,41.435,41.436,refused,,0,,0.008
+1,limited line,overload,41.892,41.892,refused,,0,,0.005
+1,limited line,overload,42.403,42.405,answered,1.547,64,37.98,3.207
+1,limited line,overload,42.407,42.407,refused,,0,,0.007
+1,limited line,overload,42.456,42.457,refused,,0,,0.007
+1,limited line,overload,42.545,42.545,answered,1.977,64,39.07,3.59
+1,limited line,overload,43.511,43.511,answered,1.38,64,38.7,3.008
+1,limited line,overload,43.85,43.85,answered,1.152,64,40.6,2.704
+1,limited line,overload,43.942,43.942,answered,1.796,64,38.37,3.438
+1,limited line,overload,43.995,43.996,refused,,0,,0.007
+1,limited line,overload,44.244,44.245,refused,,0,,0.007
+1,limited line,overload,44.649,44.649,answered,1.66,64,38.85,3.282
+1,limited line,overload,45.247,45.247,answered,1.403,64,37.66,3.076
+1,limited line,overload,45.34,45.34,answered,1.44,64,39.89,3.02
+1,limited line,overload,45.816,45.817,answered,1.715,64,35.69,3.481
+1,limited line,overload,46.074,46.075,refused,,0,,0.006
+1,limited line,overload,46.221,46.223,answered,1.883,64,36.2,3.624
+1,limited line,overload,47.162,47.163,answered,1.305,64,35.6,3.075
+1,limited line,overload,47.222,47.223,answered,1.379,64,37.73,3.05
+1,limited line,overload,47.509,47.51,answered,1.924,64,37.46,3.606
+1,limited line,overload,47.529,47.531,refused,,0,,0.007
+1,limited line,overload,47.57,47.572,refused,,0,,0.007
+1,limited line,overload,48.107,48.108,answered,1.919,64,38.29,3.564
+1,limited line,overload,48.161,48.161,refused,,0,,0.007
+1,limited line,overload,48.477,48.478,answered,1.918,64,37.79,3.586
+1,limited line,overload,48.681,48.681,answered,1.83,64,39.66,3.419
+1,limited line,overload,49.09,49.091,refused,,0,,0.008
+1,limited line,overload,49.192,49.193,refused,,0,,0.006
+1,limited line,overload,49.284,49.285,refused,,0,,0.006
+1,limited line,overload,49.36,49.361,answered,1.91,64,38.45,3.548
+1,limited line,overload,49.809,49.81,refused,,0,,0.006
+1,limited line,overload,50.015,50.017,answered,1.837,64,39.8,3.42
+1,limited line,overload,50.701,50.702,answered,1.504,64,38.8,3.128
+1,limited line,overload,51.186,51.187,answered,1.117,64,40.38,2.678
+1,limited line,overload,51.218,51.219,answered,1.827,64,39.3,3.431
+1,limited line,overload,51.396,51.397,refused,,0,,0.007
+1,limited line,overload,51.421,51.421,refused,,0,,0.006
+1,limited line,overload,51.43,51.431,refused,,0,,0.006
+1,limited line,overload,51.447,51.448,refused,,0,,0.006
+1,limited line,overload,51.894,51.894,answered,1.736,64,40.0,3.312
+1,limited line,overload,52.238,52.239,answered,1.727,64,38.86,3.349
+1,limited line,overload,52.63,52.631,answered,1.435,64,40.35,2.997
+1,limited line,overload,52.723,52.723,refused,,0,,0.007
+1,limited line,overload,52.935,52.936,answered,1.88,64,38.22,3.529
+1,limited line,overload,53.274,53.274,refused,,0,,0.007
+1,limited line,overload,53.379,53.38,refused,,0,,0.006
+1,limited line,overload,53.567,53.568,answered,1.807,64,38.85,3.429
+1,limited line,overload,53.623,53.624,refused,,0,,0.008
+1,limited line,overload,53.642,53.643,refused,,0,,0.006
+1,limited line,overload,53.711,53.712,refused,,0,,0.006
+1,limited line,overload,54.203,54.205,answered,1.524,64,35.69,3.29
+1,limited line,overload,54.388,54.388,answered,1.444,64,37.12,3.142
+1,limited line,overload,54.964,54.964,answered,1.639,64,35.95,3.392
+1,limited line,overload,55.1,55.1,refused,,0,,0.006
+1,limited line,overload,55.172,55.172,refused,,0,,0.006
+1,limited line,overload,55.516,55.516,answered,1.719,64,37.63,3.393
+1,limited line,overload,55.906,55.907,answered,1.75,64,38.38,3.392
+1,limited line,overload,55.909,55.91,answered,1.858,64,40.2,3.425
+1,limited line,overload,56.156,56.157,refused,,0,,0.008
+1,limited line,overload,56.177,56.178,refused,,0,,0.007
+1,limited line,overload,56.204,56.206,refused,,0,,0.008
+1,limited line,overload,56.685,56.686,answered,1.808,64,37.28,3.499
+1,limited line,overload,56.694,56.694,refused,,0,,0.007
+1,limited line,overload,56.755,56.756,refused,,0,,0.007
+1,limited line,overload,57.741,57.742,answered,1.342,64,38.66,2.972
+1,limited line,overload,57.862,57.863,answered,1.6,64,37.95,3.26
+1,limited line,overload,57.89,57.89,answered,1.679,64,39.59,3.272
+1,limited line,overload,57.93,57.931,refused,,0,,0.006
+1,limited line,overload,57.992,57.993,refused,,0,,0.006
+1,limited line,overload,58.295,58.295,refused,,0,,0.006
+1,limited line,overload,58.319,58.319,refused,,0,,0.006
+1,limited line,overload,58.856,58.858,answered,1.462,64,37.32,3.151
+1,limited line,overload,58.961,58.962,answered,1.946,64,38.88,3.567
+1,limited line,overload,59.742,59.743,answered,1.523,64,37.83,3.189
+1,limited line,normal again,60.696,60.697,answered,0.696,64,40.34,2.258
+1,limited line,normal again,61.281,61.282,answered,0.853,64,38.25,2.501
+1,limited line,normal again,62.577,62.578,answered,0.136,64,42.21,1.629
+1,limited line,normal again,62.788,62.789,answered,0.276,64,47.63,1.599
+1,limited line,normal again,64.9,64.907,answered,0.117,64,25.09,2.628
+1,limited line,normal again,64.98,64.982,answered,0.254,64,27.02,2.585
+1,limited line,normal again,65.002,65.003,answered,0.232,64,27.03,2.564
+1,limited line,normal again,73.102,73.109,answered,0.111,64,31.87,2.088
+1,limited line,normal again,73.803,73.804,answered,0.146,64,37.44,1.83
+1,limited line,normal again,75.618,75.619,answered,0.085,64,63.43,1.078
+1,limited line,normal again,76.814,76.814,answered,0.095,64,45.97,1.466
+1,limited line,normal again,77.565,77.566,answered,0.143,64,44.4,1.562
+1,limited line,normal again,77.695,77.696,answered,0.114,64,47.2,1.449
+1,limited line,normal again,82.588,82.592,answered,0.108,64,57.36,1.207
+1,limited line,normal again,89.589,89.594,answered,0.106,64,63.36,1.1
+1,limited line,normal again,96.588,96.593,answered,0.085,64,45.14,1.482
+1,limited line,normal again,96.824,96.825,answered,0.128,64,47.43,1.457
+1,limited line,normal again,97.309,97.309,answered,0.114,64,53.14,1.3
+1,limited line,normal again,99.233,99.234,answered,0.096,64,62.36,1.107
+1,limited line,normal again,107.052,107.054,answered,0.1,64,55.93,1.227
+1,limited line,normal again,108.618,108.618,answered,0.106,64,57.18,1.208
+1,limited line,normal again,110.949,110.951,answered,0.09,64,62.62,1.097
+1,limited line,normal again,113.117,113.12,answered,0.118,64,48.55,1.417
+1,limited line,normal again,113.717,113.718,answered,0.155,64,56.61,1.268
+1,limited line,normal again,115.277,115.278,answered,0.129,64,56.09,1.253
+1,limited line,normal again,116.011,116.012,answered,0.113,64,40.78,1.658
+1,limited line,normal again,116.577,116.577,answered,0.1,64,28.08,2.344
+1,limited line,normal again,116.747,116.747,answered,0.13,64,28.98,2.304
+1,limited line,normal again,117.406,117.406,answered,0.11,64,33.1,2.014
+1,endless line,overload,0.032,0.032,answered,0.104,64,38.89,1.725
+1,endless line,overload,0.45,0.451,answered,0.14,64,37.47,1.822
+1,endless line,overload,0.771,0.772,answered,0.134,64,38.72,1.761
+1,endless line,overload,0.836,0.836,answered,0.184,64,40.69,1.733
+1,endless line,overload,0.988,0.989,answered,0.895,64,36.59,2.617
+1,endless line,overload,1.121,1.121,answered,1.307,64,36.66,3.026
+1,endless line,overload,1.355,1.356,answered,1.341,64,36.65,3.06
+1,endless line,overload,1.7,1.701,answered,1.142,64,39.12,2.753
+1,endless line,overload,1.722,1.723,answered,2.019,64,36.57,3.742
+1,endless line,overload,1.729,1.729,answered,2.582,64,37.57,4.259
+1,endless line,overload,2.13,2.13,answered,2.481,64,38.81,4.105
+1,endless line,overload,2.256,2.257,answered,2.479,64,41.06,4.014
+1,endless line,overload,2.575,2.576,answered,3.551,64,36.33,5.286
+1,endless line,overload,2.576,2.577,answered,3.033,64,38.12,4.686
+1,endless line,overload,2.707,2.707,answered,3.716,64,36.89,5.425
+1,endless line,overload,2.991,2.992,answered,3.577,64,39.29,5.181
+1,endless line,overload,3.049,3.049,answered,4.366,64,36.13,6.11
+1,endless line,overload,3.694,3.695,answered,4.323,64,38.49,5.961
+1,endless line,overload,4.209,4.21,answered,4.114,64,40.1,5.685
+1,endless line,overload,4.216,4.216,answered,4.239,64,42.78,5.712
+1,endless line,overload,4.222,4.222,answered,5.069,64,38.94,6.688
+1,endless line,overload,4.395,4.395,answered,5.398,64,39.31,7.001
+1,endless line,overload,5.017,5.018,answered,5.062,64,40.73,6.609
+1,endless line,overload,5.124,5.124,answered,5.075,64,43.13,6.536
+1,endless line,overload,5.178,5.179,answered,5.861,64,39.31,7.464
+1,endless line,overload,5.3,5.3,answered,6.227,64,39.39,7.828
+1,endless line,overload,5.306,5.308,answered,6.47,64,37.36,8.156
+1,endless line,overload,5.362,5.363,answered,6.526,64,39.15,8.136
+1,endless line,overload,5.49,5.49,answered,7.272,64,36.48,9.0
+1,endless line,overload,5.642,5.643,answered,7.721,64,38.55,9.356
+1,endless line,overload,5.701,5.703,answered,7.922,64,38.82,9.545
+1,endless line,overload,5.76,5.76,answered,8.011,64,41.51,9.53
+1,endless line,overload,5.815,5.817,answered,8.813,64,33.54,10.692
+1,endless line,overload,5.951,5.952,answered,9.188,64,33.13,11.09
+1,endless line,overload,6.027,6.028,answered,9.472,64,35.17,11.264
+1,endless line,overload,6.032,6.033,answered,9.607,64,37.36,11.294
+1,endless line,overload,6.436,6.438,answered,10.238,64,35.8,11.999
+1,endless line,overload,6.617,6.617,answered,10.571,64,33.39,12.459
+1,endless line,overload,6.845,6.846,answered,10.632,64,33.66,12.504
+1,endless line,overload,6.891,6.892,answered,10.718,64,35.47,12.495
+1,endless line,overload,7.979,7.98,answered,10.625,64,32.78,12.547
+1,endless line,overload,8.416,8.417,answered,10.822,64,34.82,12.631
+1,endless line,overload,8.445,8.446,answered,11.068,64,34.61,12.889
+1,endless line,overload,8.535,8.535,answered,11.123,64,36.73,12.838
+1,endless line,overload,8.819,8.819,answered,11.85,64,35.2,13.641
+1,endless line,overload,9.095,9.096,answered,12.126,64,36.0,13.877
+1,endless line,overload,9.707,9.708,answered,11.838,64,37.86,13.503
+1,endless line,overload,9.829,9.83,answered,11.899,64,41.55,13.416
+1,endless line,overload,10.223,10.223,answered,12.377,64,38.18,14.027
+1,endless line,overload,10.47,10.471,answered,12.637,64,36.97,14.342
+1,endless line,overload,10.55,10.55,answered,12.822,64,36.57,14.545
+1,endless line,overload,10.747,10.748,answered,12.765,64,38.89,14.385
+1,endless line,overload,11.222,11.223,answered,13.17,64,36.15,14.914
+1,endless line,overload,11.639,11.639,answered,13.348,64,38.15,15.0
+1,endless line,overload,11.795,11.797,answered,13.463,64,39.02,15.078
+1,endless line,overload,11.993,11.994,answered,13.422,64,42.08,14.92
+1,endless line,overload,12.0,12.001,answered,14.262,64,38.27,15.909
+1,endless line,overload,12.062,12.063,answered,14.707,64,37.91,16.37
+1,endless line,overload,12.417,12.418,answered,14.63,64,38.06,16.286
+1,endless line,overload,12.536,12.536,answered,14.655,64,40.63,16.206
+1,endless line,overload,12.578,12.579,answered,15.474,64,37.77,17.142
+1,endless line,overload,12.755,12.756,answered,15.841,64,38.44,17.481
+1,endless line,overload,13.025,13.026,answered,15.849,64,39.45,17.447
+1,endless line,overload,13.274,13.274,answered,15.719,64,41.62,17.233
+1,endless line,overload,13.378,13.379,answered,16.484,64,38.45,18.123
+1,endless line,overload,13.507,13.507,answered,16.862,64,37.47,18.544
+1,endless line,overload,13.665,13.665,answered,16.969,64,37.51,18.649
+1,endless line,overload,14.0,14.0,answered,16.774,64,39.98,18.351
+1,endless line,overload,14.163,14.164,answered,17.502,64,35.63,19.271
+1,endless line,overload,14.274,14.275,answered,17.931,64,35.72,19.696
+1,endless line,overload,14.424,14.425,answered,18.138,64,38.19,19.788
+1,endless line,overload,14.43,14.431,answered,18.27,64,40.73,19.817
+1,endless line,overload,14.44,14.441,answered,19.138,64,36.15,20.881
+1,endless line,overload,14.71,14.711,answered,19.394,64,35.45,21.172
+1,endless line,overload,15.618,15.62,answered,18.743,64,35.64,20.511
+1,endless line,overload,15.818,15.818,answered,18.68,64,37.65,20.354
+1,endless line,overload,15.929,15.93,answered,19.531,64,32.48,21.471
+1,endless line,overload,15.971,15.972,answered,20.056,64,32.99,21.966
+1,endless line,overload,16.126,16.126,answered,20.18,64,32.95,22.093
+1,endless line,overload,17.019,17.02,answered,19.439,64,34.92,21.244
+1,endless line,overload,17.347,17.347,answered,20.208,64,33.88,22.069
+1,endless line,overload,17.519,17.52,answered,20.582,64,28.62,22.784
+1,endless line,overload,17.956,17.957,answered,20.446,64,29.14,22.608
+1,endless line,overload,18.015,18.016,answered,20.551,64,30.86,22.593
+1,endless line,overload,18.175,18.176,answered,21.435,64,29.2,23.593
+1,endless line,overload,18.852,18.853,answered,21.6,64,34.28,23.439
+1,endless line,overload,19.044,19.045,answered,21.717,64,35.25,23.505
+1,endless line,overload,19.18,19.181,answered,21.734,64,37.63,23.408
+1,endless line,overload,19.25,19.25,answered,22.661,64,37.28,24.351
+1,endless line,overload,19.427,19.427,answered,23.014,64,37.32,24.703
+1,endless line,overload,20.126,20.127,answered,22.583,64,38.09,24.237
+1,endless line,overload,20.128,20.128,answered,22.714,64,40.49,24.27
+1,endless line,overload,20.468,20.469,answered,23.294,64,39.16,24.903
+1,endless line,overload,20.85,20.85,answered,23.409,64,38.6,25.042
+1,endless line,overload,21.332,21.333,answered,23.183,64,38.49,24.82
+1,endless line,overload,21.632,21.633,answered,23.025,64,41.15,24.556
+1,endless line,overload,22.0,22.001,answered,23.501,64,36.6,25.223
+1,endless line,overload,22.163,22.165,answered,23.882,64,35.04,25.681
+1,endless line,overload,22.346,22.347,answered,23.992,64,33.98,25.847
+1,endless line,overload,22.469,22.471,answered,24.003,64,35.81,25.763
+1,endless line,overload,22.482,22.483,answered,24.915,64,31.96,26.887
+1,endless line,overload,22.936,22.936,answered,25.139,64,34.85,26.948
+1,endless line,overload,23.123,23.124,answered,25.275,64,35.83,27.034
+1,endless line,overload,23.173,23.173,answered,25.378,64,35.05,27.175
+1,endless line,overload,23.329,23.329,answered,26.177,64,33.5,28.058
+1,endless line,overload,23.476,23.478,answered,26.567,64,33.78,28.433
+1,endless line,overload,23.574,23.575,answered,26.905,64,36.45,28.634
+1,endless line,overload,23.669,23.67,answered,26.947,64,38.65,28.577
+1,endless line,overload,23.84,23.841,answered,27.683,64,36.28,29.42
+1,endless line,overload,24.058,24.058,answered,28.045,64,35.33,29.828
+1,endless line,overload,24.268,24.27,answered,28.104,64,35.85,29.862
+1,endless line,overload,24.404,24.405,answered,28.116,64,38.27,29.763
+1,endless line,overload,24.411,24.412,answered,29.101,64,34.79,30.912
+1,endless line,overload,24.469,24.469,answered,29.557,64,34.4,31.389
+1,endless line,overload,24.512,24.513,answered,29.815,64,33.31,31.707
+1,endless line,overload,24.707,24.707,answered,29.775,64,35.48,31.551
+1,endless line,overload,25.146,25.148,gave up,,0,,30.003
+1,endless line,overload,25.502,25.502,answered,29.966,64,31.27,31.982
+1,endless line,overload,25.856,25.857,gave up,,0,,30.001
+1,endless line,overload,26.233,26.233,answered,29.901,64,16.92,33.625
+1,endless line,overload,26.298,26.299,gave up,,0,,30.001
+1,endless line,overload,26.708,26.709,answered,29.929,64,15.25,34.06
+1,endless line,overload,26.956,26.957,answered,29.681,64,15.25,33.812
+1,endless line,overload,26.976,26.976,gave up,,0,,30.001
+1,endless line,overload,26.979,26.98,gave up,,0,,30.001
+1,endless line,overload,26.983,26.984,gave up,,0,,30.001
+1,endless line,overload,27.296,27.297,gave up,,0,,30.001
+1,endless line,overload,27.36,27.361,gave up,,0,,30.002
+1,endless line,overload,27.385,27.387,gave up,,0,,30.001
+1,endless line,overload,27.603,27.604,gave up,,0,,30.001
+1,endless line,overload,27.697,27.698,gave up,,0,,30.002
+1,endless line,overload,27.713,27.714,gave up,,0,,30.001
+1,endless line,overload,27.752,27.753,gave up,,0,,30.002
+1,endless line,overload,27.918,27.92,gave up,,0,,30.001
+1,endless line,overload,27.959,27.959,gave up,,0,,30.001
+1,endless line,overload,28.03,28.03,gave up,,0,,30.002
+1,endless line,overload,28.306,28.307,gave up,,0,,30.001
+1,endless line,overload,28.441,28.443,gave up,,0,,30.002
+1,endless line,overload,28.527,28.529,gave up,,0,,30.002
+1,endless line,overload,28.67,28.671,gave up,,0,,30.001
+1,endless line,overload,28.675,28.676,gave up,,0,,30.002
+1,endless line,overload,28.784,28.784,gave up,,0,,30.002
+1,endless line,overload,28.905,28.907,gave up,,0,,30.001
+1,endless line,overload,28.952,28.952,gave up,,0,,30.001
+1,endless line,overload,28.977,28.978,gave up,,0,,30.002
+1,endless line,overload,29.489,29.491,gave up,,0,,30.001
+1,endless line,overload,29.647,29.648,gave up,,0,,30.001
+1,endless line,overload,29.699,29.7,gave up,,0,,30.002
+1,endless line,overload,29.906,29.907,gave up,,0,,30.002
+1,endless line,overload,30.283,30.285,answered,29.913,64,24.78,32.456
+1,endless line,overload,30.288,30.289,gave up,,0,,30.001
+1,endless line,overload,30.292,30.304,gave up,,0,,30.001
+1,endless line,overload,30.327,30.328,gave up,,0,,30.001
+1,endless line,overload,30.609,30.61,gave up,,0,,30.001
+1,endless line,overload,30.648,30.649,gave up,,0,,30.001
+1,endless line,overload,30.919,30.919,gave up,,0,,30.001
+1,endless line,overload,31.171,31.172,gave up,,0,,30.002
+1,endless line,overload,31.346,31.348,answered,29.937,64,28.67,32.134
+1,endless line,overload,31.401,31.402,answered,29.882,64,28.68,32.079
+1,endless line,overload,32.226,32.227,answered,29.196,64,29.09,31.363
+1,endless line,overload,32.582,32.582,gave up,,0,,30.001
+1,endless line,overload,32.743,32.743,gave up,,0,,30.001
+1,endless line,overload,32.799,32.8,gave up,,0,,30.002
+1,endless line,overload,33.032,33.033,gave up,,0,,30.003
+1,endless line,overload,33.143,33.144,gave up,,0,,30.002
+1,endless line,overload,33.334,33.334,gave up,,0,,30.002
+1,endless line,overload,33.42,33.42,gave up,,0,,30.002
+1,endless line,overload,33.641,33.642,answered,29.948,64,31.69,31.937
+1,endless line,overload,33.655,33.656,gave up,,0,,30.001
+1,endless line,overload,33.734,33.734,gave up,,0,,30.001
+1,endless line,overload,34.498,34.499,answered,29.519,64,37.1,31.218
+1,endless line,overload,34.961,34.962,answered,29.056,64,37.09,30.755
+1,endless line,overload,35.042,35.044,answered,29.095,64,38.96,30.713
+1,endless line,overload,35.477,35.478,gave up,,0,,30.001
+1,endless line,overload,35.559,35.56,gave up,,0,,30.001
+1,endless line,overload,36.182,36.183,answered,29.535,64,34.61,31.356
+1,endless line,overload,36.485,36.485,answered,29.532,64,37.45,31.214
+1,endless line,overload,36.604,36.606,answered,29.409,64,37.46,31.092
+1,endless line,overload,36.669,36.67,answered,29.485,64,39.55,31.079
+1,endless line,overload,36.671,36.672,gave up,,0,,30.002
+1,endless line,overload,37.14,37.14,gave up,,0,,30.002
+1,endless line,overload,37.148,37.149,gave up,,0,,30.001
+1,endless line,overload,37.529,37.529,gave up,,0,,30.002
+1,endless line,overload,38.256,38.257,answered,29.44,64,35.62,31.209
+1,endless line,overload,38.444,38.445,answered,29.543,64,38.64,31.174
+1,endless line,overload,38.486,38.487,answered,29.5,64,38.65,31.131
+1,endless line,overload,38.936,38.936,answered,29.199,64,41.55,30.716
+1,endless line,overload,39.745,39.745,answered,29.873,64,36.34,31.607
+1,endless line,overload,40.015,40.016,answered,29.896,64,39.96,31.473
+1,endless line,overload,40.173,40.175,answered,29.737,64,39.97,31.314
+1,endless line,overload,40.279,40.279,answered,29.752,64,40.46,31.31
+1,endless line,overload,40.373,40.374,gave up,,0,,30.001
+1,endless line,overload,40.425,40.425,gave up,,0,,30.002
+1,endless line,overload,40.674,40.675,gave up,,0,,30.001
+1,endless line,overload,40.8,40.801,gave up,,0,,30.001
+1,endless line,overload,40.848,40.848,gave up,,0,,30.001
+1,endless line,overload,40.872,40.873,gave up,,0,,30.001
+1,endless line,overload,41.116,41.116,gave up,,0,,30.001
+1,endless line,overload,41.194,41.195,gave up,,0,,30.001
+1,endless line,overload,41.348,41.35,gave up,,0,,30.002
+1,endless line,overload,41.435,41.436,gave up,,0,,30.002
+1,endless line,overload,41.892,41.892,answered,29.697,64,38.3,31.342
+1,endless line,overload,42.403,42.404,answered,29.416,64,43.83,30.854
+1,endless line,overload,42.407,42.408,answered,29.412,64,43.82,30.85
+1,endless line,overload,42.456,42.457,answered,29.48,64,44.11,30.909
+1,endless line,overload,42.545,42.545,gave up,,0,,30.001
+1,endless line,overload,43.511,43.512,answered,29.856,64,38.52,31.492
+1,endless line,overload,43.85,43.851,answered,29.744,64,43.65,31.188
+1,endless line,overload,43.942,43.942,answered,29.653,64,43.66,31.097
+1,endless line,overload,43.995,43.996,answered,29.739,64,45.16,31.135
+1,endless line,overload,44.244,44.245,gave up,,0,,30.002
+1,endless line,overload,44.649,44.65,gave up,,0,,30.001
+1,endless line,overload,45.247,45.247,answered,29.884,64,35.53,31.658
+1,endless line,overload,45.34,45.341,gave up,,0,,30.001
+1,endless line,overload,45.816,45.817,answered,29.562,64,40.41,31.122
+1,endless line,overload,46.074,46.075,answered,29.436,64,41.02,30.972
+1,endless line,overload,46.221,46.222,answered,29.421,64,40.66,30.972
+1,endless line,overload,47.162,47.163,answered,29.884,64,37.47,31.566
+1,endless line,overload,47.222,47.222,answered,29.97,64,40.36,31.532
+1,endless line,overload,47.509,47.51,answered,29.798,64,40.05,31.372
+1,endless line,overload,47.529,47.529,answered,29.917,64,40.27,31.482
+1,endless line,overload,47.57,47.571,gave up,,0,,30.002
+1,endless line,overload,48.107,48.108,gave up,,0,,30.002
+1,endless line,overload,48.161,48.162,gave up,,0,,30.002
+1,endless line,overload,48.477,48.478,gave up,,0,,30.001
+1,endless line,overload,48.681,48.681,gave up,,0,,30.001
+1,endless line,overload,49.09,49.09,answered,29.791,64,37.08,31.491
+1,endless line,overload,49.192,49.192,answered,29.818,64,39.47,31.415
+1,endless line,overload,49.284,49.285,answered,29.862,64,39.85,31.444
+1,endless line,overload,49.36,49.361,answered,29.926,64,38.66,31.556
+1,endless line,overload,49.809,49.811,gave up,,0,,30.001
+1,endless line,overload,50.015,50.016,gave up,,0,,30.002
+1,endless line,overload,50.701,50.702,gave up,,0,,30.002
+1,endless line,overload,51.186,51.187,answered,29.731,64,37.86,31.396
+1,endless line,overload,51.218,51.22,answered,29.7,64,37.87,31.364
+1,endless line,overload,51.396,51.398,answered,29.662,64,40.87,31.204
+1,endless line,overload,51.421,51.422,answered,29.751,64,38.1,31.405
+1,endless line,overload,51.43,51.43,gave up,,0,,30.002
+1,endless line,overload,51.447,51.447,gave up,,0,,30.001
+1,endless line,overload,51.894,51.894,gave up,,0,,30.002
+1,endless line,overload,52.238,52.239,gave up,,0,,30.002
+1,endless line,overload,52.63,52.631,gave up,,0,,30.001
+1,endless line,overload,52.723,52.723,gave up,,0,,30.001
+1,endless line,overload,52.935,52.936,gave up,,0,,30.002
+1,endless line,overload,53.274,53.275,answered,29.895,64,32.62,31.828
+1,endless line,overload,53.379,53.379,answered,29.792,64,32.6,31.725
+1,endless line,overload,53.567,53.568,answered,29.878,64,37.42,31.562
+1,endless line,overload,53.623,53.624,answered,29.822,64,37.43,31.506
+1,endless line,overload,53.642,53.643,gave up,,0,,30.001
+1,endless line,overload,53.711,53.713,gave up,,0,,30.001
+1,endless line,overload,54.203,54.205,gave up,,0,,30.002
+1,endless line,overload,54.388,54.389,gave up,,0,,30.002
+1,endless line,overload,54.964,54.964,gave up,,0,,30.003
+1,endless line,overload,55.1,55.101,gave up,,0,,30.001
+1,endless line,overload,55.172,55.173,gave up,,0,,30.002
+1,endless line,overload,55.516,55.516,answered,29.921,64,32.04,31.887
+1,endless line,overload,55.906,55.907,answered,29.902,64,38.68,31.532
+1,endless line,overload,55.909,55.91,answered,29.901,64,38.67,31.53
+1,endless line,overload,56.156,56.156,answered,29.654,64,38.68,31.284
+1,endless line,overload,56.177,56.177,gave up,,0,,30.001
+1,endless line,overload,56.204,56.205,gave up,,0,,30.002
+1,endless line,overload,56.685,56.686,gave up,,0,,30.002
+1,endless line,overload,56.694,56.695,gave up,,0,,30.001
+1,endless line,overload,56.755,56.756,gave up,,0,,30.001
+1,endless line,overload,57.741,57.743,answered,29.814,64,36.88,31.523
+1,endless line,overload,57.862,57.864,gave up,,0,,30.002
+1,endless line,overload,57.89,57.89,answered,29.981,64,44.43,31.399
+1,endless line,overload,57.93,57.932,answered,29.94,64,44.43,31.358
+1,endless line,overload,57.992,57.993,answered,29.997,64,45.15,31.394
+1,endless line,overload,58.295,58.296,gave up,,0,,30.001
+1,endless line,overload,58.319,58.32,gave up,,0,,30.001
+1,endless line,overload,58.856,58.856,gave up,,0,,30.001
+1,endless line,overload,58.961,58.961,gave up,,0,,30.001
+1,endless line,overload,59.742,59.744,answered,29.644,64,37.78,31.312
+1,endless line,normal again,60.696,60.697,answered,28.877,64,41.32,30.403
+1,endless line,normal again,61.281,61.282,answered,28.293,64,41.33,29.818
+1,endless line,normal again,62.577,62.578,answered,27.117,64,41.17,28.648
+1,endless line,normal again,62.788,62.789,answered,28.439,64,33.34,30.329
+1,endless line,normal again,64.9,64.9,answered,26.585,64,38.0,28.243
+1,endless line,normal again,64.98,64.981,answered,26.504,64,38.01,28.162
+1,endless line,normal again,65.002,65.003,answered,26.617,64,38.83,28.24
+1,endless line,normal again,73.102,73.103,answered,20.142,64,41.26,21.67
+1,endless line,normal again,73.803,73.804,answered,19.616,64,45.81,20.992
+1,endless line,normal again,75.618,75.619,answered,17.801,64,45.81,19.177
+1,endless line,normal again,76.814,76.815,answered,16.719,64,45.7,18.098
+1,endless line,normal again,77.565,77.567,answered,17.346,64,39.19,18.955
+1,endless line,normal again,77.695,77.696,answered,17.442,64,44.38,18.862
+1,endless line,normal again,82.588,82.588,answered,12.549,64,44.36,13.97
+1,endless line,normal again,89.589,89.589,answered,5.688,64,48.6,6.985
+1,endless line,normal again,96.588,96.589,answered,0.084,64,38.45,1.723
+1,endless line,normal again,96.824,96.825,answered,0.14,64,39.96,1.717
+1,endless line,normal again,97.309,97.31,answered,0.141,64,48.49,1.441
+1,endless line,normal again,99.233,99.234,answered,0.109,64,53.22,1.293
+1,endless line,normal again,107.052,107.059,answered,0.101,64,49.04,1.387
+1,endless line,normal again,108.618,108.619,answered,0.112,64,59.82,1.165
+1,endless line,normal again,110.949,110.95,answered,0.098,64,58.44,1.176
+1,endless line,normal again,113.117,113.119,answered,0.127,64,35.11,1.922
+1,endless line,normal again,113.717,113.717,answered,0.165,64,32.47,2.106
+1,endless line,normal again,115.277,115.278,answered,0.203,64,35.01,2.003
+1,endless line,normal again,116.011,116.012,answered,0.167,64,34.45,1.996
+1,endless line,normal again,116.577,116.577,answered,0.118,64,20.62,3.173
+1,endless line,normal again,116.747,116.747,answered,0.154,64,19.98,3.308
+1,endless line,normal again,117.406,117.406,answered,0.182,64,20.05,3.325
+2,endless line,overload,0.694,0.696,answered,0.115,64,23.6,2.785
+2,endless line,overload,1.351,1.351,answered,0.749,64,29.38,2.894
+2,endless line,overload,1.364,1.364,answered,0.737,64,29.34,2.884
+2,endless line,overload,1.383,1.385,answered,0.715,64,29.36,2.863
+2,endless line,overload,1.784,1.786,answered,1.873,64,28.8,4.061
+2,endless line,overload,2.08,2.081,answered,2.568,64,31.68,4.563
+2,endless line,overload,2.326,2.327,answered,2.322,64,31.59,4.317
+2,endless line,overload,2.408,2.409,answered,2.24,64,31.59,4.234
+2,endless line,overload,2.615,2.616,answered,3.478,64,31.81,5.459
+2,endless line,overload,2.823,2.824,answered,4.203,64,34.52,6.028
+2,endless line,overload,3.016,3.017,answered,4.01,64,34.49,5.837
+2,endless line,overload,3.054,3.055,answered,3.971,64,34.51,5.797
+2,endless line,overload,3.18,3.18,answered,5.105,64,30.04,7.203
+2,endless line,overload,3.291,3.291,answered,5.909,64,30.1,8.002
+2,endless line,overload,3.576,3.576,answered,5.624,64,30.1,7.719
+2,endless line,overload,4.745,4.746,answered,4.455,64,30.09,6.549
+2,endless line,overload,5.409,5.409,answered,5.187,64,29.76,7.305
+2,endless line,overload,5.583,5.584,answered,6.055,64,35.36,7.838
+2,endless line,overload,5.714,5.714,answered,5.926,64,35.34,7.709
+2,endless line,overload,5.783,5.784,answered,5.856,64,35.33,7.64
+2,endless line,overload,5.791,5.792,answered,7.104,64,24.06,9.724
+2,endless line,overload,5.798,5.798,answered,7.993,64,21.04,10.989
+2,endless line,overload,5.937,5.937,answered,7.854,64,21.02,10.851
+2,endless line,overload,6.022,6.023,answered,7.77,64,21.02,10.767
+2,endless line,overload,6.128,6.129,answered,9.674,64,18.37,13.104
+2,endless line,overload,6.622,6.623,answered,10.82,64,25.18,13.322
+2,endless line,overload,6.788,6.789,answered,10.654,64,25.18,13.156
+2,endless line,overload,6.971,6.972,answered,10.472,64,25.18,12.975
+2,endless line,overload,7.031,7.031,answered,12.389,64,31.0,14.421
+2,endless line,overload,7.036,7.036,answered,13.295,64,34.55,15.12
+2,endless line,overload,7.123,7.124,answered,13.208,64,34.54,15.033
+2,endless line,overload,7.156,7.156,answered,13.176,64,34.54,15.001
+2,endless line,overload,7.315,7.315,answered,14.329,64,30.19,16.416
+2,endless line,overload,8.789,8.789,answered,13.716,64,31.31,15.729
+2,endless line,overload,9.038,9.039,answered,13.466,64,31.29,15.48
+2,endless line,overload,9.083,9.083,answered,13.423,64,31.28,15.437
+2,endless line,overload,9.58,9.581,answered,14.412,64,32.24,16.366
+2,endless line,overload,9.934,9.935,answered,14.92,64,34.59,16.742
+2,endless line,overload,10.229,10.23,answered,14.625,64,34.6,16.446
+2,endless line,overload,10.756,10.757,answered,14.097,64,34.6,15.919
+2,endless line,overload,11.076,11.077,answered,15.054,64,32.7,16.981
+2,endless line,overload,11.422,11.423,answered,15.572,64,35.34,17.356
+2,endless line,overload,11.519,11.52,answered,15.475,64,35.33,17.259
+2,endless line,overload,12.4,12.4,answered,14.595,64,35.37,16.377
+2,endless line,overload,13.126,13.128,answered,15.122,64,30.22,17.208
+2,endless line,overload,13.165,13.165,answered,15.95,64,31.62,17.943
+2,endless line,overload,13.477,13.478,answered,15.639,64,31.6,17.633
+2,endless line,overload,13.756,13.757,answered,15.359,64,31.61,17.353
+2,endless line,overload,13.893,13.894,answered,16.679,64,30.62,18.737
+2,endless line,overload,14.061,14.062,answered,17.437,64,33.11,19.34
+2,endless line,overload,14.211,14.211,answered,17.287,64,33.14,19.188
+2,endless line,overload,14.786,14.786,answered,16.712,64,33.13,18.614
+2,endless line,overload,14.94,14.942,answered,17.906,64,31.95,19.879
+2,endless line,overload,15.336,15.338,answered,18.406,64,34.5,20.233
+2,endless line,overload,15.433,15.434,answered,18.31,64,34.48,20.137
+2,endless line,overload,15.91,15.911,answered,17.834,64,34.47,19.662
+2,endless line,overload,16.421,16.421,answered,18.587,64,29.73,20.707
+2,endless line,overload,16.558,16.559,answered,19.359,64,32.36,21.307
+2,endless line,overload,16.744,16.745,answered,19.173,64,32.35,21.122
+2,endless line,overload,17.307,17.308,answered,18.611,64,32.34,20.559
+2,endless line,overload,17.592,17.594,answered,19.722,64,31.29,21.735
+2,endless line,overload,17.741,17.742,answered,20.485,64,34.94,22.289
+2,endless line,overload,17.796,17.798,answered,20.43,64,34.93,22.235
+2,endless line,overload,17.884,17.884,answered,20.344,64,34.91,22.149
+2,endless line,overload,18.151,18.152,answered,21.361,64,32.9,23.277
+2,endless line,overload,18.191,18.192,answered,22.147,64,33.47,24.029
+2,endless line,overload,18.721,18.723,answered,21.617,64,33.46,23.5
+2,endless line,overload,18.791,18.792,answered,21.548,64,33.44,23.432
+2,endless line,overload,19.329,19.331,answered,22.295,64,29.71,24.416
+2,endless line,overload,19.411,19.412,answered,23.184,64,33.9,25.043
+2,endless line,overload,20.113,20.114,answered,22.482,64,33.89,24.342
+2,endless line,overload,20.385,20.385,answered,22.212,64,33.87,24.072
+2,endless line,overload,20.541,20.542,answered,23.388,64,31.89,25.364
+2,endless line,overload,20.703,20.704,answered,24.091,64,33.78,25.957
+2,endless line,overload,20.937,20.937,answered,23.858,64,33.77,25.724
+2,endless line,overload,21.134,21.134,answered,23.661,64,33.75,25.528
+2,endless line,overload,21.217,21.218,answered,24.876,64,29.43,27.018
+2,endless line,overload,21.269,21.269,answered,25.772,64,31.72,27.758
+2,endless line,overload,21.428,21.429,answered,25.613,64,31.71,27.6
+2,endless line,overload,22.033,22.034,answered,25.008,64,31.69,26.997
+2,endless line,overload,22.25,22.25,answered,26.196,64,23.04,28.931
+2,endless line,overload,22.267,22.267,answered,27.153,64,21.48,30.086
+2,endless line,overload,22.649,22.649,answered,26.77,64,21.49,29.703
+2,endless line,overload,22.936,22.937,answered,26.483,64,21.48,29.416
+2,endless line,overload,23.466,23.467,answered,28.153,64,26.44,30.537
+2,endless line,overload,23.513,23.513,answered,29.242,64,12.03,34.481
+2,endless line,overload,23.816,23.818,answered,28.938,64,12.03,34.177
+2,endless line,overload,23.83,23.831,answered,28.924,64,12.03,34.162
+2,endless line,overload,24.065,24.066,gave up,,0,,30.001
+2,endless line,overload,24.136,24.136,gave up,,0,,30.001
+2,endless line,overload,24.193,24.194,gave up,,0,,30.002
+2,endless line,overload,24.656,24.657,gave up,,0,,30.002
+2,endless line,overload,24.681,24.681,gave up,,0,,30.001
+2,endless line,overload,24.845,24.846,gave up,,0,,30.001
+2,endless line,overload,25.273,25.273,gave up,,0,,30.002
+2,endless line,overload,25.335,25.336,gave up,,0,,30.001
+2,endless line,overload,25.388,25.389,gave up,,0,,30.002
+2,endless line,overload,25.86,25.86,gave up,,0,,30.001
+2,endless line,overload,25.982,25.982,gave up,,0,,30.002
+2,endless line,overload,26.262,26.263,gave up,,0,,30.002
+2,endless line,overload,26.27,26.27,gave up,,0,,30.002
+2,endless line,overload,26.37,26.37,gave up,,0,,30.002
+2,endless line,overload,26.412,26.413,gave up,,0,,30.002
+2,endless line,overload,26.66,26.661,gave up,,0,,30.002
+2,endless line,overload,26.679,26.679,gave up,,0,,30.002
+2,endless line,overload,27.366,27.366,gave up,,0,,30.001
+2,endless line,overload,27.372,27.373,gave up,,0,,30.002
+2,endless line,overload,27.662,27.663,gave up,,0,,30.001
+2,endless line,overload,27.667,27.668,gave up,,0,,30.001
+2,endless line,overload,27.733,27.734,gave up,,0,,30.001
+2,endless line,overload,28.106,28.107,gave up,,0,,30.001
+2,endless line,overload,28.144,28.144,gave up,,0,,30.002
+2,endless line,overload,28.189,28.19,gave up,,0,,30.002
+2,endless line,overload,28.45,28.45,gave up,,0,,30.002
+2,endless line,overload,28.558,28.559,gave up,,0,,30.001
+2,endless line,overload,28.568,28.569,gave up,,0,,30.004
+2,endless line,overload,29.591,29.592,answered,29.475,64,34.43,31.306
+2,endless line,overload,29.628,29.628,answered,29.435,64,34.37,31.268
+2,endless line,overload,29.636,29.637,answered,29.67,64,38.62,31.304
+2,endless line,overload,29.73,29.73,answered,29.578,64,38.63,31.209
+2,endless line,overload,29.942,29.943,gave up,,0,,30.002
+2,endless line,overload,30.244,30.244,gave up,,0,,30.001
+2,endless line,overload,30.27,30.271,gave up,,0,,30.001
+2,endless line,overload,30.362,30.362,gave up,,0,,30.003
+2,endless line,overload,30.369,30.37,gave up,,0,,30.001
+2,endless line,overload,30.501,30.502,gave up,,0,,30.001
+2,endless line,overload,30.824,30.824,gave up,,0,,30.002
+2,endless line,overload,31.123,31.125,answered,30.0,64,34.58,31.822
+2,endless line,overload,31.639,31.64,answered,29.485,64,34.56,31.308
+2,endless line,overload,31.952,31.953,answered,29.377,64,38.16,31.029
+2,endless line,overload,32.393,32.394,answered,28.937,64,38.16,30.588
+2,endless line,overload,32.665,32.665,gave up,,0,,30.001
+2,endless line,overload,32.807,32.808,gave up,,0,,30.001
+2,endless line,overload,32.864,32.864,gave up,,0,,30.001
+2,endless line,overload,33.104,33.105,gave up,,0,,30.002
+2,endless line,overload,33.189,33.19,answered,29.999,64,29.12,32.163
+2,endless line,overload,33.212,33.213,gave up,,0,,30.002
+2,endless line,overload,33.344,33.345,gave up,,0,,30.001
+2,endless line,overload,33.806,33.808,answered,29.712,64,33.25,31.607
+2,endless line,overload,33.836,33.838,answered,29.917,64,34.34,31.753
+2,endless line,overload,34.032,34.032,answered,29.724,64,34.33,31.559
+2,endless line,overload,34.143,34.144,gave up,,0,,30.002
+2,endless line,overload,34.303,34.305,gave up,,0,,30.001
+2,endless line,overload,34.338,34.338,gave up,,0,,30.002
+2,endless line,overload,35.052,35.053,gave up,,0,,30.001
+2,endless line,overload,35.118,35.119,gave up,,0,,30.002
+2,endless line,overload,35.325,35.326,gave up,,0,,30.001
+2,endless line,overload,35.446,35.447,gave up,,0,,30.001
+2,endless line,overload,35.45,35.451,gave up,,0,,30.002
+2,endless line,overload,35.632,35.633,gave up,,0,,30.002
+2,endless line,overload,35.666,35.666,gave up,,0,,30.002
+2,endless line,overload,35.679,35.679,gave up,,0,,30.002
+2,endless line,overload,35.686,35.687,gave up,,0,,30.002
+2,endless line,overload,35.725,35.726,gave up,,0,,30.001
+2,endless line,overload,35.748,35.749,gave up,,0,,30.002
+2,endless line,overload,35.972,35.972,gave up,,0,,30.002
+2,endless line,overload,36.129,36.13,gave up,,0,,30.001
+2,endless line,overload,37.041,37.042,answered,29.769,64,29.07,31.937
+2,endless line,overload,37.645,37.647,answered,29.531,64,33.98,31.386
+2,endless line,overload,38.803,38.803,answered,28.376,64,33.97,30.231
+2,endless line,overload,38.861,38.863,answered,28.315,64,33.97,30.17
+2,endless line,overload,38.992,38.993,gave up,,0,,30.003
+2,endless line,overload,39.056,39.057,gave up,,0,,30.002
+2,endless line,overload,39.255,39.256,gave up,,0,,30.002
+2,endless line,overload,39.473,39.474,gave up,,0,,30.001
+2,endless line,overload,39.831,39.832,answered,29.842,64,28.24,32.074
+2,endless line,overload,40.105,40.106,answered,29.569,64,28.24,31.801
+2,endless line,overload,40.171,40.172,answered,29.805,64,32.23,31.76
+2,endless line,overload,40.293,40.295,answered,29.682,64,32.23,31.638
+2,endless line,overload,40.459,40.46,gave up,,0,,30.002
+2,endless line,overload,40.46,40.461,gave up,,0,,30.001
+2,endless line,overload,40.468,40.469,gave up,,0,,30.002
+2,endless line,overload,40.585,40.586,gave up,,0,,30.003
+2,endless line,overload,40.611,40.612,gave up,,0,,30.003
+2,endless line,overload,40.897,40.898,gave up,,0,,30.002
+2,endless line,overload,40.958,40.96,gave up,,0,,30.001
+2,endless line,overload,40.982,40.983,gave up,,0,,30.002
+2,endless line,overload,41.026,41.027,gave up,,0,,30.001
+2,endless line,overload,41.085,41.086,gave up,,0,,30.001
+2,endless line,overload,41.139,41.141,gave up,,0,,30.002
+2,endless line,overload,41.303,41.303,gave up,,0,,30.003
+2,endless line,overload,41.442,41.442,gave up,,0,,30.002
+2,endless line,overload,41.524,41.524,gave up,,0,,30.001
+2,endless line,overload,41.752,41.752,gave up,,0,,30.002
+2,endless line,overload,41.805,41.806,gave up,,0,,30.002
+2,endless line,overload,42.332,42.333,answered,29.786,64,34.92,31.591
+2,endless line,overload,43.065,43.066,answered,29.054,64,34.94,30.857
+2,endless line,overload,43.355,43.356,answered,29.0,64,39.58,30.593
+2,endless line,overload,43.482,43.483,answered,28.874,64,39.58,30.467
+2,endless line,overload,43.641,43.643,gave up,,0,,30.001
+2,endless line,overload,43.834,43.835,gave up,,0,,30.001
+2,endless line,overload,43.846,43.848,gave up,,0,,30.001
+2,endless line,overload,43.966,43.967,gave up,,0,,30.001
+2,endless line,overload,44.132,44.132,gave up,,0,,30.002
+2,endless line,overload,44.176,44.176,gave up,,0,,30.001
+2,endless line,overload,44.198,44.199,gave up,,0,,30.002
+2,endless line,overload,44.559,44.56,gave up,,0,,30.001
+2,endless line,overload,44.66,44.661,answered,29.946,64,29.66,32.07
+2,endless line,overload,44.823,44.823,gave up,,0,,30.002
+2,endless line,overload,45.388,45.388,answered,29.583,64,35.23,31.371
+2,endless line,overload,45.598,45.598,answered,29.373,64,35.22,31.162
+2,endless line,overload,45.674,45.675,answered,29.432,64,35.78,31.193
+2,endless line,overload,46.586,46.587,gave up,,0,,30.002
+2,endless line,overload,46.689,46.69,gave up,,0,,30.003
+2,endless line,overload,46.694,46.694,gave up,,0,,30.002
+2,endless line,overload,46.951,46.951,answered,29.916,64,27.57,32.202
+2,endless line,overload,46.974,46.975,gave up,,0,,30.002
+2,endless line,overload,47.055,47.056,gave up,,0,,30.002
+2,endless line,overload,47.464,47.464,answered,29.893,64,32.11,31.856
+2,endless line,overload,47.712,47.713,answered,29.645,64,32.11,31.608
+2,endless line,overload,47.715,47.716,answered,29.785,64,30.76,31.833
+2,endless line,overload,47.849,47.85,gave up,,0,,30.002
+2,endless line,overload,47.966,47.967,gave up,,0,,30.001
+2,endless line,overload,48.114,48.115,gave up,,0,,30.002
+2,endless line,overload,48.166,48.166,gave up,,0,,30.002
+2,endless line,overload,48.363,48.365,gave up,,0,,30.002
+2,endless line,overload,48.38,48.382,gave up,,0,,30.001
+2,endless line,overload,48.455,48.455,gave up,,0,,30.002
+2,endless line,overload,48.558,48.559,gave up,,0,,30.002
+2,endless line,overload,49.167,49.167,gave up,,0,,30.003
+2,endless line,overload,49.184,49.185,gave up,,0,,30.002
+2,endless line,overload,49.497,49.498,gave up,,0,,30.002
+2,endless line,overload,49.544,49.545,gave up,,0,,30.001
+2,endless line,overload,49.733,49.733,gave up,,0,,30.001
+2,endless line,overload,49.843,49.844,gave up,,0,,30.002
+2,endless line,overload,49.982,49.983,gave up,,0,,30.001
+2,endless line,overload,50.293,50.294,answered,29.909,64,29.44,32.049
+2,endless line,overload,50.405,50.406,answered,29.796,64,29.45,31.936
+2,endless line,overload,50.433,50.434,gave up,,0,,30.001
+2,endless line,overload,50.462,50.463,answered,29.999,64,32.67,31.928
+2,endless line,overload,50.481,50.481,gave up,,0,,30.001
+2,endless line,overload,50.903,50.903,answered,29.848,64,28.4,32.067
+2,endless line,overload,51.13,51.13,gave up,,0,,30.002
+2,endless line,overload,51.844,51.844,gave up,,0,,30.002
+2,endless line,overload,52.106,52.107,gave up,,0,,30.002
+2,endless line,overload,52.111,52.112,gave up,,0,,30.002
+2,endless line,overload,52.351,52.351,gave up,,0,,30.003
+2,endless line,overload,52.684,52.685,gave up,,0,,30.002
+2,endless line,overload,52.97,52.971,answered,29.751,64,30.62,31.809
+2,endless line,overload,53.123,53.124,answered,29.848,64,34.31,31.685
+2,endless line,overload,53.221,53.222,answered,29.75,64,34.3,31.587
+2,endless line,overload,53.357,53.359,answered,29.781,64,29.04,31.951
+2,endless line,overload,53.713,53.714,gave up,,0,,30.002
+2,endless line,overload,53.783,53.784,gave up,,0,,30.001
+2,endless line,overload,53.949,53.95,gave up,,0,,30.002
+2,endless line,overload,54.093,54.095,gave up,,0,,30.003
+2,endless line,overload,54.781,54.782,gave up,,0,,30.0
+2,endless line,overload,55.143,55.145,answered,29.911,64,25.92,32.342
+2,endless line,overload,55.741,55.741,answered,29.572,64,28.42,31.79
+2,endless line,overload,56.143,56.144,answered,29.17,64,28.41,31.388
+2,endless line,overload,56.221,56.222,answered,29.249,64,25.66,31.704
+2,endless line,overload,56.28,56.28,gave up,,0,,30.001
+2,endless line,overload,56.429,56.43,gave up,,0,,30.002
+2,endless line,overload,56.495,56.497,gave up,,0,,30.002
+2,endless line,overload,56.619,56.622,gave up,,0,,30.002
+2,endless line,overload,56.872,56.873,gave up,,0,,30.002
+2,endless line,overload,57.429,57.43,gave up,,0,,30.001
+2,endless line,overload,57.625,57.627,gave up,,0,,30.001
+2,endless line,overload,58.004,58.005,answered,29.924,64,29.74,32.043
+2,endless line,overload,58.026,58.027,answered,29.903,64,29.74,32.022
+2,endless line,overload,58.124,58.124,answered,29.932,64,31.16,31.955
+2,endless line,overload,59.479,59.479,answered,28.736,64,30.23,30.82
+2,endless line,overload,59.514,59.515,gave up,,0,,30.002
+2,endless line,overload,59.634,59.634,gave up,,0,,30.002
+2,endless line,overload,59.649,59.651,gave up,,0,,30.001
+2,endless line,overload,59.669,59.67,gave up,,0,,30.003
+2,endless line,normal again,68.955,68.955,answered,21.347,64,32.71,23.274
+2,endless line,normal again,71.044,71.044,answered,19.258,64,32.72,21.184
+2,endless line,normal again,71.319,71.32,answered,19.128,64,34.53,20.953
+2,endless line,normal again,72.022,72.022,answered,18.547,64,32.33,20.497
+2,endless line,normal again,72.549,72.551,answered,19.967,64,32.58,21.901
+2,endless line,normal again,74.771,74.771,answered,17.748,64,32.59,19.681
+2,endless line,normal again,77.056,77.057,answered,15.617,64,34.71,17.433
+2,endless line,normal again,78.212,78.213,answered,14.58,64,32.35,16.528
+2,endless line,normal again,79.696,79.697,answered,15.043,64,30.51,17.108
+2,endless line,normal again,79.934,79.935,answered,14.806,64,30.51,16.872
+2,endless line,normal again,81.491,81.492,answered,13.383,64,32.18,15.341
+2,endless line,normal again,87.48,87.48,answered,7.538,64,30.82,9.583
+2,endless line,normal again,90.3,90.3,answered,6.762,64,32.17,8.721
+2,endless line,normal again,90.502,90.503,answered,6.561,64,32.17,8.52
+2,endless line,normal again,91.955,91.956,answered,5.26,64,34.04,7.112
+2,endless line,normal again,94.468,94.469,answered,2.897,64,34.79,4.708
+2,endless line,normal again,95.063,95.064,answered,4.115,64,40.96,5.654
+2,endless line,normal again,99.569,99.569,answered,0.134,64,33.85,1.995
+2,endless line,normal again,100.805,100.805,answered,0.118,64,36.21,1.859
+2,endless line,normal again,103.234,103.236,answered,0.164,64,32.36,2.111
+2,endless line,normal again,104.27,104.271,answered,0.142,64,34.11,1.989
+2,endless line,normal again,114.92,114.923,answered,0.113,64,42.77,1.587
+2,endless line,normal again,117.974,117.976,answered,0.124,64,41.91,1.628
+2,endless line,normal again,119.678,119.679,answered,0.118,64,34.81,1.928
+2,endless line,normal again,119.991,119.991,answered,0.137,64,37.13,1.834
+2,limited line,overload,0.694,0.697,answered,0.102,64,40.01,1.677
+2,limited line,overload,1.351,1.351,answered,0.187,64,39.21,1.795
+2,limited line,overload,1.364,1.364,answered,0.382,64,43.85,1.819
+2,limited line,overload,1.383,1.384,answered,0.364,64,43.85,1.801
+2,limited line,overload,1.784,1.785,answered,0.713,64,39.42,2.312
+2,limited line,overload,2.08,2.081,answered,1.217,64,37.97,2.877
+2,limited line,overload,2.326,2.327,answered,1.17,64,42.06,2.668
+2,limited line,overload,2.408,2.409,answered,1.088,64,42.07,2.588
+2,limited line,overload,2.615,2.617,answered,1.655,64,38.48,3.293
+2,limited line,overload,2.823,2.823,refused,,0,,0.008
+2,limited line,overload,3.016,3.016,refused,,0,,0.006
+2,limited line,overload,3.054,3.055,refused,,0,,0.006
+2,limited line,overload,3.18,3.18,answered,1.92,64,38.36,3.562
+2,limited line,overload,3.291,3.292,answered,2.008,64,42.61,3.487
+2,limited line,overload,3.576,3.576,answered,1.724,64,42.61,3.203
+2,limited line,overload,4.745,4.746,answered,1.304,64,31.73,3.29
+2,limited line,overload,5.409,5.41,answered,1.541,64,32.89,3.456
+2,limited line,overload,5.583,5.584,answered,1.579,64,36.22,3.319
+2,limited line,overload,5.714,5.716,answered,1.447,64,36.22,3.187
+2,limited line,overload,5.783,5.784,refused,,0,,0.007
+2,limited line,overload,5.791,5.792,refused,,0,,0.007
+2,limited line,overload,5.798,5.799,refused,,0,,0.007
+2,limited line,overload,5.937,5.937,answered,2.267,64,36.1,4.013
+2,limited line,overload,6.022,6.023,refused,,0,,0.005
+2,limited line,overload,6.128,6.129,refused,,0,,0.007
+2,limited line,overload,6.622,6.623,refused,,0,,0.006
+2,limited line,overload,6.788,6.79,answered,2.227,64,35.14,4.02
+2,limited line,overload,6.971,6.972,answered,2.268,64,39.22,3.875
+2,limited line,overload,7.031,7.032,answered,2.208,64,39.21,3.816
+2,limited line,overload,7.036,7.037,refused,,0,,0.009
+2,limited line,overload,7.123,7.124,refused,,0,,0.008
+2,limited line,overload,7.156,7.157,refused,,0,,0.007
+2,limited line,overload,7.315,7.315,refused,,0,,0.007
+2,limited line,overload,8.789,8.79,answered,1.317,64,37.53,2.997
+2,limited line,overload,9.038,9.038,answered,1.918,64,37.86,3.583
+2,limited line,overload,9.083,9.084,answered,2.081,64,42.13,3.576
+2,limited line,overload,9.58,9.581,answered,1.582,64,42.14,3.078
+2,limited line,overload,9.934,9.935,refused,,0,,0.008
+2,limited line,overload,10.229,10.23,answered,1.696,64,35.34,3.48
+2,limited line,overload,10.756,10.757,refused,,0,,0.007
+2,limited line,overload,11.076,11.077,answered,1.698,64,30.5,3.764
+2,limited line,overload,11.422,11.423,answered,1.552,64,32.51,3.49
+2,limited line,overload,11.519,11.52,answered,1.455,64,32.47,3.396
+2,limited line,overload,12.4,12.402,answered,1.455,64,31.19,3.476
+2,limited line,overload,13.126,13.127,answered,1.9,64,38.81,3.524
+2,limited line,overload,13.165,13.166,answered,2.056,64,43.03,3.521
+2,limited line,overload,13.477,13.477,answered,1.746,64,43.02,3.211
+2,limited line,overload,13.756,13.757,answered,2.257,64,39.99,3.833
+2,limited line,overload,13.893,13.894,refused,,0,,0.008
+2,limited line,overload,14.061,14.062,refused,,0,,0.009
+2,limited line,overload,14.211,14.211,refused,,0,,0.007
+2,limited line,overload,14.786,14.787,refused,,0,,0.007
+2,limited line,overload,14.94,14.941,answered,1.853,64,36.41,3.584
+2,limited line,overload,15.336,15.336,answered,1.657,64,40.01,3.232
+2,limited line,overload,15.433,15.433,answered,1.56,64,40.01,3.135
+2,limited line,overload,15.91,15.911,answered,1.825,64,33.3,3.718
+2,limited line,overload,16.421,16.421,refused,,0,,0.008
+2,limited line,overload,16.558,16.559,refused,,0,,0.007
+2,limited line,overload,16.744,16.745,answered,1.966,64,36.58,3.689
+2,limited line,overload,17.307,17.307,answered,1.664,64,42.37,3.151
+2,limited line,overload,17.592,17.593,answered,1.379,64,42.38,2.866
+2,limited line,overload,17.741,17.741,answered,2.03,64,37.41,3.715
+2,limited line,overload,17.796,17.797,refused,,0,,0.008
+2,limited line,overload,17.884,17.884,refused,,0,,0.007
+2,limited line,overload,18.151,18.151,refused,,0,,0.007
+2,limited line,overload,18.191,18.193,refused,,0,,0.006
+2,limited line,overload,18.721,18.721,answered,1.848,64,36.06,3.595
+2,limited line,overload,18.791,18.792,answered,1.972,64,39.54,3.566
+2,limited line,overload,19.329,19.33,answered,1.434,64,39.53,3.029
+2,limited line,overload,19.411,19.413,refused,,0,,0.007
+2,limited line,overload,20.113,20.114,answered,1.5,64,36.97,3.205
+2,limited line,overload,20.385,20.385,refused,,0,,0.007
+2,limited line,overload,20.541,20.541,answered,1.938,64,39.34,3.54
+2,limited line,overload,20.703,20.705,answered,1.979,64,43.96,3.413
+2,limited line,overload,20.937,20.937,answered,1.748,64,43.97,3.181
+2,limited line,overload,21.134,21.135,refused,,0,,0.007
+2,limited line,overload,21.217,21.218,refused,,0,,0.006
+2,limited line,overload,21.269,21.271,refused,,0,,0.007
+2,limited line,overload,21.428,21.43,refused,,0,,0.008
+2,limited line,overload,22.033,22.034,answered,1.414,64,37.98,3.073
+2,limited line,overload,22.25,22.251,refused,,0,,0.007
+2,limited line,overload,22.267,22.268,refused,,0,,0.007
+2,limited line,overload,22.649,22.649,answered,1.579,64,37.02,3.282
+2,limited line,overload,22.936,22.937,answered,1.521,64,42.12,3.017
+2,limited line,overload,23.466,23.467,answered,0.992,64,42.12,2.488
+2,limited line,overload,23.513,23.513,answered,1.732,64,35.88,3.489
+2,limited line,overload,23.816,23.817,refused,,0,,0.008
+2,limited line,overload,23.83,23.831,refused,,0,,0.006
+2,limited line,overload,24.065,24.066,refused,,0,,0.006
+2,limited line,overload,24.136,24.138,answered,1.936,64,32.24,3.891
+2,limited line,overload,24.193,24.194,answered,2.147,64,36.33,3.882
+2,limited line,overload,24.656,24.656,answered,1.685,64,36.32,3.421
+2,limited line,overload,24.681,24.682,refused,,0,,0.008
+2,limited line,overload,24.845,24.846,refused,,0,,0.007
+2,limited line,overload,25.273,25.274,answered,1.887,64,34.23,3.728
+2,limited line,overload,25.335,25.336,refused,,0,,0.007
+2,limited line,overload,25.388,25.388,refused,,0,,0.008
+2,limited line,overload,25.86,25.86,refused,,0,,0.006
+2,limited line,overload,25.982,25.983,answered,2.193,64,38.08,3.848
+2,limited line,overload,26.262,26.263,answered,2.119,64,42.52,3.601
+2,limited line,overload,26.27,26.27,answered,2.113,64,42.51,3.595
+2,limited line,overload,26.37,26.371,refused,,0,,0.007
+2,limited line,overload,26.412,26.412,refused,,0,,0.006
+2,limited line,overload,26.66,26.66,refused,,0,,0.006
+2,limited line,overload,26.679,26.68,refused,,0,,0.007
+2,limited line,overload,27.366,27.367,answered,1.775,64,37.91,3.437
+2,limited line,overload,27.372,27.372,refused,,0,,0.007
+2,limited line,overload,27.662,27.663,refused,,0,,0.006
+2,limited line,overload,27.667,27.667,refused,,0,,0.007
+2,limited line,overload,27.733,27.733,refused,,0,,0.007
+2,limited line,overload,28.106,28.106,answered,1.869,64,37.62,3.544
+2,limited line,overload,28.144,28.144,answered,2.02,64,41.43,3.542
+2,limited line,overload,28.189,28.19,answered,1.975,64,41.44,3.495
+2,limited line,overload,28.45,28.45,refused,,0,,0.007
+2,limited line,overload,28.558,28.558,refused,,0,,0.007
+2,limited line,overload,28.568,28.568,refused,,0,,0.008
+2,limited line,overload,29.591,29.592,answered,1.383,64,38.44,3.023
+2,limited line,overload,29.628,29.628,refused,,0,,0.008
+2,limited line,overload,29.636,29.636,refused,,0,,0.007
+2,limited line,overload,29.73,29.731,refused,,0,,0.006
+2,limited line,overload,29.942,29.943,answered,1.846,64,39.12,3.457
+2,limited line,overload,30.244,30.244,answered,1.759,64,44.04,3.19
+2,limited line,overload,30.27,30.271,answered,1.733,64,44.03,3.164
+2,limited line,overload,30.362,30.363,refused,,0,,0.009
+2,limited line,overload,30.369,30.369,refused,,0,,0.009
+2,limited line,overload,30.501,30.502,refused,,0,,0.007
+2,limited line,overload,30.824,30.824,answered,1.918,64,38.28,3.564
+2,limited line,overload,31.123,31.124,refused,,0,,0.006
+2,limited line,overload,31.639,31.641,refused,,0,,0.007
+2,limited line,overload,31.952,31.954,answered,1.583,64,38.77,3.209
+2,limited line,overload,32.393,32.394,answered,1.391,64,44.59,2.804
+2,limited line,overload,32.665,32.666,answered,1.12,64,44.6,2.533
+2,limited line,overload,32.807,32.808,answered,1.722,64,40.86,3.264
+2,limited line,overload,32.864,32.864,refused,,0,,0.008
+2,limited line,overload,33.104,33.105,refused,,0,,0.007
+2,limited line,overload,33.189,33.189,refused,,0,,0.006
+2,limited line,overload,33.212,33.213,refused,,0,,0.006
+2,limited line,overload,33.344,33.345,refused,,0,,0.007
+2,limited line,overload,33.806,33.806,answered,1.505,64,40.78,3.051
+2,limited line,overload,33.836,33.837,answered,1.653,64,44.35,3.075
+2,limited line,overload,34.032,34.032,answered,1.458,64,44.36,2.879
+2,limited line,overload,34.143,34.144,refused,,0,,0.007
+2,limited line,overload,34.303,34.304,refused,,0,,0.006
+2,limited line,overload,34.338,34.339,refused,,0,,0.007
+2,limited line,overload,35.052,35.053,answered,1.14,64,34.74,2.954
+2,limited line,overload,35.118,35.12,refused,,0,,0.007
+2,limited line,overload,35.325,35.326,answered,1.707,64,31.24,3.724
+2,limited line,overload,35.446,35.448,answered,1.815,64,34.57,3.638
+2,limited line,overload,35.45,35.451,answered,1.813,64,34.57,3.635
+2,limited line,overload,35.632,35.632,refused,,0,,0.007
+2,limited line,overload,35.666,35.666,refused,,0,,0.006
+2,limited line,overload,35.679,35.679,refused,,0,,0.007
+2,limited line,overload,35.686,35.687,refused,,0,,0.005
+2,limited line,overload,35.725,35.727,refused,,0,,0.007
+2,limited line,overload,35.748,35.748,refused,,0,,0.006
+2,limited line,overload,35.972,35.972,refused,,0,,0.006
+2,limited line,overload,36.129,36.129,answered,2.023,64,34.15,3.869
+2,limited line,overload,37.041,37.041,answered,2.14,64,36.4,3.872
+2,limited line,overload,37.645,37.646,answered,1.741,64,39.97,3.319
+2,limited line,overload,38.803,38.803,answered,0.585,64,39.96,2.162
+2,limited line,overload,38.861,38.862,answered,1.299,64,28.82,3.486
+2,limited line,overload,38.992,38.993,refused,,0,,0.007
+2,limited line,overload,39.056,39.057,answered,2.036,64,29.91,4.143
+2,limited line,overload,39.255,39.256,answered,2.126,64,33.96,3.982
+2,limited line,overload,39.473,39.473,answered,1.91,64,33.97,3.765
+2,limited line,overload,39.831,39.832,refused,,0,,0.007
+2,limited line,overload,40.105,40.106,answered,2.373,64,36.87,4.082
+2,limited line,overload,40.171,40.172,refused,,0,,0.007
+2,limited line,overload,40.293,40.293,refused,,0,,0.006
+2,limited line,overload,40.459,40.46,refused,,0,,0.008
+2,limited line,overload,40.46,40.461,refused,,0,,0.008
+2,limited line,overload,40.468,40.469,refused,,0,,0.005
+2,limited line,overload,40.585,40.586,refused,,0,,0.006
+2,limited line,overload,40.611,40.612,refused,,0,,0.007
+2,limited line,overload,40.897,40.898,refused,,0,,0.007
+2,limited line,overload,40.958,40.96,answered,2.382,64,37.99,4.042
+2,limited line,overload,40.982,40.983,answered,2.581,64,43.14,4.042
+2,limited line,overload,41.026,41.027,answered,2.537,64,43.15,3.998
+2,limited line,overload,41.085,41.085,refused,,0,,0.008
+2,limited line,overload,41.139,41.14,refused,,0,,0.007
+2,limited line,overload,41.303,41.304,refused,,0,,0.007
+2,limited line,overload,41.442,41.442,refused,,0,,0.007
+2,limited line,overload,41.524,41.525,refused,,0,,0.006
+2,limited line,overload,41.752,41.753,refused,,0,,0.006
+2,limited line,overload,41.805,41.806,refused,,0,,0.006
+2,limited line,overload,42.332,42.333,refused,,0,,0.007
+2,limited line,overload,43.065,43.066,answered,1.248,64,38.95,2.866
+2,limited line,overload,43.355,43.356,answered,1.779,64,39.45,3.376
+2,limited line,overload,43.482,43.483,answered,1.847,64,43.8,3.286
+2,limited line,overload,43.641,43.642,answered,1.688,64,43.84,3.126
+2,limited line,overload,43.834,43.835,refused,,0,,0.008
+2,limited line,overload,43.846,43.847,refused,,0,,0.006
+2,limited line,overload,43.966,43.968,refused,,0,,0.007
+2,limited line,overload,44.132,44.133,refused,,0,,0.006
+2,limited line,overload,44.176,44.178,refused,,0,,0.007
+2,limited line,overload,44.198,44.2,answered,1.868,64,38.88,3.489
+2,limited line,overload,44.559,44.559,refused,,0,,0.008
+2,limited line,overload,44.66,44.661,refused,,0,,0.007
+2,limited line,overload,44.823,44.824,refused,,0,,0.006
+2,limited line,overload,45.388,45.389,answered,1.508,64,40.78,3.053
+2,limited line,overload,45.598,45.599,answered,1.493,64,45.52,2.878
+2,limited line,overload,45.674,45.674,answered,1.418,64,45.52,2.802
+2,limited line,overload,46.586,46.586,answered,1.236,64,39.9,2.815
+2,limited line,overload,46.689,46.69,refused,,0,,0.008
+2,limited line,overload,46.694,46.695,refused,,0,,0.007
+2,limited line,overload,46.951,46.951,answered,1.63,64,39.69,3.218
+2,limited line,overload,46.974,46.975,answered,1.819,64,44.71,3.229
+2,limited line,overload,47.055,47.056,answered,1.738,64,44.7,3.148
+2,limited line,overload,47.464,47.464,refused,,0,,0.007
+2,limited line,overload,47.712,47.712,answered,1.827,64,39.28,3.431
+2,limited line,overload,47.715,47.716,refused,,0,,0.006
+2,limited line,overload,47.849,47.849,refused,,0,,0.007
+2,limited line,overload,47.966,47.966,refused,,0,,0.006
+2,limited line,overload,48.114,48.114,refused,,0,,0.006
+2,limited line,overload,48.166,48.168,refused,,0,,0.006
+2,limited line,overload,48.363,48.364,refused,,0,,0.006
+2,limited line,overload,48.38,48.381,refused,,0,,0.006
+2,limited line,overload,48.455,48.455,answered,1.879,64,39.66,3.468
+2,limited line,overload,48.558,48.559,answered,1.992,64,44.75,3.4
+2,limited line,overload,49.167,49.167,answered,1.385,64,44.74,2.793
+2,limited line,overload,49.184,49.186,refused,,0,,0.008
+2,limited line,overload,49.497,49.497,answered,1.78,64,38.19,3.43
+2,limited line,overload,49.544,49.545,refused,,0,,0.007
+2,limited line,overload,49.733,49.734,refused,,0,,0.007
+2,limited line,overload,49.843,49.844,refused,,0,,0.007
+2,limited line,overload,49.982,49.983,refused,,0,,0.006
+2,limited line,overload,50.293,50.293,answered,1.794,64,37.6,3.47
+2,limited line,overload,50.405,50.405,answered,1.929,64,43.05,3.393
+2,limited line,overload,50.433,50.434,answered,1.9,64,43.06,3.364
+2,limited line,overload,50.462,50.463,refused,,0,,0.006
+2,limited line,overload,50.481,50.482,refused,,0,,0.005
+2,limited line,overload,50.903,50.904,refused,,0,,0.007
+2,limited line,overload,51.13,51.131,refused,,0,,0.007
+2,limited line,overload,51.844,51.844,answered,1.201,64,38.49,2.838
+2,limited line,overload,52.106,52.107,answered,1.783,64,38.79,3.408
+2,limited line,overload,52.111,52.112,answered,1.984,64,43.74,3.425
+2,limited line,overload,52.351,52.352,answered,1.745,64,43.73,3.186
+2,limited line,overload,52.684,52.685,refused,,0,,0.007
+2,limited line,overload,52.97,52.971,answered,1.87,64,39.31,3.474
+2,limited line,overload,53.123,53.124,refused,,0,,0.008
+2,limited line,overload,53.221,53.222,refused,,0,,0.007
+2,limited line,overload,53.357,53.358,refused,,0,,0.006
+2,limited line,overload,53.713,53.714,refused,,0,,0.006
+2,limited line,overload,53.783,53.784,answered,1.858,64,38.89,3.478
+2,limited line,overload,53.949,53.95,answered,1.894,64,43.32,3.348
+2,limited line,overload,54.093,54.095,answered,1.749,64,43.31,3.204
+2,limited line,overload,54.781,54.782,answered,1.8,64,38.03,3.457
+2,limited line,overload,55.143,55.145,refused,,0,,0.007
+2,limited line,overload,55.741,55.742,answered,1.698,64,40.37,3.259
+2,limited line,overload,56.143,56.143,answered,1.502,64,45.37,2.891
+2,limited line,overload,56.221,56.222,answered,1.424,64,45.37,2.813
+2,limited line,overload,56.28,56.28,refused,,0,,0.007
+2,limited line,overload,56.429,56.43,refused,,0,,0.006
+2,limited line,overload,56.495,56.496,answered,1.894,64,39.94,3.472
+2,limited line,overload,56.619,56.62,refused,,0,,0.008
+2,limited line,overload,56.872,56.873,refused,,0,,0.007
+2,limited line,overload,57.429,57.43,answered,1.708,64,39.7,3.295
+2,limited line,overload,57.625,57.627,answered,1.726,64,44.81,3.133
+2,limited line,overload,58.004,58.004,answered,1.349,64,44.79,2.757
+2,limited line,overload,58.026,58.027,refused,,0,,0.007
+2,limited line,overload,58.124,58.125,refused,,0,,0.006
+2,limited line,overload,59.479,59.479,answered,0.616,64,40.43,2.175
+2,limited line,overload,59.514,59.515,answered,1.35,64,39.72,2.937
+2,limited line,overload,59.634,59.634,answered,1.435,64,44.98,2.836
+2,limited line,overload,59.649,59.65,answered,1.42,64,44.97,2.821
+2,limited line,overload,59.669,59.669,refused,,0,,0.006
+2,limited line,normal again,68.955,68.957,answered,0.094,64,59.55,1.153
+2,limited line,normal again,71.044,71.045,answered,0.113,64,44.6,1.526
+2,limited line,normal again,71.319,71.32,answered,0.127,64,43.5,1.576
+2,limited line,normal again,72.022,72.022,answered,0.108,64,35.05,1.906
+2,limited line,normal again,72.549,72.549,answered,0.152,64,39.59,1.744
+2,limited line,normal again,74.771,74.773,answered,0.098,64,62.09,1.113
+2,limited line,normal again,77.056,77.058,answered,0.122,64,27.79,2.39
+2,limited line,normal again,78.212,78.212,answered,0.166,64,23.84,2.809
+2,limited line,normal again,79.696,79.697,answered,0.18,64,26.64,2.546
+2,limited line,normal again,79.934,79.935,answered,0.177,64,28.79,2.366
+2,limited line,normal again,81.491,81.492,answered,0.164,64,50.16,1.42
+2,limited line,normal again,87.48,87.484,answered,0.097,64,58.96,1.166
+2,limited line,normal again,90.3,90.303,answered,0.101,64,44.21,1.527
+2,limited line,normal again,90.502,90.502,answered,0.125,64,47.01,1.466
+2,limited line,normal again,91.955,91.956,answered,0.106,64,56.94,1.213
+2,limited line,normal again,94.468,94.47,answered,0.118,64,51.38,1.345
+2,limited line,normal again,95.063,95.064,answered,0.115,64,57.21,1.217
+2,limited line,normal again,99.569,99.573,answered,0.109,64,64.46,1.087
+2,limited line,normal again,100.805,100.805,answered,0.103,64,47.45,1.432
+2,limited line,normal again,103.234,103.235,answered,0.134,64,56.39,1.251
+2,limited line,normal again,104.27,104.27,answered,0.126,64,65.0,1.095
+2,limited line,normal again,114.92,114.93,answered,0.111,64,67.03,1.051
+2,limited line,normal again,117.974,117.977,answered,0.102,64,63.48,1.094
+2,limited line,normal again,119.678,119.679,answered,0.102,64,34.53,1.927
+2,limited line,normal again,119.991,119.992,answered,0.107,64,36.23,1.847

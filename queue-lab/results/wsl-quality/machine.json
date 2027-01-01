@@ -1,0 +1,8 @@
+{
+  "CPU": "Intel(R) Core(TM) Ultra 9 275HX (24 threads)",
+  "RAM": "15.3 GiB visible to Linux",
+  "OS": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "Engine": "llama.cpp v1.2.0, CPU only",
+  "Engine threads": 16,
+  "Code revision": "c853ff3"
+}

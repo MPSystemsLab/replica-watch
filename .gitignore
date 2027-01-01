@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+# Rebuilt from code by the commands in the README
+artifacts/
+logs/
+router/target/
+# Queue Lab downloads and builds (never commit weights, engine source or data sets)
+/queue-lab/engine/
+/queue-lab/models/
+/queue-lab/datasets/
+node_modules/

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Replica watch</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="data.js" defer></script>
+    <script defer src="recordings.js"></script>
+    <script defer src="network.js"></script>
+    <script defer src="replay.js"></script>
+    <script defer src="depth.js"></script>
+    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="depth.css" />
+    <link rel="stylesheet" href="replay.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="brand">
+          <svg viewBox="0 0 36 36" aria-hidden="true">
+            <path d="M2 13 18 3l16 10-16 9zM2 21l6-4 10 6 10-6 6 4-16 10z" /></svg
+          >Replica watch
+        </div>
+        <div class="right">
+          <a id="home" href="../index.html" hidden>← Portfolio</a><button id="guide">Guide</button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="head">
+        <div>
+          <div class="eyebrow">PROJECT 04</div>
+          <h1>What if one replica slows down?</h1>
+          <p>
+            A replica is a copy of the model service. Watch how the router shares requests between
+            copies.
+          </p>
+        </div>
+        <div class="right">
+          <button id="reset">Reset</button><button class="primary" id="save">Export JSON ↓</button>
+        </div>
+      </div>
+      <section class="rw" aria-label="Replica incident replay">
+        <div class="rw-picks">
+          <div role="group" aria-label="Choose an incident" class="rw-faults">
+            <button data-fault="slow">
+              <svg viewBox="0 0 24 24"><path d="M3 17a10 10 0 1 1 18 0M12 14l-5-4M12 14v1" /></svg
+              >Slow replica
+            </button>
+            <button data-fault="kill">
+              <svg viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5" /></svg>Crash
+            </button>
+            <button data-fault="freeze">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 2v20M3 7l18 10M21 7 3 17M9 4l3 3 3-3M9 20l3-3 3 3" /></svg
+              >Frozen replica
+            </button>
+            <button data-fault="kill-single">
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m9 9 6 6m0-6-6 6" /></svg
+              >Crash with one copy
+            </button>
+          </div>
+          <div class="rw-trials" role="group" aria-label="Trial to replay">
+            <span>Trial</span><button data-trial="0">01</button><button data-trial="1">02</button
+            ><button data-trial="2">03</button>
+          </div>
+        </div>
+        <div class="rw-stage">
+          <div class="rw-picture">
+            <div class="rw-top"><span id="rw-pool"></span><span id="rw-rate"></span></div>
+            <canvas id="rw-network" tabindex="0" role="img" aria-describedby="rw-hint"
+              >Router and replicas</canvas
+            >
+            <div class="rw-camera">
+              <span id="rw-hint">Drag to rotate · Select a replica</span
+              ><button id="rw-top" aria-pressed="false">Top view</button
+              ><button id="rw-reset" aria-label="Reset camera" title="Reset camera">↺</button>
+            </div>
+          </div>
+          <div class="rw-info">
+            <div class="rw-kicker" id="rw-chapter"></div>
+            <h2 id="rw-title"></h2>
+            <p id="rw-copy"></p>
+            <div class="rw-focus" id="rw-focus" hidden>
+              <span id="rw-detail"></span><button id="rw-clear">Show all</button>
+            </div>
+            <div id="rw-request" class="rw-request">
+              <div class="rw-rhead">
+                <button id="rw-prev" aria-label="Previous request">‹</button
+                ><label for="rw-row">Request</label
+                ><input id="rw-row" type="number" min="1" step="1" /><button
+                  id="rw-next"
+                  aria-label="Next request"
+                >
+                  ›</button
+                ><span id="rw-status"></span>
+              </div>
+              <div class="rw-value"><span id="rw-ms"></span><strong id="rw-result"></strong></div>
+              <div class="rw-scale"><span id="rw-bar"></span><i id="rw-mark"></i></div>
+              <div class="rw-path">
+                <span id="rw-route"></span
+                ><button id="rw-follow" title="Replay the wait at one tenth speed">
+                  ▶ Replay wait</button
+                ><span id="rw-limit-text"></span>
+              </div>
+              <div class="rw-shortcuts">
+                <button id="rw-issue">First retry</button><button id="rw-peak">Slowest reply</button
+                ><button id="rw-other">Compare crash →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="rw-transport">
+          <button id="rw-play">▶ Watch incident</button
+          ><button id="rw-toggle" aria-pressed="false">Resume</button
+          ><button id="rw-speed" aria-pressed="false">¼ speed</button>
+          <div class="rw-steps" role="group" aria-label="Jump to a stage">
+            <button data-stage="0">Before</button><button data-stage="1">Incident</button
+            ><button data-stage="2">Recovery</button>
+          </div>
+          <output id="rw-clock" for="rw-time"></output>
+        </div>
+        <div class="rw-graph">
+          <div class="rw-graphhead">
+            <strong>Response time</strong><span class="rw-key"><i></i>On time</span
+            ><span class="rw-key late"><i></i>Late</span
+            ><span class="rw-key fail"><i></i>Failed</span><span id="rw-graphnote"></span>
+          </div>
+          <div class="rw-plot">
+            <canvas id="rw-graph" aria-hidden="true"></canvas><i id="rw-needle"></i>
+            <input type="range" min="0" step="1" id="rw-time" aria-label="Incident timeline" />
+          </div>
+          <div class="rw-axis">
+            <span>0 s</span><span>8 s · Fault</span><span>16 s</span><span>24 s</span
+            ><span>30 s</span>
+          </div>
+        </div>
+        <div class="rw-bottom">
+          <div class="rw-scope"><span id="rw-trial"></span><span id="rw-counts"></span></div>
+          <label for="rw-limit"
+            >Deadline <input type="range" id="rw-limit" min="25" max="500" step="5" /><b
+              id="rw-cut"
+            ></b
+          ></label>
+        </div>
+        <details class="rw-guide">
+          <summary>How the replay works</summary>
+          <p>
+            Each replica runs a copy of the prediction service. Watch incident slows down near the
+            fault and skips quiet periods at the ends of the recording. The router chooses a copy
+            with room, favoring the least busy. It can try one other copy after an error or a 300 ms
+            timeout, if its retry budget allows. The caller’s deadline is a separate measure.
+          </p>
+          <p>
+            The fault starts around 8 seconds. Colors show the type of fault on replica 1. “In use”
+            is the last sampled router count. The labels count successful replies completed in the
+            last half second. Select a copy to compare its replies per second before and during the
+            incident. The comparison starts at 8 seconds and ends when the added delay stops or the
+            monitor sees all copies in use again. Moving lights illustrate traffic. Press 1, 2 or 3
+            on the model to inspect a replica. Arrow keys rotate the network.
+          </p>
+          <p>
+            The graph places each result at its completion time, calculated from its planned start
+            and measured duration. Red marks at the bottom are HTTP 503 errors. Drag to scrub or use
+            arrow keys. Request numbers follow planned start order within a trial. During playback,
+            the first retry or failure stays visible briefly. Replay wait follows the selected
+            request at one tenth speed. The marker shows the deadline, and only the end result is
+            recorded. The logs identify the final responder and attempt count. They omit the first
+            destination of a retry.
+          </p>
+          <p>
+            The replay follows one trial. The analysis below can combine all three. Changing the
+            deadline only reclassifies recorded results. These were local tests with simulated pump
+            data. The single-copy test used 30 requests per second, compared with 90 for the other
+            tests.
+          </p>
+        </details>
+        <span class="rw-sr" id="rw-live" role="status"></span>
+      </section>
+
+      <div class="layout">
+        <section class="panel setup">
+          <h2>Controls</h2>
+          <div id="controls"></div>
+          <p class="caption" id="note"></p>
+        </section>
+        <section id="out" aria-label="Results" aria-live="polite"></section>
+      </div>
+      <footer><span>Recorded experiment</span><span id="source"></span></footer>
+    </main>
+    <dialog id="modal">
+      <div class="line">
+        <h2>How it works</h2>
+        <button id="close" aria-label="Close guide">Close</button>
+      </div>
+      <div id="help"></div>
+    </dialog>
+  </body>
+</html>

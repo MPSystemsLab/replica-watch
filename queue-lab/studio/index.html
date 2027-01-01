@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Queue lab</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="brand">
+          <svg viewBox="0 0 36 36" aria-hidden="true">
+            <path d="M2 13 18 3l16 10-16 9zM2 21l6-4 10 6 10-6 6 4-16 10z" /></svg
+          >Queue lab
+        </div>
+        <div class="right">
+          <a id="home" href="../index.html" hidden>← Portfolio</a><button id="guide">Guide</button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="head">
+        <div>
+          <div class="eyebrow">PROJECT 05</div>
+          <h1>Local language models</h1>
+          <p>Choose how long callers can wait, then check a model’s answer against its source.</p>
+        </div>
+        <div class="right">
+          <button id="reset">Reset</button><button class="primary" id="save">Export JSON ↓</button>
+        </div>
+      </div>
+      <div class="layout">
+        <section class="panel setup">
+          <h2>Controls</h2>
+          <div id="controls"></div>
+          <p class="caption" id="note"></p>
+        </section>
+        <section id="out" aria-label="Results" aria-live="polite"></section>
+      </div>
+      <footer><span>Recorded experiment</span><span id="source"></span></footer>
+    </main>
+    <dialog id="modal">
+      <div class="line">
+        <h2>How it works</h2>
+        <button id="close" aria-label="Close guide">Close</button>
+      </div>
+      <div id="help"></div>
+    </dialog>
+  </body>
+</html>

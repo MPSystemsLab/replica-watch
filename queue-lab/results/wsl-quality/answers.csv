@@ -1,0 +1,2001 @@
+model,test,item,right,wrong_fields,reply
+1.5b-f16,notes,note-1,0,problem,"{""machine"": ""Conveyor 15"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-f16,notes,note-2,1,,"{""machine"": ""Press 10"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-f16,notes,note-3,1,,"{""machine"": ""Grinder 17"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-f16,notes,note-4,1,,"{""machine"": ""Conveyor 15"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": false}"
+1.5b-f16,notes,note-5,1,,"{""machine"": ""Packer 15"", ""problem"": ""noise"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-6,0,problem,"{""machine"": ""Grinder 1"", ""problem"": ""dead pressure reading"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-7,1,,"{""machine"": ""Conveyor 1"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-f16,notes,note-8,0,problem,"{""machine"": ""Packer 14"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": false}"
+1.5b-f16,notes,note-9,1,,"{""machine"": ""Mill 1"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-f16,notes,note-10,0,problem minutes_down,"{""machine"": ""Press 16"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": false}"
+1.5b-f16,notes,note-11,1,,"{""machine"": ""Conveyor 4"", ""problem"": ""noise"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-f16,notes,note-12,0,problem minutes_down,"{""machine"": ""Press 6"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": true}"
+1.5b-f16,notes,note-13,1,,"{""machine"": ""Conveyor 1"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-f16,notes,note-14,1,,"{""machine"": ""Press 19"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": false}"
+1.5b-f16,notes,note-15,1,,"{""machine"": ""Grinder 19"", ""problem"": ""noise"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-f16,notes,note-16,0,problem,"{""machine"": ""Grinder 7"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": false}"
+1.5b-f16,notes,note-17,1,,"{""machine"": ""Conveyor 4"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-f16,notes,note-18,0,problem,"{""machine"": ""Conveyor 16"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-f16,notes,note-19,1,,"{""machine"": ""Conveyor 20"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-f16,notes,note-20,1,,"{""machine"": ""Press 14"", ""problem"": ""overheating"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-f16,notes,note-21,1,,"{""machine"": ""Mill 19"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-f16,notes,note-22,1,,"{""machine"": ""Packer 19"", ""problem"": ""sensor"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-f16,notes,note-23,0,problem,"{""machine"": ""Packer 2"", ""problem"": ""dead pressure reading"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-24,0,minutes_down,"{""machine"": ""Mill 3"", ""problem"": ""noise"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-f16,notes,note-25,1,,"{""machine"": ""Mill 16"", ""problem"": ""noise"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-f16,notes,note-26,1,,"{""machine"": ""Conveyor 1"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-f16,notes,note-27,0,minutes_down,"{""machine"": ""Conveyor 13"", ""problem"": ""noise"", ""minutes_down"": 60, ""part_ordered"": false}"
+1.5b-f16,notes,note-28,1,,"{""machine"": ""Mill 3"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-f16,notes,note-29,1,,"{""machine"": ""Mill 12"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-f16,notes,note-30,0,minutes_down,"{""machine"": ""Conveyor 11"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": false}"
+1.5b-f16,notes,note-31,1,,"{""machine"": ""Conveyor 19"", ""problem"": ""overheating"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-f16,notes,note-32,0,minutes_down,"{""machine"": ""Press 9"", ""problem"": ""leak"", ""minutes_down"": 60, ""part_ordered"": false}"
+1.5b-f16,notes,note-33,0,minutes_down,"{""machine"": ""Conveyor 17"", ""problem"": ""jam"", ""minutes_down"": 60, ""part_ordered"": false}"
+1.5b-f16,notes,note-34,0,problem,"{""machine"": ""Mill 2"", ""problem"": ""jam"", ""minutes_down"": 40, ""part_ordered"": false}"
+1.5b-f16,notes,note-35,1,,"{""machine"": ""Conveyor 7"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-f16,notes,note-36,1,,"{""machine"": ""Conveyor 18"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-f16,notes,note-37,1,,"{""machine"": ""Lathe 16"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-f16,notes,note-38,0,minutes_down,"{""machine"": ""Grinder 17"", ""problem"": ""overheating"", ""minutes_down"": 150, ""part_ordered"": true}"
+1.5b-f16,notes,note-39,1,,"{""machine"": ""Packer 5"", ""problem"": ""noise"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-f16,notes,note-40,0,minutes_down,"{""machine"": ""Conveyor 7"", ""problem"": ""leak"", ""minutes_down"": 180, ""part_ordered"": true}"
+1.5b-f16,notes,note-41,1,,"{""machine"": ""Mill 11"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-f16,notes,note-42,1,,"{""machine"": ""Mill 14"", ""problem"": ""noise"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-f16,notes,note-43,0,minutes_down,"{""machine"": ""Press 18"", ""problem"": ""overheating"", ""minutes_down"": 61, ""part_ordered"": true}"
+1.5b-f16,notes,note-44,1,,"{""machine"": ""Grinder 8"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-f16,notes,note-45,1,,"{""machine"": ""Packer 20"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": false}"
+1.5b-f16,notes,note-46,0,minutes_down,"{""machine"": ""Conveyor 4"", ""problem"": ""leak"", ""minutes_down"": 150, ""part_ordered"": true}"
+1.5b-f16,notes,note-47,1,,"{""machine"": ""Grinder 4"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-f16,notes,note-48,1,,"{""machine"": ""Conveyor 8"", ""problem"": ""noise"", ""minutes_down"": 45, ""part_ordered"": false}"
+1.5b-f16,notes,note-49,1,,"{""machine"": ""Grinder 4"", ""problem"": ""noise"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-f16,notes,note-50,1,,"{""machine"": ""Press 5"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-f16,notes,note-51,1,,"{""machine"": ""Grinder 4"", ""problem"": ""sensor"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-52,0,problem,"{""machine"": ""Press 14"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-f16,notes,note-53,1,,"{""machine"": ""Grinder 19"", ""problem"": ""overheating"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-f16,notes,note-54,1,,"{""machine"": ""Lathe 7"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-f16,notes,note-55,0,problem,"{""machine"": ""Conveyor 14"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-f16,notes,note-56,1,,"{""machine"": ""Press 19"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-57,0,problem minutes_down,"{""machine"": ""Conveyor 1"", ""problem"": ""jam"", ""minutes_down"": 100, ""part_ordered"": true}"
+1.5b-f16,notes,note-58,1,,"{""machine"": ""Press 6"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-f16,notes,note-59,0,minutes_down,"{""machine"": ""Press 11"", ""problem"": ""noise"", ""minutes_down"": 150, ""part_ordered"": false}"
+1.5b-f16,notes,note-60,1,,"{""machine"": ""Grinder 1"", ""problem"": ""overheating"", ""minutes_down"": 45, ""part_ordered"": false}"
+1.5b-f16,notes,note-61,0,problem,"{""machine"": ""Packer 13"", ""problem"": ""dead pressure"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-f16,notes,note-62,1,,"{""machine"": ""Press 19"", ""problem"": ""overheating"", ""minutes_down"": 40, ""part_ordered"": false}"
+1.5b-f16,notes,note-63,0,minutes_down,"{""machine"": ""Packer 13"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-64,0,minutes_down,"{""machine"": ""Lathe 3"", ""problem"": ""jam"", ""minutes_down"": 60, ""part_ordered"": true}"
+1.5b-f16,notes,note-65,1,,"{""machine"": ""Packer 2"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": false} {""machine"": ""Grinder 8"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-f16,notes,note-66,0,minutes_down,"{""machine"": ""Grinder 18"", ""problem"": ""noise"", ""minutes_down"": 60, ""part_ordered"": true}"
+1.5b-f16,notes,note-67,1,,"{""machine"": ""Grinder 4"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": false}"
+1.5b-f16,notes,note-68,1,,"{""machine"": ""Grinder 7"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-69,1,,"{""machine"": ""Mill 18"", ""problem"": ""noise"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-70,1,,"{""machine"": ""Conveyor 13"", ""problem"": ""overheating"", ""minutes_down"": 70, ""part_ordered"": true}"
+1.5b-f16,notes,note-71,1,,"{""machine"": ""Conveyor 17"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-f16,notes,note-72,1,,"{""machine"": ""Packer 18"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-f16,notes,note-73,0,minutes_down,"{""machine"": ""Packer 14"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-74,1,,"{""machine"": ""Press 14"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-f16,notes,note-75,0,minutes_down,"{""machine"": ""Lathe 20"", ""problem"": ""leak"", ""minutes_down"": 150, ""part_ordered"": false}"
+1.5b-f16,notes,note-76,0,minutes_down,"{""machine"": ""Press 17"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-77,1,,"{""machine"": ""Conveyor 9"", ""problem"": ""noise"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-f16,notes,note-78,1,,"{""machine"": ""Lathe 4"", ""problem"": ""jam"", ""minutes_down"": 40, ""part_ordered"": false}"
+1.5b-f16,notes,note-79,1,,"{""machine"": ""Packer 8"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-f16,notes,note-80,1,,"{""machine"": ""Mill 14"", ""problem"": ""sensor"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-f16,notes,note-81,1,,"{""machine"": ""Press 6"", ""problem"": ""overheating"", ""minutes_down"": 40, ""part_ordered"": false}"
+1.5b-f16,notes,note-82,1,,"{""machine"": ""Lathe 11"", ""problem"": ""overheating"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-f16,notes,note-83,1,,"{""machine"": ""Conveyor 9"", ""problem"": ""overheating"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-f16,notes,note-84,0,problem,"{""machine"": ""Grinder 14"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-85,0,problem minutes_down,"{""machine"": ""Grinder 14"", ""problem"": ""jam"", ""minutes_down"": 61, ""part_ordered"": false}"
+1.5b-f16,notes,note-86,1,,"{""machine"": ""Press 7"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-f16,notes,note-87,1,,"{""machine"": ""Lathe 12"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-88,0,minutes_down,"{""machine"": ""Conveyor 10"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": false}"
+1.5b-f16,notes,note-89,0,minutes_down,"{""machine"": ""Mill 1"", ""problem"": ""noise"", ""minutes_down"": 150, ""part_ordered"": true}"
+1.5b-f16,notes,note-90,1,,"{""machine"": ""Grinder 19"", ""problem"": ""overheating"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-f16,notes,note-91,0,problem,"{""machine"": ""Press 17"", ""problem"": ""dead pressure reading"", ""minutes_down"": 45, ""part_ordered"": false}"
+1.5b-f16,notes,note-92,0,problem,"{""machine"": ""Press 18"", ""problem"": ""dead pressure reading"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-f16,notes,note-93,1,,"{""machine"": ""Packer 11"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-f16,notes,note-94,0,minutes_down,"{""machine"": ""Packer 16"", ""problem"": ""jam"", ""minutes_down"": 60, ""part_ordered"": false}"
+1.5b-f16,notes,note-95,1,,"{""machine"": ""Mill 16"", ""problem"": ""sensor"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-f16,notes,note-96,0,problem,"{""machine"": ""Press 3"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-f16,notes,note-97,0,minutes_down,"{""machine"": ""Conveyor 5"", ""problem"": ""overheating"", ""minutes_down"": 150, ""part_ordered"": true}"
+1.5b-f16,notes,note-98,1,,"{""machine"": ""Conveyor 17"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-f16,notes,note-99,1,,"{""machine"": ""Mill 6"", ""problem"": ""noise"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-f16,notes,note-100,0,minutes_down,"{""machine"": ""Press 6"", ""problem"": ""overheating"", ""minutes_down"": 180, ""part_ordered"": false}"
+1.5b-f16,questions,Mercury_7251720,1,,D
+1.5b-f16,questions,Mercury_7033530,1,,A
+1.5b-f16,questions,Mercury_179218,1,,D
+1.5b-f16,questions,Mercury_7094675,1,,A
+1.5b-f16,questions,Mercury_7206010,1,,B
+1.5b-f16,questions,Mercury_SC_402270,1,,D
+1.5b-f16,questions,Mercury_415684,1,,C
+1.5b-f16,questions,VASoL_2009_5_22,1,,D
+1.5b-f16,questions,MCAS_2004_5_14,1,,A
+1.5b-f16,questions,VASoL_2008_5_5,1,,C
+1.5b-f16,questions,MCAS_2004_9_4,0,,C
+1.5b-f16,questions,Mercury_SC_400306,1,,B
+1.5b-f16,questions,CSZ_2004_5_CSZ10100,1,,D
+1.5b-f16,questions,Mercury_7037380,1,,B
+1.5b-f16,questions,MCAS_8_2015_17,1,,C
+1.5b-f16,questions,AIMS_2009_8_26,1,,D
+1.5b-f16,questions,VASoL_2007_3_15,1,,C
+1.5b-f16,questions,VASoL_2009_5_3,1,,A
+1.5b-f16,questions,NYSEDREGENTS_2010_4_7,1,,A
+1.5b-f16,questions,ACTAAP_2009_5_1,1,,A
+1.5b-f16,questions,Mercury_7211505,1,,A
+1.5b-f16,questions,Mercury_SC_407507,1,,B
+1.5b-f16,questions,NYSEDREGENTS_2013_8_41,1,,D
+1.5b-f16,questions,Mercury_SC_408425,1,,B
+1.5b-f16,questions,Mercury_SC_400298,1,,A
+1.5b-f16,questions,MCAS_2011_5_15,1,,C
+1.5b-f16,questions,Mercury_SC_405200,1,,D
+1.5b-f16,questions,Mercury_7198993,1,,C
+1.5b-f16,questions,NYSEDREGENTS_2008_4_7,1,,D
+1.5b-f16,questions,Mercury_7216668,1,,C
+1.5b-f16,questions,NCEOGA_2013_8_36,1,,D
+1.5b-f16,questions,Mercury_SC_401838,1,,C
+1.5b-f16,questions,OHAT_2008_8_15,1,,B
+1.5b-f16,questions,Mercury_7248150,1,,A
+1.5b-f16,questions,NYSEDREGENTS_2010_8_30,1,,B
+1.5b-f16,questions,CSZ20334,1,,A
+1.5b-f16,questions,Mercury_400574,1,,D
+1.5b-f16,questions,Mercury_SC_415352,1,,A
+1.5b-f16,questions,Mercury_417569,0,,D
+1.5b-f16,questions,TIMSS_2007_8_pg130,0,,A
+1.5b-f16,questions,Mercury_7205363,1,,A
+1.5b-f16,questions,MEAP_2004_8_1,1,,B
+1.5b-f16,questions,Mercury_183925,1,,D
+1.5b-f16,questions,Mercury_SC_400987,1,,B
+1.5b-f16,questions,Mercury_7114923,1,,C
+1.5b-f16,questions,Mercury_SC_415071,1,,B
+1.5b-f16,questions,MCAS_1999_8_33,1,,B
+1.5b-f16,questions,NYSEDREGENTS_2012_4_7,1,,C
+1.5b-f16,questions,CSZ20228,1,,C
+1.5b-f16,questions,Mercury_7239138,1,,A
+1.5b-f16,questions,Mercury_7120820,1,,C
+1.5b-f16,questions,MCAS_2006_9_38,1,,B
+1.5b-f16,questions,Mercury_SC_405199,1,,B
+1.5b-f16,questions,NYSEDREGENTS_2008_8_2,1,,B
+1.5b-f16,questions,MSA_2012_8_36,1,,C
+1.5b-f16,questions,MCAS_2000_8_23,1,,A
+1.5b-f16,questions,MCAS_2000_4_32,1,,C
+1.5b-f16,questions,Mercury_SC_401307,1,,C
+1.5b-f16,questions,Mercury_SC_410877,1,,D
+1.5b-f16,questions,Mercury_7212940,1,,B
+1.5b-f16,questions,MCAS_2004_8_20,1,,A
+1.5b-f16,questions,Mercury_7145950,1,,A
+1.5b-f16,questions,Mercury_406785,0,,D
+1.5b-f16,questions,Mercury_7222408,1,,B
+1.5b-f16,questions,Mercury_7206605,1,,B
+1.5b-f16,questions,Mercury_404107,1,,B
+1.5b-f16,questions,NYSEDREGENTS_2008_4_6,1,,B
+1.5b-f16,questions,Mercury_7034773,1,,C
+1.5b-f16,questions,Mercury_7016415,1,,C
+1.5b-f16,questions,Mercury_SC_401143,1,,C
+1.5b-f16,questions,Mercury_SC_401288,1,,A
+1.5b-f16,questions,Mercury_7148155,1,,B
+1.5b-f16,questions,Mercury_7071610,1,,D
+1.5b-f16,questions,Mercury_7108063,1,,B
+1.5b-f16,questions,MCAS_1999_4_25,1,,B
+1.5b-f16,questions,Mercury_7128660,1,,C
+1.5b-f16,questions,MCAS_2000_8_9,1,,B
+1.5b-f16,questions,Mercury_7282135,1,,C
+1.5b-f16,questions,Mercury_7056648,1,,B
+1.5b-f16,questions,Mercury_7161298,1,,B
+1.5b-f16,questions,NYSEDREGENTS_2010_8_34,1,,C
+1.5b-f16,questions,Mercury_7238928,0,,A
+1.5b-f16,questions,Mercury_7017185,1,,A
+1.5b-f16,questions,Mercury_7122973,1,,B
+1.5b-f16,questions,Mercury_SC_405935,1,,B
+1.5b-f16,questions,NYSEDREGENTS_2013_8_22,1,,A
+1.5b-f16,questions,Mercury_401215,1,,C
+1.5b-f16,questions,MCAS_2005_5_12,1,,C
+1.5b-f16,questions,Mercury_7043085,1,,B
+1.5b-f16,questions,Mercury_7230423,1,,A
+1.5b-f16,questions,Mercury_7283693,0,,D
+1.5b-f16,questions,Mercury_7015890,1,,B
+1.5b-f16,questions,Mercury_SC_416096,1,,A
+1.5b-f16,questions,Mercury_184380,1,,A
+1.5b-f16,questions,Mercury_7247853,1,,A
+1.5b-f16,questions,Mercury_7205748,1,,D
+1.5b-f16,questions,Mercury_SC_400529,0,,B
+1.5b-f16,questions,NYSEDREGENTS_2008_8_4,1,,C
+1.5b-f16,questions,Mercury_SC_400848,1,,D
+1.5b-f16,questions,NYSEDREGENTS_2012_4_8,1,,A
+1.5b-f16,questions,NYSEDREGENTS_2013_4_4,1,,A
+1.5b-f16,questions,VASoL_2009_3_28,1,,B
+1.5b-f16,questions,MCAS_2004_8_25,0,,B
+1.5b-f16,questions,Mercury_400363,1,,A
+1.5b-f16,questions,Mercury_SC_400173,1,,A
+1.5b-f16,questions,Mercury_7191520,1,,B
+1.5b-f16,questions,NYSEDREGENTS_2015_8_8,1,,D
+1.5b-f16,questions,MEAP_2005_5_16,1,,C
+1.5b-f16,questions,Mercury_179200,1,,A
+1.5b-f16,questions,Mercury_SC_402079,1,,D
+1.5b-f16,questions,Mercury_7106785,1,,C
+1.5b-f16,questions,TIMSS_2011_4_pg42,1,,B
+1.5b-f16,questions,Mercury_7128870,1,,A
+1.5b-f16,questions,Mercury_7222863,1,,D
+1.5b-f16,questions,MCAS_2010_8_12019,1,,B
+1.5b-f16,questions,Mercury_7041528,1,,B
+1.5b-f16,questions,Mercury_7199045,1,,A
+1.5b-f16,questions,CSZ_2008_8_29,1,,C
+1.5b-f16,questions,Mercury_SC_400663,1,,A
+1.5b-f16,questions,Mercury_SC_407692,1,,B
+1.5b-f16,questions,Mercury_7009573,1,,B
+1.5b-f16,questions,TIMSS_2003_4_pg20,1,,A
+1.5b-f16,questions,ACTAAP_2012_7_14,1,,A
+1.5b-f16,questions,Mercury_7041300,1,,D
+1.5b-f16,questions,TIMSS_2007_8_pg33,1,,B
+1.5b-f16,questions,Mercury_7009608,1,,C
+1.5b-f16,questions,Mercury_SC_407608,1,,C
+1.5b-f16,questions,Mercury_SC_414155,1,,D
+1.5b-f16,questions,Mercury_SC_402124,1,,A
+1.5b-f16,questions,Mercury_400099,1,,C
+1.5b-f16,questions,NYSEDREGENTS_2013_4_24,1,,A
+1.5b-f16,questions,Mercury_7210158,1,,B
+1.5b-f16,questions,Mercury_SC_402241,1,,D
+1.5b-f16,questions,Mercury_LBS10795,0,,B
+1.5b-f16,questions,Mercury_SC_408857,1,,B
+1.5b-f16,questions,OHAT_2009_5_42,1,,B
+1.5b-f16,questions,Mercury_7093013,1,,D
+1.5b-f16,questions,TIMSS_2011_8_pg74,1,,B
+1.5b-f16,questions,Mercury_SC_402261,1,,C
+1.5b-f16,questions,Mercury_SC_LBS10688,1,,C
+1.5b-f16,questions,Mercury_400837,1,,A
+1.5b-f16,questions,NYSEDREGENTS_2010_4_25,1,,C
+1.5b-f16,questions,Mercury_7206063,0,,B
+1.5b-f16,questions,Mercury_7267908,1,,A
+1.5b-f16,questions,Mercury_7092365,1,,B
+1.5b-f16,questions,Mercury_7217980,1,,D
+1.5b-f16,questions,VASoL_2007_5_30,1,,D
+1.5b-f16,questions,Mercury_SC_400851,1,,D
+1.5b-f16,questions,VASoL_2008_5_14,1,,B
+1.5b-f16,questions,Mercury_7217333,1,,C
+1.5b-f16,questions,MCAS_2004_8_5,1,,B
+1.5b-f16,questions,VASoL_2009_3_21,1,,C
+1.5b-f16,questions,Mercury_SC_410619,1,,C
+1.5b-f16,questions,NYSEDREGENTS_2012_4_20,1,,D
+1.5b-f16,questions,NYSEDREGENTS_2008_8_16,1,,B
+1.5b-f16,questions,Mercury_7234115,1,,A
+1.5b-f16,questions,Mercury_7188213,1,,D
+1.5b-f16,questions,TIMSS_2003_8_pg44,1,,D
+1.5b-f16,questions,Mercury_SC_402077,1,,C
+1.5b-f16,questions,NYSEDREGENTS_2010_8_7,1,,C
+1.5b-f16,questions,NYSEDREGENTS_2015_8_33,1,,D
+1.5b-f16,questions,Mercury_401762,1,,D
+1.5b-f16,questions,Mercury_7228305,1,,D
+1.5b-f16,questions,Mercury_405771,1,,C
+1.5b-f16,questions,Mercury_7092208,1,,A
+1.5b-f16,questions,Mercury_7217683,1,,D
+1.5b-f16,questions,Mercury_7086765,1,,B
+1.5b-f16,questions,TIMSS_1995_8_K15,1,,D
+1.5b-f16,questions,Mercury_410598,1,,B
+1.5b-f16,questions,LEAP__8_10368,1,,C
+1.5b-f16,questions,Mercury_406923,1,,C
+1.5b-f16,questions,Mercury_SC_400186,1,,D
+1.5b-f16,questions,AKDE&ED_2008_4_33,0,,B
+1.5b-f16,questions,Mercury_7171535,1,,D
+1.5b-f16,questions,MCAS_2004_5_8,0,,A
+1.5b-f16,questions,ACTAAP_2014_5_4,1,,C
+1.5b-f16,questions,TIMSS_1995_8_L5,1,,B
+1.5b-f16,questions,ACTAAP_2010_5_5,1,,C
+1.5b-f16,questions,Mercury_7179865,1,,B
+1.5b-f16,questions,Mercury_416468,0,,A
+1.5b-f16,questions,MCAS_2012_8_23650,1,,B
+1.5b-f16,questions,Mercury_7100748,1,,D
+1.5b-f16,questions,TIMSS_2007_4_pg64,1,,A
+1.5b-f16,questions,LEAP__5_10319,0,,B
+1.5b-f16,questions,Mercury_7247048,1,,B
+1.5b-f16,questions,MDSA_2009_8_37,1,,C
+1.5b-f16,questions,MSA_2015_5_34,1,,D
+1.5b-f16,questions,Mercury_7110215,1,,D
+1.5b-f16,questions,Mercury_SC_410624,1,,A
+1.5b-f16,questions,Mercury_SC_416110,1,,D
+1.5b-f16,questions,Mercury_7201040,1,,D
+1.5b-f16,questions,Mercury_7008155,1,,B
+1.5b-f16,questions,NYSEDREGENTS_2010_4_2,1,,B
+1.5b-f16,questions,Mercury_SC_401642,1,,A
+1.5b-f16,questions,ACTAAP_2013_7_10,1,,C
+1.5b-f16,questions,MEA_2013_5_7,1,,A
+1.5b-f16,questions,MDSA_2011_8_13,1,,D
+1.5b-f16,questions,Mercury_7217875,1,,C
+1.5b-f16,questions,Mercury_401240,1,,C
+1.5b-f16,questions,Mercury_7026810,1,,C
+1.5b-f16,questions,Mercury_SC_407441,1,,D
+1.5b-f16,questions,MEA_2016_8_2,1,,B
+1.5b-f16,questions,Mercury_7056910,1,,B
+1.5b-f16,questions,Mercury_7090755,1,,A
+1.5b-f16,questions,Mercury_LBS10778,1,,A
+1.5b-f16,questions,Mercury_SC_401817,1,,B
+1.5b-f16,questions,Mercury_7071663,1,,B
+1.5b-f16,questions,MDSA_2009_8_36,0,,D
+1.5b-f16,questions,Mercury_405895,1,,C
+1.5b-f16,questions,Mercury_7270130,1,,A
+1.5b-f16,questions,Mercury_7200148,1,,D
+1.5b-f16,questions,ACTAAP_2010_7_10,1,,C
+1.5b-f16,questions,Mercury_SC_408439,1,,A
+1.5b-f16,questions,Mercury_7037678,1,,D
+1.5b-f16,questions,Mercury_SC_409038,1,,A
+1.5b-f16,questions,MCAS_2005_5_33,1,,D
+1.5b-f16,questions,Mercury_7179340,0,,A
+1.5b-f16,questions,NYSEDREGENTS_2013_8_16,1,,A
+1.5b-f16,questions,Mercury_SC_401211,1,,B
+1.5b-f16,questions,Mercury_7233345,0,,C
+1.5b-f16,questions,MCAS_2000_4_11,1,,A
+1.5b-f16,questions,Mercury_7008383,1,,C
+1.5b-f16,questions,Mercury_7024745,1,,D
+1.5b-f16,questions,Mercury_7024938,1,,D
+1.5b-f16,questions,Mercury_SC_400871,1,,D
+1.5b-f16,questions,AKDE&ED_2008_8_51,1,,A
+1.5b-f16,questions,AKDE&ED_2008_8_50,1,,B
+1.5b-f16,questions,Mercury_7235848,1,,D
+1.5b-f16,questions,Mercury_7283885,0,,C
+1.5b-f16,questions,MSA_2012_8_29,1,,A
+1.5b-f16,questions,Mercury_7216983,1,,C
+1.5b-f16,questions,MDSA_2011_8_39,1,,A
+1.5b-f16,questions,Mercury_7008593,1,,A
+1.5b-f16,questions,Mercury_7057243,0,,A
+1.5b-f16,questions,Mercury_7160528,1,,D
+1.5b-f16,questions,MCAS_2003_8_10,1,,B
+1.5b-f16,questions,Mercury_7043978,1,,B
+1.5b-f16,questions,Mercury_7239733,1,,D
+1.5b-f16,questions,Mercury_7172813,1,,C
+1.5b-f16,questions,Mercury_415267,1,,D
+1.5b-f16,questions,NYSEDREGENTS_2013_8_7,1,,B
+1.5b-f16,questions,Mercury_412695,1,,A
+1.5b-f16,questions,Mercury_180863,0,,B
+1.5b-f16,questions,Mercury_7032848,1,,C
+1.5b-f16,questions,Mercury_SC_401774,1,,B
+1.5b-f16,questions,NYSEDREGENTS_2012_8_14,1,,A
+1.5b-f16,questions,Mercury_7214428,0,,B
+1.5b-f16,questions,Mercury_SC_410835,1,,C
+1.5b-f16,questions,MCAS_2004_5_25,1,,C
+1.5b-f16,questions,Mercury_7007770,1,,D
+1.5b-f16,questions,Mercury_7014385,1,,C
+1.5b-f16,questions,NYSEDREGENTS_2015_8_6,1,,A
+1.5b-f16,questions,Mercury_SC_400115,1,,C
+1.5b-f16,questions,MCAS_1999_8_32,0,,B
+1.5b-f16,questions,Mercury_7008698,1,,A
+1.5b-f16,questions,Mercury_190190,0,,B
+1.5b-f16,questions,VASoL_2009_3_7,1,,A
+1.5b-f16,questions,Mercury_7092278,1,,C
+1.5b-f16,questions,LEAP__5_10309,1,,A
+1.5b-f16,questions,Mercury_7252263,1,,B
+1.5b-f16,questions,Mercury_416405,1,,C
+1.5b-f16,questions,TIMSS_2003_4_pg34,1,,B
+1.5b-f16,questions,Mercury_SC_413632,1,,B
+1.5b-f16,questions,Mercury_SC_401238,1,,D
+1.5b-f16,questions,VASoL_2008_3_33,1,,C
+1.5b-f16,questions,NYSEDREGENTS_2015_4_8,1,,D
+1.5b-f16,questions,Mercury_7041930,0,,C
+1.5b-f16,questions,ACTAAP_2008_5_15,1,,A
+1.5b-f16,questions,Mercury_7212048,1,,A
+1.5b-f16,questions,Mercury_7115098,1,,A
+1.5b-f16,questions,Mercury_417589,1,,C
+1.5b-f16,questions,Mercury_7145583,1,,B
+1.5b-f16,questions,VASoL_2007_3_18,1,,C
+1.5b-f16,questions,VASoL_2010_5_15,1,,C
+1.5b-f16,questions,NYSEDREGENTS_2015_4_14,1,,C
+1.5b-f16,questions,MCAS_2009_5_6512,1,,C
+1.5b-f16,questions,Mercury_7219118,1,,C
+1.5b-f16,questions,Mercury_SC_409574,1,,B
+1.5b-f16,questions,VASoL_2008_5_40,1,,A
+1.5b-f16,questions,Mercury_7140298,1,,B
+1.5b-f16,questions,Mercury_SC_401283,1,,B
+1.5b-f16,questions,Mercury_405948,1,,A
+1.5b-f16,questions,Mercury_7174003,1,,B
+1.5b-f16,questions,Mercury_SC_402630,1,,D
+1.5b-f16,questions,Mercury_7015680,0,,A
+1.5b-f16,questions,TAKS_2009_5_21,1,,B
+1.5b-f16,questions,Mercury_7084595,1,,D
+1.5b-f16,questions,Mercury_7179288,0,,A
+1.5b-f16,questions,Mercury_7263428,1,,C
+1.5b-f16,questions,VASoL_2011_5_25,1,,D
+1.5b-f16,questions,TAKS_2009_8_12,1,,B
+1.5b-f16,questions,TAKS_2009_8_17,1,,C
+1.5b-f16,questions,MCAS_2003_8_26,1,,C
+1.5b-f16,questions,NYSEDREGENTS_2008_8_14,1,,D
+1.5b-f16,questions,Mercury_LBS10287,1,,D
+1.5b-f16,questions,Mercury_SC_409142,1,,D
+1.5b-f16,questions,Mercury_416672,1,,B
+1.5b-f16,questions,Mercury_7170643,1,,A
+1.5b-f16,questions,Mercury_SC_401253,1,,C
+1.5b-f16,questions,Mercury_SC_402614,1,,A
+1.5b-q8,notes,note-1,0,problem,"{""machine"": ""Conveyor 15"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q8,notes,note-2,1,,"{""machine"": ""Press 10"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-q8,notes,note-3,1,,"{""machine"": ""Grinder 17"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-q8,notes,note-4,1,,"{""machine"": ""Conveyor 15"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": false}"
+1.5b-q8,notes,note-5,1,,"{""machine"": ""Packer 15"", ""problem"": ""noise"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-6,0,problem,"{""machine"": ""Grinder 1"", ""problem"": ""dead pressure"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-7,1,,"{""machine"": ""Conveyor 1"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q8,notes,note-8,0,problem,"{""machine"": ""Packer 14"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": false}"
+1.5b-q8,notes,note-9,1,,"{""machine"": ""Mill 1"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q8,notes,note-10,0,problem minutes_down,"{""machine"": ""Press 16"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": false}"
+1.5b-q8,notes,note-11,1,,"{""machine"": ""Conveyor 4"", ""problem"": ""noise"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q8,notes,note-12,0,problem minutes_down,"{""machine"": ""Press 6"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": true}"
+1.5b-q8,notes,note-13,1,,"{""machine"": ""Conveyor 1"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-q8,notes,note-14,1,,"{""machine"": ""Press 19"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": false}"
+1.5b-q8,notes,note-15,1,,"{""machine"": ""Grinder 19"", ""problem"": ""noise"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q8,notes,note-16,0,problem,"{""machine"": ""Grinder 7"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": false}"
+1.5b-q8,notes,note-17,1,,"{""machine"": ""Conveyor 4"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q8,notes,note-18,0,problem,"{""machine"": ""Conveyor 16"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q8,notes,note-19,1,,"{""machine"": ""Conveyor 20"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q8,notes,note-20,1,,"{""machine"": ""Press 14"", ""problem"": ""overheating"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-q8,notes,note-21,1,,"{""machine"": ""Mill 19"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-q8,notes,note-22,1,,"{""machine"": ""Packer 19"", ""problem"": ""sensor"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-q8,notes,note-23,0,problem,"{""machine"": ""Packer 2"", ""problem"": ""dead pressure"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-24,0,minutes_down,"{""machine"": ""Mill 3"", ""problem"": ""noise"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q8,notes,note-25,1,,"{""machine"": ""Mill 16"", ""problem"": ""noise"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-q8,notes,note-26,1,,"{""machine"": ""Conveyor 1"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q8,notes,note-27,0,minutes_down,"{""machine"": ""Conveyor 13"", ""problem"": ""noise"", ""minutes_down"": 60, ""part_ordered"": false}"
+1.5b-q8,notes,note-28,1,,"{""machine"": ""Mill 3"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q8,notes,note-29,1,,"{""machine"": ""Mill 12"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q8,notes,note-30,0,minutes_down,"{""machine"": ""Conveyor 11"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": false}"
+1.5b-q8,notes,note-31,1,,"{""machine"": ""Conveyor 19"", ""problem"": ""overheating"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q8,notes,note-32,0,minutes_down,"{""machine"": ""Press 9"", ""problem"": ""leak"", ""minutes_down"": 60, ""part_ordered"": false}"
+1.5b-q8,notes,note-33,0,minutes_down,"{""machine"": ""Conveyor 17"", ""problem"": ""jam"", ""minutes_down"": 60, ""part_ordered"": false}"
+1.5b-q8,notes,note-34,0,problem,"{""machine"": ""Mill 2"", ""problem"": ""jam"", ""minutes_down"": 40, ""part_ordered"": false}"
+1.5b-q8,notes,note-35,1,,"{""machine"": ""Conveyor 7"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q8,notes,note-36,1,,"{""machine"": ""Conveyor 18"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q8,notes,note-37,1,,"{""machine"": ""Lathe 16"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q8,notes,note-38,0,minutes_down,"{""machine"": ""Grinder 17"", ""problem"": ""overheating"", ""minutes_down"": 150, ""part_ordered"": true}"
+1.5b-q8,notes,note-39,1,,"{""machine"": ""Packer 5"", ""problem"": ""noise"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q8,notes,note-40,0,minutes_down,"{""machine"": ""Conveyor 7"", ""problem"": ""leak"", ""minutes_down"": 180, ""part_ordered"": true}"
+1.5b-q8,notes,note-41,1,,"{""machine"": ""Mill 11"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-q8,notes,note-42,1,,"{""machine"": ""Mill 14"", ""problem"": ""noise"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-q8,notes,note-43,0,minutes_down,"{""machine"": ""Press 18"", ""problem"": ""overheating"", ""minutes_down"": 61, ""part_ordered"": true}"
+1.5b-q8,notes,note-44,1,,"{""machine"": ""Grinder 8"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q8,notes,note-45,0,part_ordered,"{""machine"": ""Packer 20"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q8,notes,note-46,0,minutes_down,"{""machine"": ""Conveyor 4"", ""problem"": ""leak"", ""minutes_down"": 150, ""part_ordered"": true}"
+1.5b-q8,notes,note-47,1,,"{""machine"": ""Grinder 4"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q8,notes,note-48,1,,"{""machine"": ""Conveyor 8"", ""problem"": ""noise"", ""minutes_down"": 45, ""part_ordered"": false}"
+1.5b-q8,notes,note-49,1,,"{""machine"": ""Grinder 4"", ""problem"": ""noise"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-q8,notes,note-50,1,,"{""machine"": ""Press 5"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-q8,notes,note-51,1,,"{""machine"": ""Grinder 4"", ""problem"": ""sensor"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-52,0,problem,"{""machine"": ""Press 14"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q8,notes,note-53,1,,"{""machine"": ""Grinder 19"", ""problem"": ""overheating"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-q8,notes,note-54,1,,"{""machine"": ""Lathe 7"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q8,notes,note-55,0,problem,"{""machine"": ""Conveyor 14"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q8,notes,note-56,1,,"{""machine"": ""Press 19"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-57,0,problem minutes_down,"{""machine"": ""Conveyor 1"", ""problem"": ""jam"", ""minutes_down"": 100, ""part_ordered"": true}"
+1.5b-q8,notes,note-58,1,,"{""machine"": ""Press 6"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q8,notes,note-59,0,minutes_down,"{""machine"": ""Press 11"", ""problem"": ""noise"", ""minutes_down"": 150, ""part_ordered"": false}"
+1.5b-q8,notes,note-60,1,,"{""machine"": ""Grinder 1"", ""problem"": ""overheating"", ""minutes_down"": 45, ""part_ordered"": false}"
+1.5b-q8,notes,note-61,0,problem,"{""machine"": ""Packer 13"", ""problem"": ""dead pressure"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q8,notes,note-62,1,,"{""machine"": ""Press 19"", ""problem"": ""overheating"", ""minutes_down"": 40, ""part_ordered"": false}"
+1.5b-q8,notes,note-63,0,minutes_down,"{""machine"": ""Packer 13"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-64,0,minutes_down,"{""machine"": ""Lathe 3"", ""problem"": ""jam"", ""minutes_down"": 60, ""part_ordered"": true}"
+1.5b-q8,notes,note-65,1,,"{""machine"": ""Packer 2"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": false} {""machine"": ""Grinder 8"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-q8,notes,note-66,0,minutes_down,"{""machine"": ""Grinder 18"", ""problem"": ""noise"", ""minutes_down"": 60, ""part_ordered"": true}"
+1.5b-q8,notes,note-67,1,,"{""machine"": ""Grinder 4"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": false}"
+1.5b-q8,notes,note-68,1,,"{""machine"": ""Grinder 7"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-69,1,,"{""machine"": ""Mill 18"", ""problem"": ""noise"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-70,1,,"{""machine"": ""Conveyor 13"", ""problem"": ""overheating"", ""minutes_down"": 70, ""part_ordered"": true}"
+1.5b-q8,notes,note-71,1,,"{""machine"": ""Conveyor 17"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-q8,notes,note-72,1,,"{""machine"": ""Packer 18"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-q8,notes,note-73,0,minutes_down,"{""machine"": ""Packer 14"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-74,1,,"{""machine"": ""Press 14"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q8,notes,note-75,0,minutes_down,"{""machine"": ""Lathe 20"", ""problem"": ""leak"", ""minutes_down"": 150, ""part_ordered"": false}"
+1.5b-q8,notes,note-76,0,minutes_down,"{""machine"": ""Press 17"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-77,1,,"{""machine"": ""Conveyor 9"", ""problem"": ""noise"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-q8,notes,note-78,1,,"{""machine"": ""Lathe 4"", ""problem"": ""jam"", ""minutes_down"": 40, ""part_ordered"": false}"
+1.5b-q8,notes,note-79,1,,"{""machine"": ""Packer 8"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q8,notes,note-80,1,,"{""machine"": ""Mill 14"", ""problem"": ""sensor"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-q8,notes,note-81,1,,"{""machine"": ""Press 6"", ""problem"": ""overheating"", ""minutes_down"": 40, ""part_ordered"": false}"
+1.5b-q8,notes,note-82,1,,"{""machine"": ""Lathe 11"", ""problem"": ""overheating"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q8,notes,note-83,1,,"{""machine"": ""Conveyor 9"", ""problem"": ""overheating"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-q8,notes,note-84,0,problem,"{""machine"": ""Grinder 14"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-85,0,problem minutes_down,"{""machine"": ""Grinder 14"", ""problem"": ""jam"", ""minutes_down"": 61, ""part_ordered"": false}"
+1.5b-q8,notes,note-86,1,,"{""machine"": ""Press 7"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-q8,notes,note-87,1,,"{""machine"": ""Lathe 12"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-88,0,minutes_down,"{""machine"": ""Conveyor 10"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": false}"
+1.5b-q8,notes,note-89,0,minutes_down,"{""machine"": ""Mill 1"", ""problem"": ""noise"", ""minutes_down"": 150, ""part_ordered"": true}"
+1.5b-q8,notes,note-90,1,,"{""machine"": ""Grinder 19"", ""problem"": ""overheating"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q8,notes,note-91,0,problem,"{""machine"": ""Press 17"", ""problem"": ""dead pressure reading"", ""minutes_down"": 45, ""part_ordered"": false}"
+1.5b-q8,notes,note-92,0,problem,"{""machine"": ""Press 18"", ""problem"": ""dead pressure reading"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q8,notes,note-93,1,,"{""machine"": ""Packer 11"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q8,notes,note-94,0,minutes_down,"{""machine"": ""Packer 16"", ""problem"": ""jam"", ""minutes_down"": 61, ""part_ordered"": false}"
+1.5b-q8,notes,note-95,1,,"{""machine"": ""Mill 16"", ""problem"": ""sensor"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q8,notes,note-96,0,problem,"{""machine"": ""Press 3"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-q8,notes,note-97,0,minutes_down,"{""machine"": ""Conveyor 5"", ""problem"": ""overheating"", ""minutes_down"": 150, ""part_ordered"": true}"
+1.5b-q8,notes,note-98,1,,"{""machine"": ""Conveyor 17"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-q8,notes,note-99,1,,"{""machine"": ""Mill 6"", ""problem"": ""noise"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-q8,notes,note-100,0,minutes_down,"{""machine"": ""Press 6"", ""problem"": ""overheating"", ""minutes_down"": 180, ""part_ordered"": false}"
+1.5b-q8,questions,Mercury_7251720,1,,D
+1.5b-q8,questions,Mercury_7033530,1,,A
+1.5b-q8,questions,Mercury_179218,1,,D
+1.5b-q8,questions,Mercury_7094675,1,,A
+1.5b-q8,questions,Mercury_7206010,1,,B
+1.5b-q8,questions,Mercury_SC_402270,1,,D
+1.5b-q8,questions,Mercury_415684,1,,C
+1.5b-q8,questions,VASoL_2009_5_22,1,,D
+1.5b-q8,questions,MCAS_2004_5_14,1,,A
+1.5b-q8,questions,VASoL_2008_5_5,1,,C
+1.5b-q8,questions,MCAS_2004_9_4,0,,C
+1.5b-q8,questions,Mercury_SC_400306,1,,B
+1.5b-q8,questions,CSZ_2004_5_CSZ10100,1,,D
+1.5b-q8,questions,Mercury_7037380,1,,B
+1.5b-q8,questions,MCAS_8_2015_17,1,,C
+1.5b-q8,questions,AIMS_2009_8_26,1,,D
+1.5b-q8,questions,VASoL_2007_3_15,1,,C
+1.5b-q8,questions,VASoL_2009_5_3,1,,A
+1.5b-q8,questions,NYSEDREGENTS_2010_4_7,1,,A
+1.5b-q8,questions,ACTAAP_2009_5_1,1,,A
+1.5b-q8,questions,Mercury_7211505,1,,A
+1.5b-q8,questions,Mercury_SC_407507,1,,B
+1.5b-q8,questions,NYSEDREGENTS_2013_8_41,1,,D
+1.5b-q8,questions,Mercury_SC_408425,1,,B
+1.5b-q8,questions,Mercury_SC_400298,1,,A
+1.5b-q8,questions,MCAS_2011_5_15,1,,C
+1.5b-q8,questions,Mercury_SC_405200,1,,D
+1.5b-q8,questions,Mercury_7198993,1,,C
+1.5b-q8,questions,NYSEDREGENTS_2008_4_7,1,,D
+1.5b-q8,questions,Mercury_7216668,1,,C
+1.5b-q8,questions,NCEOGA_2013_8_36,1,,D
+1.5b-q8,questions,Mercury_SC_401838,1,,C
+1.5b-q8,questions,OHAT_2008_8_15,1,,B
+1.5b-q8,questions,Mercury_7248150,1,,A
+1.5b-q8,questions,NYSEDREGENTS_2010_8_30,1,,B
+1.5b-q8,questions,CSZ20334,1,,A
+1.5b-q8,questions,Mercury_400574,1,,D
+1.5b-q8,questions,Mercury_SC_415352,1,,A
+1.5b-q8,questions,Mercury_417569,0,,D
+1.5b-q8,questions,TIMSS_2007_8_pg130,0,,A
+1.5b-q8,questions,Mercury_7205363,1,,A
+1.5b-q8,questions,MEAP_2004_8_1,1,,B
+1.5b-q8,questions,Mercury_183925,1,,D
+1.5b-q8,questions,Mercury_SC_400987,1,,B
+1.5b-q8,questions,Mercury_7114923,1,,C
+1.5b-q8,questions,Mercury_SC_415071,1,,B
+1.5b-q8,questions,MCAS_1999_8_33,1,,B
+1.5b-q8,questions,NYSEDREGENTS_2012_4_7,1,,C
+1.5b-q8,questions,CSZ20228,1,,C
+1.5b-q8,questions,Mercury_7239138,1,,A
+1.5b-q8,questions,Mercury_7120820,1,,C
+1.5b-q8,questions,MCAS_2006_9_38,1,,B
+1.5b-q8,questions,Mercury_SC_405199,1,,B
+1.5b-q8,questions,NYSEDREGENTS_2008_8_2,1,,B
+1.5b-q8,questions,MSA_2012_8_36,1,,C
+1.5b-q8,questions,MCAS_2000_8_23,1,,A
+1.5b-q8,questions,MCAS_2000_4_32,1,,C
+1.5b-q8,questions,Mercury_SC_401307,1,,C
+1.5b-q8,questions,Mercury_SC_410877,1,,D
+1.5b-q8,questions,Mercury_7212940,1,,B
+1.5b-q8,questions,MCAS_2004_8_20,1,,A
+1.5b-q8,questions,Mercury_7145950,1,,A
+1.5b-q8,questions,Mercury_406785,0,,D
+1.5b-q8,questions,Mercury_7222408,1,,B
+1.5b-q8,questions,Mercury_7206605,1,,B
+1.5b-q8,questions,Mercury_404107,1,,B
+1.5b-q8,questions,NYSEDREGENTS_2008_4_6,1,,B
+1.5b-q8,questions,Mercury_7034773,1,,C
+1.5b-q8,questions,Mercury_7016415,1,,C
+1.5b-q8,questions,Mercury_SC_401143,1,,C
+1.5b-q8,questions,Mercury_SC_401288,1,,A
+1.5b-q8,questions,Mercury_7148155,1,,B
+1.5b-q8,questions,Mercury_7071610,1,,D
+1.5b-q8,questions,Mercury_7108063,1,,B
+1.5b-q8,questions,MCAS_1999_4_25,1,,B
+1.5b-q8,questions,Mercury_7128660,1,,C
+1.5b-q8,questions,MCAS_2000_8_9,1,,B
+1.5b-q8,questions,Mercury_7282135,1,,C
+1.5b-q8,questions,Mercury_7056648,1,,B
+1.5b-q8,questions,Mercury_7161298,1,,B
+1.5b-q8,questions,NYSEDREGENTS_2010_8_34,1,,C
+1.5b-q8,questions,Mercury_7238928,0,,A
+1.5b-q8,questions,Mercury_7017185,1,,A
+1.5b-q8,questions,Mercury_7122973,1,,B
+1.5b-q8,questions,Mercury_SC_405935,1,,B
+1.5b-q8,questions,NYSEDREGENTS_2013_8_22,1,,A
+1.5b-q8,questions,Mercury_401215,1,,C
+1.5b-q8,questions,MCAS_2005_5_12,1,,C
+1.5b-q8,questions,Mercury_7043085,1,,B
+1.5b-q8,questions,Mercury_7230423,1,,A
+1.5b-q8,questions,Mercury_7283693,0,,D
+1.5b-q8,questions,Mercury_7015890,1,,B
+1.5b-q8,questions,Mercury_SC_416096,1,,A
+1.5b-q8,questions,Mercury_184380,1,,A
+1.5b-q8,questions,Mercury_7247853,1,,A
+1.5b-q8,questions,Mercury_7205748,1,,D
+1.5b-q8,questions,Mercury_SC_400529,0,,B
+1.5b-q8,questions,NYSEDREGENTS_2008_8_4,1,,C
+1.5b-q8,questions,Mercury_SC_400848,1,,D
+1.5b-q8,questions,NYSEDREGENTS_2012_4_8,1,,A
+1.5b-q8,questions,NYSEDREGENTS_2013_4_4,1,,A
+1.5b-q8,questions,VASoL_2009_3_28,1,,B
+1.5b-q8,questions,MCAS_2004_8_25,0,,B
+1.5b-q8,questions,Mercury_400363,1,,A
+1.5b-q8,questions,Mercury_SC_400173,1,,A
+1.5b-q8,questions,Mercury_7191520,1,,B
+1.5b-q8,questions,NYSEDREGENTS_2015_8_8,1,,D
+1.5b-q8,questions,MEAP_2005_5_16,1,,C
+1.5b-q8,questions,Mercury_179200,1,,A
+1.5b-q8,questions,Mercury_SC_402079,1,,D
+1.5b-q8,questions,Mercury_7106785,1,,C
+1.5b-q8,questions,TIMSS_2011_4_pg42,1,,B
+1.5b-q8,questions,Mercury_7128870,1,,A
+1.5b-q8,questions,Mercury_7222863,1,,D
+1.5b-q8,questions,MCAS_2010_8_12019,1,,B
+1.5b-q8,questions,Mercury_7041528,1,,B
+1.5b-q8,questions,Mercury_7199045,1,,A
+1.5b-q8,questions,CSZ_2008_8_29,1,,C
+1.5b-q8,questions,Mercury_SC_400663,1,,A
+1.5b-q8,questions,Mercury_SC_407692,1,,B
+1.5b-q8,questions,Mercury_7009573,1,,B
+1.5b-q8,questions,TIMSS_2003_4_pg20,1,,A
+1.5b-q8,questions,ACTAAP_2012_7_14,1,,A
+1.5b-q8,questions,Mercury_7041300,1,,D
+1.5b-q8,questions,TIMSS_2007_8_pg33,1,,B
+1.5b-q8,questions,Mercury_7009608,1,,C
+1.5b-q8,questions,Mercury_SC_407608,1,,C
+1.5b-q8,questions,Mercury_SC_414155,1,,D
+1.5b-q8,questions,Mercury_SC_402124,1,,A
+1.5b-q8,questions,Mercury_400099,1,,C
+1.5b-q8,questions,NYSEDREGENTS_2013_4_24,1,,A
+1.5b-q8,questions,Mercury_7210158,1,,B
+1.5b-q8,questions,Mercury_SC_402241,1,,D
+1.5b-q8,questions,Mercury_LBS10795,0,,B
+1.5b-q8,questions,Mercury_SC_408857,1,,B
+1.5b-q8,questions,OHAT_2009_5_42,1,,B
+1.5b-q8,questions,Mercury_7093013,1,,D
+1.5b-q8,questions,TIMSS_2011_8_pg74,1,,B
+1.5b-q8,questions,Mercury_SC_402261,1,,C
+1.5b-q8,questions,Mercury_SC_LBS10688,1,,C
+1.5b-q8,questions,Mercury_400837,1,,A
+1.5b-q8,questions,NYSEDREGENTS_2010_4_25,1,,C
+1.5b-q8,questions,Mercury_7206063,0,,B
+1.5b-q8,questions,Mercury_7267908,1,,A
+1.5b-q8,questions,Mercury_7092365,1,,B
+1.5b-q8,questions,Mercury_7217980,1,,D
+1.5b-q8,questions,VASoL_2007_5_30,1,,D
+1.5b-q8,questions,Mercury_SC_400851,1,,D
+1.5b-q8,questions,VASoL_2008_5_14,1,,B
+1.5b-q8,questions,Mercury_7217333,1,,C
+1.5b-q8,questions,MCAS_2004_8_5,1,,B
+1.5b-q8,questions,VASoL_2009_3_21,1,,C
+1.5b-q8,questions,Mercury_SC_410619,1,,C
+1.5b-q8,questions,NYSEDREGENTS_2012_4_20,1,,D
+1.5b-q8,questions,NYSEDREGENTS_2008_8_16,1,,B
+1.5b-q8,questions,Mercury_7234115,1,,A
+1.5b-q8,questions,Mercury_7188213,1,,D
+1.5b-q8,questions,TIMSS_2003_8_pg44,1,,D
+1.5b-q8,questions,Mercury_SC_402077,1,,C
+1.5b-q8,questions,NYSEDREGENTS_2010_8_7,1,,C
+1.5b-q8,questions,NYSEDREGENTS_2015_8_33,1,,D
+1.5b-q8,questions,Mercury_401762,1,,D
+1.5b-q8,questions,Mercury_7228305,1,,D
+1.5b-q8,questions,Mercury_405771,1,,C
+1.5b-q8,questions,Mercury_7092208,1,,A
+1.5b-q8,questions,Mercury_7217683,1,,D
+1.5b-q8,questions,Mercury_7086765,1,,B
+1.5b-q8,questions,TIMSS_1995_8_K15,1,,D
+1.5b-q8,questions,Mercury_410598,1,,B
+1.5b-q8,questions,LEAP__8_10368,1,,C
+1.5b-q8,questions,Mercury_406923,1,,C
+1.5b-q8,questions,Mercury_SC_400186,1,,D
+1.5b-q8,questions,AKDE&ED_2008_4_33,0,,B
+1.5b-q8,questions,Mercury_7171535,1,,D
+1.5b-q8,questions,MCAS_2004_5_8,0,,A
+1.5b-q8,questions,ACTAAP_2014_5_4,1,,C
+1.5b-q8,questions,TIMSS_1995_8_L5,1,,B
+1.5b-q8,questions,ACTAAP_2010_5_5,1,,C
+1.5b-q8,questions,Mercury_7179865,1,,B
+1.5b-q8,questions,Mercury_416468,0,,A
+1.5b-q8,questions,MCAS_2012_8_23650,1,,B
+1.5b-q8,questions,Mercury_7100748,1,,D
+1.5b-q8,questions,TIMSS_2007_4_pg64,1,,A
+1.5b-q8,questions,LEAP__5_10319,0,,B
+1.5b-q8,questions,Mercury_7247048,1,,B
+1.5b-q8,questions,MDSA_2009_8_37,1,,C
+1.5b-q8,questions,MSA_2015_5_34,1,,D
+1.5b-q8,questions,Mercury_7110215,1,,D
+1.5b-q8,questions,Mercury_SC_410624,1,,A
+1.5b-q8,questions,Mercury_SC_416110,1,,D
+1.5b-q8,questions,Mercury_7201040,1,,D
+1.5b-q8,questions,Mercury_7008155,1,,B
+1.5b-q8,questions,NYSEDREGENTS_2010_4_2,1,,B
+1.5b-q8,questions,Mercury_SC_401642,1,,A
+1.5b-q8,questions,ACTAAP_2013_7_10,1,,C
+1.5b-q8,questions,MEA_2013_5_7,1,,A
+1.5b-q8,questions,MDSA_2011_8_13,1,,D
+1.5b-q8,questions,Mercury_7217875,1,,C
+1.5b-q8,questions,Mercury_401240,1,,C
+1.5b-q8,questions,Mercury_7026810,1,,C
+1.5b-q8,questions,Mercury_SC_407441,1,,D
+1.5b-q8,questions,MEA_2016_8_2,1,,B
+1.5b-q8,questions,Mercury_7056910,1,,B
+1.5b-q8,questions,Mercury_7090755,1,,A
+1.5b-q8,questions,Mercury_LBS10778,1,,A
+1.5b-q8,questions,Mercury_SC_401817,1,,B
+1.5b-q8,questions,Mercury_7071663,1,,B
+1.5b-q8,questions,MDSA_2009_8_36,0,,D
+1.5b-q8,questions,Mercury_405895,1,,C
+1.5b-q8,questions,Mercury_7270130,1,,A
+1.5b-q8,questions,Mercury_7200148,1,,D
+1.5b-q8,questions,ACTAAP_2010_7_10,1,,C
+1.5b-q8,questions,Mercury_SC_408439,1,,A
+1.5b-q8,questions,Mercury_7037678,1,,D
+1.5b-q8,questions,Mercury_SC_409038,1,,A
+1.5b-q8,questions,MCAS_2005_5_33,1,,D
+1.5b-q8,questions,Mercury_7179340,0,,A
+1.5b-q8,questions,NYSEDREGENTS_2013_8_16,1,,A
+1.5b-q8,questions,Mercury_SC_401211,1,,B
+1.5b-q8,questions,Mercury_7233345,0,,C
+1.5b-q8,questions,MCAS_2000_4_11,1,,A
+1.5b-q8,questions,Mercury_7008383,1,,C
+1.5b-q8,questions,Mercury_7024745,1,,D
+1.5b-q8,questions,Mercury_7024938,1,,D
+1.5b-q8,questions,Mercury_SC_400871,1,,D
+1.5b-q8,questions,AKDE&ED_2008_8_51,1,,A
+1.5b-q8,questions,AKDE&ED_2008_8_50,1,,B
+1.5b-q8,questions,Mercury_7235848,1,,D
+1.5b-q8,questions,Mercury_7283885,0,,C
+1.5b-q8,questions,MSA_2012_8_29,1,,A
+1.5b-q8,questions,Mercury_7216983,1,,C
+1.5b-q8,questions,MDSA_2011_8_39,1,,A
+1.5b-q8,questions,Mercury_7008593,1,,A
+1.5b-q8,questions,Mercury_7057243,0,,A
+1.5b-q8,questions,Mercury_7160528,1,,D
+1.5b-q8,questions,MCAS_2003_8_10,1,,B
+1.5b-q8,questions,Mercury_7043978,1,,B
+1.5b-q8,questions,Mercury_7239733,1,,D
+1.5b-q8,questions,Mercury_7172813,1,,C
+1.5b-q8,questions,Mercury_415267,1,,D
+1.5b-q8,questions,NYSEDREGENTS_2013_8_7,1,,B
+1.5b-q8,questions,Mercury_412695,1,,A
+1.5b-q8,questions,Mercury_180863,0,,B
+1.5b-q8,questions,Mercury_7032848,1,,C
+1.5b-q8,questions,Mercury_SC_401774,1,,B
+1.5b-q8,questions,NYSEDREGENTS_2012_8_14,1,,A
+1.5b-q8,questions,Mercury_7214428,0,,B
+1.5b-q8,questions,Mercury_SC_410835,1,,C
+1.5b-q8,questions,MCAS_2004_5_25,1,,C
+1.5b-q8,questions,Mercury_7007770,1,,D
+1.5b-q8,questions,Mercury_7014385,1,,C
+1.5b-q8,questions,NYSEDREGENTS_2015_8_6,1,,A
+1.5b-q8,questions,Mercury_SC_400115,1,,C
+1.5b-q8,questions,MCAS_1999_8_32,0,,B
+1.5b-q8,questions,Mercury_7008698,1,,A
+1.5b-q8,questions,Mercury_190190,0,,B
+1.5b-q8,questions,VASoL_2009_3_7,1,,A
+1.5b-q8,questions,Mercury_7092278,1,,C
+1.5b-q8,questions,LEAP__5_10309,1,,A
+1.5b-q8,questions,Mercury_7252263,1,,B
+1.5b-q8,questions,Mercury_416405,1,,C
+1.5b-q8,questions,TIMSS_2003_4_pg34,1,,B
+1.5b-q8,questions,Mercury_SC_413632,1,,B
+1.5b-q8,questions,Mercury_SC_401238,1,,D
+1.5b-q8,questions,VASoL_2008_3_33,1,,C
+1.5b-q8,questions,NYSEDREGENTS_2015_4_8,1,,D
+1.5b-q8,questions,Mercury_7041930,0,,C
+1.5b-q8,questions,ACTAAP_2008_5_15,1,,A
+1.5b-q8,questions,Mercury_7212048,1,,A
+1.5b-q8,questions,Mercury_7115098,1,,A
+1.5b-q8,questions,Mercury_417589,1,,C
+1.5b-q8,questions,Mercury_7145583,1,,B
+1.5b-q8,questions,VASoL_2007_3_18,1,,C
+1.5b-q8,questions,VASoL_2010_5_15,1,,C
+1.5b-q8,questions,NYSEDREGENTS_2015_4_14,1,,C
+1.5b-q8,questions,MCAS_2009_5_6512,1,,C
+1.5b-q8,questions,Mercury_7219118,1,,C
+1.5b-q8,questions,Mercury_SC_409574,1,,B
+1.5b-q8,questions,VASoL_2008_5_40,1,,A
+1.5b-q8,questions,Mercury_7140298,1,,B
+1.5b-q8,questions,Mercury_SC_401283,1,,B
+1.5b-q8,questions,Mercury_405948,1,,A
+1.5b-q8,questions,Mercury_7174003,1,,B
+1.5b-q8,questions,Mercury_SC_402630,1,,D
+1.5b-q8,questions,Mercury_7015680,0,,A
+1.5b-q8,questions,TAKS_2009_5_21,1,,B
+1.5b-q8,questions,Mercury_7084595,1,,D
+1.5b-q8,questions,Mercury_7179288,0,,A
+1.5b-q8,questions,Mercury_7263428,1,,C
+1.5b-q8,questions,VASoL_2011_5_25,1,,D
+1.5b-q8,questions,TAKS_2009_8_12,1,,B
+1.5b-q8,questions,TAKS_2009_8_17,1,,C
+1.5b-q8,questions,MCAS_2003_8_26,1,,C
+1.5b-q8,questions,NYSEDREGENTS_2008_8_14,1,,D
+1.5b-q8,questions,Mercury_LBS10287,1,,D
+1.5b-q8,questions,Mercury_SC_409142,1,,D
+1.5b-q8,questions,Mercury_416672,1,,B
+1.5b-q8,questions,Mercury_7170643,1,,A
+1.5b-q8,questions,Mercury_SC_401253,1,,C
+1.5b-q8,questions,Mercury_SC_402614,1,,A
+1.5b-q4,notes,note-1,0,problem,"{ ""machine"": ""Conveyor 15"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": true }"
+1.5b-q4,notes,note-2,1,,"{ ""machine"": ""Press 10"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": false }"
+1.5b-q4,notes,note-3,1,,"{ ""machine"": ""Grinder 17"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": true }"
+1.5b-q4,notes,note-4,1,,"{ ""machine"": ""Conveyor 15"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": false }"
+1.5b-q4,notes,note-5,1,,"{ ""machine"": ""Packer 15"", ""problem"": ""noise"", ""minutes_down"": 30, ""part_ordered"": false }"
+1.5b-q4,notes,note-6,0,problem,"{ ""machine"": ""Grinder 1"", ""problem"": ""dead pressure reading"", ""minutes_down"": 30, ""part_ordered"": false }"
+1.5b-q4,notes,note-7,1,,"{ ""machine"": ""Conveyor 1"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true }"
+1.5b-q4,notes,note-8,0,problem,"{ ""machine"": ""Packer 14"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": false }"
+1.5b-q4,notes,note-9,1,,"{ ""machine"": ""Mill 1"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true }"
+1.5b-q4,notes,note-10,0,problem minutes_down,"```json { ""machine"": ""Press 16"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": false } ```"
+1.5b-q4,notes,note-11,1,,"{ ""machine"": ""Conveyor 4"", ""problem"": ""noise"", ""minutes_down"": 90, ""part_ordered"": true }"
+1.5b-q4,notes,note-12,0,problem minutes_down,"{ ""machine"": ""Press 6"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": true }"
+1.5b-q4,notes,note-13,1,,"{ ""machine"": ""Conveyor 1"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": false }"
+1.5b-q4,notes,note-14,1,,"{ ""machine"": ""Press 19"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": false }"
+1.5b-q4,notes,note-15,1,,"{ ""machine"": ""Grinder 19"", ""problem"": ""noise"", ""minutes_down"": 45, ""part_ordered"": true }"
+1.5b-q4,notes,note-16,0,problem,"{ ""machine"": ""Grinder 7"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": false }"
+1.5b-q4,notes,note-17,1,,"{ ""machine"": ""Conveyor 4"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": true }"
+1.5b-q4,notes,note-18,0,problem,"{ ""machine"": ""Conveyor 16"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true }"
+1.5b-q4,notes,note-19,1,,"```json { ""machine"": ""Conveyor 20"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": true } ```"
+1.5b-q4,notes,note-20,1,,"{ ""machine"": ""Press 14"", ""problem"": ""overheating"", ""minutes_down"": 25, ""part_ordered"": true }"
+1.5b-q4,notes,note-21,1,,"{ ""machine"": ""Mill 19"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": true }"
+1.5b-q4,notes,note-22,0,problem,"{ ""machine"": ""Packer 19"", ""problem"": ""dead pressure"", ""minutes_down"": 25, ""part_ordered"": true }"
+1.5b-q4,notes,note-23,0,problem,"{ ""machine"": ""Packer 2"", ""problem"": ""dead pressure reading"", ""minutes_down"": 30, ""part_ordered"": false }"
+1.5b-q4,notes,note-24,1,,"{ ""machine"": ""Mill 3"", ""problem"": ""noise"", ""minutes_down"": 40, ""part_ordered"": true }"
+1.5b-q4,notes,note-25,1,,"{ ""machine"": ""Mill 16"", ""problem"": ""noise"", ""minutes_down"": 25, ""part_ordered"": false }"
+1.5b-q4,notes,note-26,1,,"{ ""machine"": ""Conveyor 1"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true }"
+1.5b-q4,notes,note-27,0,minutes_down,"{ ""machine"": ""Conveyor 13"", ""problem"": ""noise"", ""minutes_down"": 60, ""part_ordered"": false }"
+1.5b-q4,notes,note-28,1,,"{ ""machine"": ""Mill 3"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": true }"
+1.5b-q4,notes,note-29,1,,"{ ""machine"": ""Mill 12"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true }"
+1.5b-q4,notes,note-30,0,minutes_down,"{ ""machine"": ""Conveyor 11"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": false }"
+1.5b-q4,notes,note-31,1,,"{ ""machine"": ""Conveyor 19"", ""problem"": ""overheating"", ""minutes_down"": 45, ""part_ordered"": true }"
+1.5b-q4,notes,note-32,0,minutes_down,"{ ""machine"": ""Press 9"", ""problem"": ""leak"", ""minutes_down"": 60, ""part_ordered"": false }"
+1.5b-q4,notes,note-33,0,minutes_down,"{ ""machine"": ""Conveyor 17"", ""problem"": ""jam"", ""minutes_down"": 60, ""part_ordered"": false }"
+1.5b-q4,notes,note-34,0,problem,"{ ""machine"": ""Mill 2"", ""problem"": ""jam"", ""minutes_down"": 40, ""part_ordered"": false }"
+1.5b-q4,notes,note-35,1,,"{ ""machine"": ""Conveyor 7"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": true }"
+1.5b-q4,notes,note-36,1,,"{ ""machine"": ""Conveyor 18"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": true }"
+1.5b-q4,notes,note-37,1,,"{ ""machine"": ""Lathe 16"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true }"
+1.5b-q4,notes,note-38,0,minutes_down,"{ ""machine"": ""Grinder 17"", ""problem"": ""overheating"", ""minutes_down"": 120, ""part_ordered"": true }"
+1.5b-q4,notes,note-39,1,,"{ ""machine"": ""Packer 5"", ""problem"": ""noise"", ""minutes_down"": 90, ""part_ordered"": true }"
+1.5b-q4,notes,note-40,0,minutes_down,"{ ""machine"": ""Conveyor 7"", ""problem"": ""leak"", ""minutes_down"": 180, ""part_ordered"": true }"
+1.5b-q4,notes,note-41,1,,"{ ""machine"": ""Mill 11"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": true }"
+1.5b-q4,notes,note-42,1,,"{ ""machine"": ""Mill 14"", ""problem"": ""noise"", ""minutes_down"": 25, ""part_ordered"": true }"
+1.5b-q4,notes,note-43,0,minutes_down,"{ ""machine"": ""Press 18"", ""problem"": ""overheating"", ""minutes_down"": 60, ""part_ordered"": true }"
+1.5b-q4,notes,note-44,0,problem,"{ ""machine"": ""Grinder 8"", ""problem"": ""dead pressure reading"", ""minutes_down"": 120, ""part_ordered"": true }"
+1.5b-q4,notes,note-45,0,part_ordered,"{ ""machine"": ""Packer 20"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true }"
+1.5b-q4,notes,note-46,0,minutes_down,"{ ""machine"": ""Conveyor 4"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": true }"
+1.5b-q4,notes,note-47,1,,"{ ""machine"": ""Grinder 4"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true }"
+1.5b-q4,notes,note-48,0,part_ordered,"{ ""machine"": ""Conveyor 8"", ""problem"": ""noise"", ""minutes_down"": 45, ""part_ordered"": true }"
+1.5b-q4,notes,note-49,1,,"{ ""machine"": ""Grinder 4"", ""problem"": ""noise"", ""minutes_down"": 25, ""part_ordered"": false }"
+1.5b-q4,notes,note-50,1,,"{ ""machine"": ""Press 5"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": false }"
+1.5b-q4,notes,note-51,0,problem minutes_down,"```json { ""machine"": ""Grinder 4"", ""problem"": ""dead pressure"", ""minutes_down"": 180, ""part_ordered"": false } ```"
+1.5b-q4,notes,note-52,0,problem minutes_down,"{ ""machine"": ""Press 14"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": true }"
+1.5b-q4,notes,note-53,1,,"{ ""machine"": ""Grinder 19"", ""problem"": ""overheating"", ""minutes_down"": 40, ""part_ordered"": true }"
+1.5b-q4,notes,note-54,1,,"{ ""machine"": ""Lathe 7"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true }"
+1.5b-q4,notes,note-55,0,problem,"{ ""machine"": ""Conveyor 14"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true }"
+1.5b-q4,notes,note-56,1,,"{ ""machine"": ""Press 19"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false }"
+1.5b-q4,notes,note-57,0,problem minutes_down,"```json { ""machine"": ""Conveyor 1"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": true } ```"
+1.5b-q4,notes,note-58,0,minutes_down,"{ ""machine"": ""Press 6"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": true }"
+1.5b-q4,notes,note-59,0,minutes_down,"{ ""machine"": ""Press 11"", ""problem"": ""noise"", ""minutes_down"": 120, ""part_ordered"": false }"
+1.5b-q4,notes,note-60,1,,"{ ""machine"": ""Grinder 1"", ""problem"": ""overheating"", ""minutes_down"": 45, ""part_ordered"": false }"
+1.5b-q4,notes,note-61,0,problem,"{ ""machine"": ""Packer 13"", ""problem"": ""dead pressure"", ""minutes_down"": 45, ""part_ordered"": true }"
+1.5b-q4,notes,note-62,1,,"{ ""machine"": ""Press 19"", ""problem"": ""overheating"", ""minutes_down"": 40, ""part_ordered"": false }"
+1.5b-q4,notes,note-63,0,minutes_down,"{ ""machine"": ""Packer 13"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false }"
+1.5b-q4,notes,note-64,0,minutes_down,"{ ""machine"": ""Lathe 3"", ""problem"": ""jam"", ""minutes_down"": 60, ""part_ordered"": true }"
+1.5b-q4,notes,note-65,1,,"{ ""machine"": ""Packer 2"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": false }"
+1.5b-q4,notes,note-66,0,minutes_down,"{ ""machine"": ""Grinder 18"", ""problem"": ""noise"", ""minutes_down"": 60, ""part_ordered"": true }"
+1.5b-q4,notes,note-67,1,,"{ ""machine"": ""Grinder 4"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": false }"
+1.5b-q4,notes,note-68,1,,"{ ""machine"": ""Grinder 7"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false }"
+1.5b-q4,notes,note-69,1,,"{ ""machine"": ""Mill 18"", ""problem"": ""noise"", ""minutes_down"": 30, ""part_ordered"": false }"
+1.5b-q4,notes,note-70,0,minutes_down,"{ ""machine"": ""Conveyor 13"", ""problem"": ""overheating"", ""minutes_down"": 60, ""part_ordered"": true }"
+1.5b-q4,notes,note-71,0,problem,"{ ""machine"": ""Conveyor 17"", ""problem"": ""dead pressure"", ""minutes_down"": 120, ""part_ordered"": false }"
+1.5b-q4,notes,note-72,1,,"{ ""machine"": ""Packer 18"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": true }"
+1.5b-q4,notes,note-73,1,,"{ ""machine"": ""Packer 14"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": false }"
+1.5b-q4,notes,note-74,1,,"{ ""machine"": ""Press 14"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": true }"
+1.5b-q4,notes,note-75,0,minutes_down,"{ ""machine"": ""Lathe 20"", ""problem"": ""leak"", ""minutes_down"": 150, ""part_ordered"": false }"
+1.5b-q4,notes,note-76,0,minutes_down,"{ ""machine"": ""Press 17"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false }"
+1.5b-q4,notes,note-77,1,,"{ ""machine"": ""Conveyor 9"", ""problem"": ""noise"", ""minutes_down"": 40, ""part_ordered"": true }"
+1.5b-q4,notes,note-78,1,,"{ ""machine"": ""Lathe 4"", ""problem"": ""jam"", ""minutes_down"": 40, ""part_ordered"": false }"
+1.5b-q4,notes,note-79,1,,"{ ""machine"": ""Packer 8"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true }"
+1.5b-q4,notes,note-80,0,problem,"{ ""machine"": ""Mill 14"", ""problem"": ""dead pressure"", ""minutes_down"": 25, ""part_ordered"": true }"
+1.5b-q4,notes,note-81,1,,"{ ""machine"": ""Press 6"", ""problem"": ""overheating"", ""minutes_down"": 40, ""part_ordered"": false }"
+1.5b-q4,notes,note-82,1,,"{ ""machine"": ""Lathe 11"", ""problem"": ""overheating"", ""minutes_down"": 30, ""part_ordered"": true }"
+1.5b-q4,notes,note-83,1,,"{ ""machine"": ""Conveyor 9"", ""problem"": ""overheating"", ""minutes_down"": 40, ""part_ordered"": true }"
+1.5b-q4,notes,note-84,0,problem,"{ ""machine"": ""Grinder 14"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false }"
+1.5b-q4,notes,note-85,0,problem minutes_down,"{ ""machine"": ""Grinder 14"", ""problem"": ""jam"", ""minutes_down"": 60, ""part_ordered"": false }"
+1.5b-q4,notes,note-86,1,,"{ ""machine"": ""Press 7"", ""problem"": ""leak"", ""minutes_down"": 120, ""part_ordered"": false }"
+1.5b-q4,notes,note-87,1,,"{ ""machine"": ""Lathe 12"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false }"
+1.5b-q4,notes,note-88,0,minutes_down,"{ ""machine"": ""Conveyor 10"", ""problem"": ""jam"", ""minutes_down"": 180, ""part_ordered"": false }"
+1.5b-q4,notes,note-89,0,minutes_down,"{ ""machine"": ""Mill 1"", ""problem"": ""noise"", ""minutes_down"": 150, ""part_ordered"": true }"
+1.5b-q4,notes,note-90,1,,"{ ""machine"": ""Grinder 19"", ""problem"": ""overheating"", ""minutes_down"": 45, ""part_ordered"": true }"
+1.5b-q4,notes,note-91,0,machine problem,"{ ""machine"": ""Lathe 2"", ""problem"": ""dead pressure"", ""minutes_down"": 45, ""part_ordered"": false }"
+1.5b-q4,notes,note-92,0,machine problem,"{ ""machine"": ""Grinder 10"", ""problem"": ""dead pressure"", ""minutes_down"": 30, ""part_ordered"": false }"
+1.5b-q4,notes,note-93,1,,"{ ""machine"": ""Packer 11"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true }"
+1.5b-q4,notes,note-94,0,minutes_down,"{ ""machine"": ""Packer 16"", ""problem"": ""jam"", ""minutes_down"": 60, ""part_ordered"": false }"
+1.5b-q4,notes,note-95,0,problem,"{ ""machine"": ""Mill 16"", ""problem"": ""dead pressure"", ""minutes_down"": 30, ""part_ordered"": true }"
+1.5b-q4,notes,note-96,0,problem,"{ ""machine"": ""Press 3"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": false }"
+1.5b-q4,notes,note-97,0,minutes_down,"{ ""machine"": ""Conveyor 5"", ""problem"": ""overheating"", ""minutes_down"": 120, ""part_ordered"": true }"
+1.5b-q4,notes,note-98,1,,"{ ""machine"": ""Conveyor 17"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": false }"
+1.5b-q4,notes,note-99,1,,"{ ""machine"": ""Mill 6"", ""problem"": ""noise"", ""minutes_down"": 25, ""part_ordered"": false }"
+1.5b-q4,notes,note-100,0,minutes_down,"```json { ""machine"": ""Press 6"", ""problem"": ""overheating"", ""minutes_down"": 120, ""part_ordered"": false } ```"
+1.5b-q4,questions,Mercury_7251720,1,,D
+1.5b-q4,questions,Mercury_7033530,1,,A
+1.5b-q4,questions,Mercury_179218,1,,D
+1.5b-q4,questions,Mercury_7094675,1,,A
+1.5b-q4,questions,Mercury_7206010,1,,B
+1.5b-q4,questions,Mercury_SC_402270,1,,D
+1.5b-q4,questions,Mercury_415684,1,,C
+1.5b-q4,questions,VASoL_2009_5_22,1,,D
+1.5b-q4,questions,MCAS_2004_5_14,1,,A
+1.5b-q4,questions,VASoL_2008_5_5,1,,C
+1.5b-q4,questions,MCAS_2004_9_4,0,,B
+1.5b-q4,questions,Mercury_SC_400306,1,,B
+1.5b-q4,questions,CSZ_2004_5_CSZ10100,1,,D
+1.5b-q4,questions,Mercury_7037380,1,,B
+1.5b-q4,questions,MCAS_8_2015_17,1,,C
+1.5b-q4,questions,AIMS_2009_8_26,1,,D
+1.5b-q4,questions,VASoL_2007_3_15,1,,C
+1.5b-q4,questions,VASoL_2009_5_3,1,,A
+1.5b-q4,questions,NYSEDREGENTS_2010_4_7,1,,A
+1.5b-q4,questions,ACTAAP_2009_5_1,1,,A
+1.5b-q4,questions,Mercury_7211505,1,,A
+1.5b-q4,questions,Mercury_SC_407507,1,,B
+1.5b-q4,questions,NYSEDREGENTS_2013_8_41,1,,D
+1.5b-q4,questions,Mercury_SC_408425,1,,B
+1.5b-q4,questions,Mercury_SC_400298,1,,A
+1.5b-q4,questions,MCAS_2011_5_15,1,,C
+1.5b-q4,questions,Mercury_SC_405200,1,,D
+1.5b-q4,questions,Mercury_7198993,1,,C
+1.5b-q4,questions,NYSEDREGENTS_2008_4_7,1,,D
+1.5b-q4,questions,Mercury_7216668,1,,C
+1.5b-q4,questions,NCEOGA_2013_8_36,1,,D
+1.5b-q4,questions,Mercury_SC_401838,1,,C
+1.5b-q4,questions,OHAT_2008_8_15,1,,B
+1.5b-q4,questions,Mercury_7248150,1,,A
+1.5b-q4,questions,NYSEDREGENTS_2010_8_30,1,,B
+1.5b-q4,questions,CSZ20334,1,,A
+1.5b-q4,questions,Mercury_400574,1,,D
+1.5b-q4,questions,Mercury_SC_415352,1,,A
+1.5b-q4,questions,Mercury_417569,0,,D
+1.5b-q4,questions,TIMSS_2007_8_pg130,0,,A
+1.5b-q4,questions,Mercury_7205363,1,,A
+1.5b-q4,questions,MEAP_2004_8_1,1,,B
+1.5b-q4,questions,Mercury_183925,1,,D
+1.5b-q4,questions,Mercury_SC_400987,1,,B
+1.5b-q4,questions,Mercury_7114923,1,,C
+1.5b-q4,questions,Mercury_SC_415071,1,,B
+1.5b-q4,questions,MCAS_1999_8_33,1,,B
+1.5b-q4,questions,NYSEDREGENTS_2012_4_7,1,,C
+1.5b-q4,questions,CSZ20228,1,,C
+1.5b-q4,questions,Mercury_7239138,1,,A
+1.5b-q4,questions,Mercury_7120820,1,,C
+1.5b-q4,questions,MCAS_2006_9_38,1,,B
+1.5b-q4,questions,Mercury_SC_405199,1,,B
+1.5b-q4,questions,NYSEDREGENTS_2008_8_2,1,,B
+1.5b-q4,questions,MSA_2012_8_36,1,,C
+1.5b-q4,questions,MCAS_2000_8_23,0,,C
+1.5b-q4,questions,MCAS_2000_4_32,1,,C
+1.5b-q4,questions,Mercury_SC_401307,0,,B
+1.5b-q4,questions,Mercury_SC_410877,1,,D
+1.5b-q4,questions,Mercury_7212940,1,,B
+1.5b-q4,questions,MCAS_2004_8_20,1,,A
+1.5b-q4,questions,Mercury_7145950,1,,A
+1.5b-q4,questions,Mercury_406785,0,,D
+1.5b-q4,questions,Mercury_7222408,1,,B
+1.5b-q4,questions,Mercury_7206605,1,,B
+1.5b-q4,questions,Mercury_404107,1,,B
+1.5b-q4,questions,NYSEDREGENTS_2008_4_6,1,,B
+1.5b-q4,questions,Mercury_7034773,1,,C
+1.5b-q4,questions,Mercury_7016415,1,,C
+1.5b-q4,questions,Mercury_SC_401143,1,,C
+1.5b-q4,questions,Mercury_SC_401288,1,,A
+1.5b-q4,questions,Mercury_7148155,1,,B
+1.5b-q4,questions,Mercury_7071610,1,,D
+1.5b-q4,questions,Mercury_7108063,1,,B
+1.5b-q4,questions,MCAS_1999_4_25,1,,B
+1.5b-q4,questions,Mercury_7128660,1,,C
+1.5b-q4,questions,MCAS_2000_8_9,1,,B
+1.5b-q4,questions,Mercury_7282135,1,,C
+1.5b-q4,questions,Mercury_7056648,1,,B
+1.5b-q4,questions,Mercury_7161298,1,,B
+1.5b-q4,questions,NYSEDREGENTS_2010_8_34,1,,C
+1.5b-q4,questions,Mercury_7238928,0,,B
+1.5b-q4,questions,Mercury_7017185,1,,A
+1.5b-q4,questions,Mercury_7122973,1,,B
+1.5b-q4,questions,Mercury_SC_405935,1,,B
+1.5b-q4,questions,NYSEDREGENTS_2013_8_22,1,,A
+1.5b-q4,questions,Mercury_401215,1,,C
+1.5b-q4,questions,MCAS_2005_5_12,1,,C
+1.5b-q4,questions,Mercury_7043085,1,,B
+1.5b-q4,questions,Mercury_7230423,1,,A
+1.5b-q4,questions,Mercury_7283693,0,,D
+1.5b-q4,questions,Mercury_7015890,1,,B
+1.5b-q4,questions,Mercury_SC_416096,1,,A
+1.5b-q4,questions,Mercury_184380,1,,A
+1.5b-q4,questions,Mercury_7247853,1,,A
+1.5b-q4,questions,Mercury_7205748,1,,D
+1.5b-q4,questions,Mercury_SC_400529,0,,B
+1.5b-q4,questions,NYSEDREGENTS_2008_8_4,1,,C
+1.5b-q4,questions,Mercury_SC_400848,1,,D
+1.5b-q4,questions,NYSEDREGENTS_2012_4_8,1,,A
+1.5b-q4,questions,NYSEDREGENTS_2013_4_4,1,,A
+1.5b-q4,questions,VASoL_2009_3_28,1,,B
+1.5b-q4,questions,MCAS_2004_8_25,0,,B
+1.5b-q4,questions,Mercury_400363,1,,A
+1.5b-q4,questions,Mercury_SC_400173,1,,A
+1.5b-q4,questions,Mercury_7191520,0,,C
+1.5b-q4,questions,NYSEDREGENTS_2015_8_8,1,,D
+1.5b-q4,questions,MEAP_2005_5_16,1,,C
+1.5b-q4,questions,Mercury_179200,1,,A
+1.5b-q4,questions,Mercury_SC_402079,1,,D
+1.5b-q4,questions,Mercury_7106785,1,,C
+1.5b-q4,questions,TIMSS_2011_4_pg42,1,,B
+1.5b-q4,questions,Mercury_7128870,1,,A
+1.5b-q4,questions,Mercury_7222863,1,,D
+1.5b-q4,questions,MCAS_2010_8_12019,1,,B
+1.5b-q4,questions,Mercury_7041528,1,,B
+1.5b-q4,questions,Mercury_7199045,1,,A
+1.5b-q4,questions,CSZ_2008_8_29,1,,C
+1.5b-q4,questions,Mercury_SC_400663,1,,A
+1.5b-q4,questions,Mercury_SC_407692,1,,B
+1.5b-q4,questions,Mercury_7009573,1,,B
+1.5b-q4,questions,TIMSS_2003_4_pg20,1,,A
+1.5b-q4,questions,ACTAAP_2012_7_14,1,,A
+1.5b-q4,questions,Mercury_7041300,1,,D
+1.5b-q4,questions,TIMSS_2007_8_pg33,1,,B
+1.5b-q4,questions,Mercury_7009608,1,,C
+1.5b-q4,questions,Mercury_SC_407608,1,,C
+1.5b-q4,questions,Mercury_SC_414155,1,,D
+1.5b-q4,questions,Mercury_SC_402124,1,,A
+1.5b-q4,questions,Mercury_400099,1,,C
+1.5b-q4,questions,NYSEDREGENTS_2013_4_24,1,,A
+1.5b-q4,questions,Mercury_7210158,1,,B
+1.5b-q4,questions,Mercury_SC_402241,1,,D
+1.5b-q4,questions,Mercury_LBS10795,0,,B
+1.5b-q4,questions,Mercury_SC_408857,1,,B
+1.5b-q4,questions,OHAT_2009_5_42,1,,B
+1.5b-q4,questions,Mercury_7093013,1,,D
+1.5b-q4,questions,TIMSS_2011_8_pg74,1,,B
+1.5b-q4,questions,Mercury_SC_402261,1,,C
+1.5b-q4,questions,Mercury_SC_LBS10688,1,,C
+1.5b-q4,questions,Mercury_400837,1,,A
+1.5b-q4,questions,NYSEDREGENTS_2010_4_25,1,,C
+1.5b-q4,questions,Mercury_7206063,0,,B
+1.5b-q4,questions,Mercury_7267908,1,,A
+1.5b-q4,questions,Mercury_7092365,1,,B
+1.5b-q4,questions,Mercury_7217980,1,,D
+1.5b-q4,questions,VASoL_2007_5_30,1,,D
+1.5b-q4,questions,Mercury_SC_400851,1,,D
+1.5b-q4,questions,VASoL_2008_5_14,1,,B
+1.5b-q4,questions,Mercury_7217333,1,,C
+1.5b-q4,questions,MCAS_2004_8_5,1,,B
+1.5b-q4,questions,VASoL_2009_3_21,1,,C
+1.5b-q4,questions,Mercury_SC_410619,1,,C
+1.5b-q4,questions,NYSEDREGENTS_2012_4_20,1,,D
+1.5b-q4,questions,NYSEDREGENTS_2008_8_16,1,,B
+1.5b-q4,questions,Mercury_7234115,1,,A
+1.5b-q4,questions,Mercury_7188213,0,,C
+1.5b-q4,questions,TIMSS_2003_8_pg44,1,,D
+1.5b-q4,questions,Mercury_SC_402077,1,,C
+1.5b-q4,questions,NYSEDREGENTS_2010_8_7,1,,C
+1.5b-q4,questions,NYSEDREGENTS_2015_8_33,1,,D
+1.5b-q4,questions,Mercury_401762,1,,D
+1.5b-q4,questions,Mercury_7228305,1,,D
+1.5b-q4,questions,Mercury_405771,1,,C
+1.5b-q4,questions,Mercury_7092208,1,,A
+1.5b-q4,questions,Mercury_7217683,1,,D
+1.5b-q4,questions,Mercury_7086765,1,,B
+1.5b-q4,questions,TIMSS_1995_8_K15,1,,D
+1.5b-q4,questions,Mercury_410598,1,,B
+1.5b-q4,questions,LEAP__8_10368,1,,C
+1.5b-q4,questions,Mercury_406923,1,,C
+1.5b-q4,questions,Mercury_SC_400186,1,,D
+1.5b-q4,questions,AKDE&ED_2008_4_33,0,,B
+1.5b-q4,questions,Mercury_7171535,1,,D
+1.5b-q4,questions,MCAS_2004_5_8,0,,A
+1.5b-q4,questions,ACTAAP_2014_5_4,1,,C
+1.5b-q4,questions,TIMSS_1995_8_L5,1,,B
+1.5b-q4,questions,ACTAAP_2010_5_5,1,,C
+1.5b-q4,questions,Mercury_7179865,1,,B
+1.5b-q4,questions,Mercury_416468,0,,A
+1.5b-q4,questions,MCAS_2012_8_23650,0,,A
+1.5b-q4,questions,Mercury_7100748,1,,D
+1.5b-q4,questions,TIMSS_2007_4_pg64,1,,A
+1.5b-q4,questions,LEAP__5_10319,0,,B
+1.5b-q4,questions,Mercury_7247048,1,,B
+1.5b-q4,questions,MDSA_2009_8_37,1,,C
+1.5b-q4,questions,MSA_2015_5_34,1,,D
+1.5b-q4,questions,Mercury_7110215,1,,D
+1.5b-q4,questions,Mercury_SC_410624,1,,A
+1.5b-q4,questions,Mercury_SC_416110,1,,D
+1.5b-q4,questions,Mercury_7201040,1,,D
+1.5b-q4,questions,Mercury_7008155,1,,B
+1.5b-q4,questions,NYSEDREGENTS_2010_4_2,1,,B
+1.5b-q4,questions,Mercury_SC_401642,1,,A
+1.5b-q4,questions,ACTAAP_2013_7_10,1,,C
+1.5b-q4,questions,MEA_2013_5_7,1,,A
+1.5b-q4,questions,MDSA_2011_8_13,1,,D
+1.5b-q4,questions,Mercury_7217875,1,,C
+1.5b-q4,questions,Mercury_401240,1,,C
+1.5b-q4,questions,Mercury_7026810,0,,A
+1.5b-q4,questions,Mercury_SC_407441,1,,D
+1.5b-q4,questions,MEA_2016_8_2,1,,B
+1.5b-q4,questions,Mercury_7056910,1,,B
+1.5b-q4,questions,Mercury_7090755,1,,A
+1.5b-q4,questions,Mercury_LBS10778,1,,A
+1.5b-q4,questions,Mercury_SC_401817,1,,B
+1.5b-q4,questions,Mercury_7071663,1,,B
+1.5b-q4,questions,MDSA_2009_8_36,0,,D
+1.5b-q4,questions,Mercury_405895,1,,C
+1.5b-q4,questions,Mercury_7270130,1,,A
+1.5b-q4,questions,Mercury_7200148,0,,B
+1.5b-q4,questions,ACTAAP_2010_7_10,1,,C
+1.5b-q4,questions,Mercury_SC_408439,1,,A
+1.5b-q4,questions,Mercury_7037678,1,,D
+1.5b-q4,questions,Mercury_SC_409038,1,,A
+1.5b-q4,questions,MCAS_2005_5_33,1,,D
+1.5b-q4,questions,Mercury_7179340,0,,A
+1.5b-q4,questions,NYSEDREGENTS_2013_8_16,1,,A
+1.5b-q4,questions,Mercury_SC_401211,1,,B
+1.5b-q4,questions,Mercury_7233345,0,,C
+1.5b-q4,questions,MCAS_2000_4_11,1,,A
+1.5b-q4,questions,Mercury_7008383,1,,C
+1.5b-q4,questions,Mercury_7024745,1,,D
+1.5b-q4,questions,Mercury_7024938,1,,D
+1.5b-q4,questions,Mercury_SC_400871,1,,D
+1.5b-q4,questions,AKDE&ED_2008_8_51,1,,A
+1.5b-q4,questions,AKDE&ED_2008_8_50,1,,B
+1.5b-q4,questions,Mercury_7235848,1,,D
+1.5b-q4,questions,Mercury_7283885,0,,C
+1.5b-q4,questions,MSA_2012_8_29,1,,A
+1.5b-q4,questions,Mercury_7216983,1,,C
+1.5b-q4,questions,MDSA_2011_8_39,1,,A
+1.5b-q4,questions,Mercury_7008593,1,,A
+1.5b-q4,questions,Mercury_7057243,0,,A
+1.5b-q4,questions,Mercury_7160528,0,,A
+1.5b-q4,questions,MCAS_2003_8_10,1,,B
+1.5b-q4,questions,Mercury_7043978,1,,B
+1.5b-q4,questions,Mercury_7239733,1,,D
+1.5b-q4,questions,Mercury_7172813,1,,C
+1.5b-q4,questions,Mercury_415267,1,,D
+1.5b-q4,questions,NYSEDREGENTS_2013_8_7,1,,B
+1.5b-q4,questions,Mercury_412695,1,,A
+1.5b-q4,questions,Mercury_180863,1,,D
+1.5b-q4,questions,Mercury_7032848,1,,C
+1.5b-q4,questions,Mercury_SC_401774,1,,B
+1.5b-q4,questions,NYSEDREGENTS_2012_8_14,1,,A
+1.5b-q4,questions,Mercury_7214428,0,,B
+1.5b-q4,questions,Mercury_SC_410835,1,,C
+1.5b-q4,questions,MCAS_2004_5_25,1,,C
+1.5b-q4,questions,Mercury_7007770,1,,D
+1.5b-q4,questions,Mercury_7014385,1,,C
+1.5b-q4,questions,NYSEDREGENTS_2015_8_6,1,,A
+1.5b-q4,questions,Mercury_SC_400115,1,,C
+1.5b-q4,questions,MCAS_1999_8_32,0,,B
+1.5b-q4,questions,Mercury_7008698,1,,A
+1.5b-q4,questions,Mercury_190190,0,,B
+1.5b-q4,questions,VASoL_2009_3_7,1,,A
+1.5b-q4,questions,Mercury_7092278,1,,C
+1.5b-q4,questions,LEAP__5_10309,1,,A
+1.5b-q4,questions,Mercury_7252263,1,,B
+1.5b-q4,questions,Mercury_416405,1,,C
+1.5b-q4,questions,TIMSS_2003_4_pg34,1,,B
+1.5b-q4,questions,Mercury_SC_413632,1,,B
+1.5b-q4,questions,Mercury_SC_401238,1,,D
+1.5b-q4,questions,VASoL_2008_3_33,1,,C
+1.5b-q4,questions,NYSEDREGENTS_2015_4_8,1,,D
+1.5b-q4,questions,Mercury_7041930,1,,D
+1.5b-q4,questions,ACTAAP_2008_5_15,1,,A
+1.5b-q4,questions,Mercury_7212048,1,,A
+1.5b-q4,questions,Mercury_7115098,1,,A
+1.5b-q4,questions,Mercury_417589,1,,C
+1.5b-q4,questions,Mercury_7145583,1,,B
+1.5b-q4,questions,VASoL_2007_3_18,1,,C
+1.5b-q4,questions,VASoL_2010_5_15,1,,C
+1.5b-q4,questions,NYSEDREGENTS_2015_4_14,1,,C
+1.5b-q4,questions,MCAS_2009_5_6512,1,,C
+1.5b-q4,questions,Mercury_7219118,1,,C
+1.5b-q4,questions,Mercury_SC_409574,1,,B
+1.5b-q4,questions,VASoL_2008_5_40,1,,A
+1.5b-q4,questions,Mercury_7140298,1,,B
+1.5b-q4,questions,Mercury_SC_401283,1,,B
+1.5b-q4,questions,Mercury_405948,1,,A
+1.5b-q4,questions,Mercury_7174003,1,,B
+1.5b-q4,questions,Mercury_SC_402630,1,,D
+1.5b-q4,questions,Mercury_7015680,0,,A
+1.5b-q4,questions,TAKS_2009_5_21,1,,B
+1.5b-q4,questions,Mercury_7084595,1,,D
+1.5b-q4,questions,Mercury_7179288,0,,A
+1.5b-q4,questions,Mercury_7263428,1,,C
+1.5b-q4,questions,VASoL_2011_5_25,1,,D
+1.5b-q4,questions,TAKS_2009_8_12,1,,B
+1.5b-q4,questions,TAKS_2009_8_17,1,,C
+1.5b-q4,questions,MCAS_2003_8_26,1,,C
+1.5b-q4,questions,NYSEDREGENTS_2008_8_14,1,,D
+1.5b-q4,questions,Mercury_LBS10287,1,,D
+1.5b-q4,questions,Mercury_SC_409142,1,,D
+1.5b-q4,questions,Mercury_416672,1,,B
+1.5b-q4,questions,Mercury_7170643,1,,A
+1.5b-q4,questions,Mercury_SC_401253,1,,C
+1.5b-q4,questions,Mercury_SC_402614,1,,A
+1.5b-q2,notes,note-1,0,minutes_down,"{""machine"": ""Conveyor 15"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-2,0,minutes_down part_ordered,"{""machine"": ""Press 10"", ""problem"": ""leak"", ""minutes_down"": ""25"", ""part_ordered"": ""true""}"
+1.5b-q2,notes,note-3,1,,"{""machine"": ""Grinder 17"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-q2,notes,note-4,0,minutes_down,"{""machine"": ""Conveyor 15"", ""problem"": ""overheating"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-q2,notes,note-5,0,part_ordered,"{""machine"": ""Packer 15"", ""problem"": ""noise"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q2,notes,note-6,1,,"{""machine"": ""Grinder 1"", ""problem"": ""sensor"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q2,notes,note-7,1,,"{""machine"": ""Conveyor 1"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q2,notes,note-8,0,minutes_down part_ordered,"{""machine"": ""Packer 14"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-9,0,problem,"{""machine"": ""Mill 1"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q2,notes,note-10,0,minutes_down,"{""machine"": ""Press 16"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-q2,notes,note-11,0,problem minutes_down,"{""machine"": ""Conveyor 4"", ""problem"": ""jam"", ""minutes_down"": 150, ""part_ordered"": true}"
+1.5b-q2,notes,note-12,1,,"{""machine"": ""Press 6"", ""problem"": ""sensor"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q2,notes,note-13,0,minutes_down,"{""machine"": ""Conveyor 1"", ""problem"": ""jam"", ""minutes_down"": ""2"", ""part_ordered"": false}"
+1.5b-q2,notes,note-14,0,problem part_ordered,"{""machine"": ""Press 19"", ""problem"": ""sensor"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-q2,notes,note-15,1,,"{""machine"": ""Grinder 19"", ""problem"": ""noise"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q2,notes,note-16,0,minutes_down,"{""machine"": ""Grinder 7"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-q2,notes,note-17,0,problem,"{""machine"": ""Conveyor 4"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-18,1,,"{""machine"": ""Conveyor 16"", ""problem"": ""sensor"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q2,notes,note-19,0,problem minutes_down,"{""machine"": ""Conveyor 20"", ""problem"": ""jam"", ""minutes_down"": 60, ""part_ordered"": true}"
+1.5b-q2,notes,note-20,0,problem minutes_down,"{""machine"": ""Press 14"", ""problem"": ""sensor"", ""minutes_down"": ""25"", ""part_ordered"": true}"
+1.5b-q2,notes,note-21,0,problem,"{""machine"": ""Mill 19"", ""problem"": ""sensor"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-q2,notes,note-22,1,,"{""machine"": ""Packer 19"", ""problem"": ""sensor"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-q2,notes,note-23,0,problem,"{""machine"": ""Packer 2"", ""problem"": ""overheating"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q2,notes,note-24,0,problem minutes_down,"{""machine"": ""Mill 3"", ""problem"": ""jam"", ""minutes_down"": ""100"", ""part_ordered"": true}"
+1.5b-q2,notes,note-25,0,problem,"{""machine"": ""Mill 16"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-q2,notes,note-26,0,minutes_down part_ordered,"{""machine"": ""Conveyor 1"", ""problem"": ""leak"", ""minutes_down"": ""30"", ""part_ordered"": ""true""}"
+1.5b-q2,notes,note-27,0,minutes_down part_ordered,"{""machine"": ""Conveyor 13"", ""problem"": ""noise"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-28,0,problem minutes_down,"{""machine"": ""Mill 3"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-29,0,minutes_down,"{""machine"": ""Mill 12"", ""problem"": ""overheating"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-30,0,minutes_down,"{""machine"": ""Conveyor 11"", ""problem"": ""jam"", ""minutes_down"": ""60"", ""part_ordered"": false}"
+1.5b-q2,notes,note-31,0,problem,"{""machine"": ""Conveyor 19"", ""problem"": ""sensor"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q2,notes,note-32,0,minutes_down part_ordered,"{""machine"": ""Press 9"", ""problem"": ""leak"", ""minutes_down"": ""100"", ""part_ordered"": true}"
+1.5b-q2,notes,note-33,0,minutes_down part_ordered,"{""machine"": ""Conveyor 17"", ""problem"": ""jam"", ""minutes_down"": ""120"", ""part_ordered"": true}"
+1.5b-q2,notes,note-34,0,part_ordered,"{""machine"": ""Mill 2"", ""problem"": ""sensor"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-q2,notes,note-35,1,,"{""machine"": ""Conveyor 7"", ""problem"": ""jam"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q2,notes,note-36,0,problem minutes_down,"{""machine"": ""Conveyor 18"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-37,0,problem,"{""machine"": ""Lathe 16"", ""problem"": ""sensor"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q2,notes,note-38,0,problem minutes_down,"{""machine"": ""Grinder 17"", ""problem"": ""sensor"", ""minutes_down"": 135, ""part_ordered"": true}"
+1.5b-q2,notes,note-39,0,problem minutes_down,"{""machine"": ""Packer 5"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-40,0,problem minutes_down,"{""machine"": ""Conveyor 7"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-41,0,problem minutes_down,"{""machine"": ""Mill 11"", ""problem"": ""sensor"", ""minutes_down"": ""10"", ""part_ordered"": true}"
+1.5b-q2,notes,note-42,0,problem,"{""machine"": ""Mill 14"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-q2,notes,note-43,0,problem minutes_down,"{""machine"": ""Press 18"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-44,1,,"{""machine"": ""Grinder 8"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-45,0,part_ordered,"{""machine"": ""Packer 20"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q2,notes,note-46,0,minutes_down,"{""machine"": ""Conveyor 4"", ""problem"": ""leak"", ""minutes_down"": ""13:45"", ""part_ordered"": true}"
+1.5b-q2,notes,note-47,0,problem,"{""machine"": ""Grinder 4"", ""problem"": ""sensor"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q2,notes,note-48,0,problem part_ordered,"{""machine"": ""Conveyor 8"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q2,notes,note-49,0,minutes_down part_ordered,"{""machine"": ""Grinder 4"", ""problem"": ""noise"", ""minutes_down"": ""25"", ""part_ordered"": true}"
+1.5b-q2,notes,note-50,0,minutes_down part_ordered,"{""machine"": ""Press 5"", ""problem"": ""leak"", ""minutes_down"": ""2"", ""part_ordered"": ""true""}"
+1.5b-q2,notes,note-51,0,part_ordered,"{""machine"": ""Grinder 4"", ""problem"": ""sensor"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q2,notes,note-52,0,minutes_down,"{""machine"": ""Press 14"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-53,0,problem minutes_down,"{""machine"": ""Grinder 19"", ""problem"": ""sensor"", ""minutes_down"": ""10"", ""part_ordered"": true}"
+1.5b-q2,notes,note-54,1,,"{""machine"": ""Lathe 7"", ""problem"": ""overheating"", ""minutes_down"": 90, ""part_ordered"": true}"
+1.5b-q2,notes,note-55,1,,"{""machine"": ""Conveyor 14"", ""problem"": ""sensor"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q2,notes,note-56,0,minutes_down,"{""machine"": ""Press 19"", ""problem"": ""jam"", ""minutes_down"": ""30"", ""part_ordered"": false}"
+1.5b-q2,notes,note-57,0,minutes_down,"{""machine"": ""Conveyor 1"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-58,0,minutes_down,"{""machine"": ""Press 6"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-59,0,minutes_down part_ordered,"{""machine"": ""Press 11"", ""problem"": ""noise"", ""minutes_down"": 135, ""part_ordered"": true}"
+1.5b-q2,notes,note-60,1,,"{""machine"": ""Grinder 1"", ""problem"": ""overheating"", ""minutes_down"": 45, ""part_ordered"": false}"
+1.5b-q2,notes,note-61,0,problem,"{""machine"": ""Packer 13"", ""problem"": ""overheating"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q2,notes,note-62,0,minutes_down,"{""machine"": ""Press 19"", ""problem"": ""overheating"", ""minutes_down"": ""10"", ""part_ordered"": false}"
+1.5b-q2,notes,note-63,0,minutes_down,"{""machine"": ""Packer 13"", ""problem"": ""jam"", ""minutes_down"": ""120"", ""part_ordered"": false}"
+1.5b-q2,notes,note-64,0,minutes_down,"{""machine"": ""Lathe 3"", ""problem"": ""jam"", ""minutes_down"": ""120"", ""part_ordered"": true}"
+1.5b-q2,notes,note-65,0,minutes_down part_ordered,"{""machine"": ""Packer 2"", ""problem"": ""jam"", ""minutes_down"": ""60"", ""part_ordered"": true}"
+1.5b-q2,notes,note-66,0,minutes_down,"{""machine"": ""Grinder 18"", ""problem"": ""noise"", ""minutes_down"": ""120"", ""part_ordered"": true}"
+1.5b-q2,notes,note-67,0,problem minutes_down part_ordered,"{""machine"": ""Grinder 4"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-68,0,problem part_ordered,"{""machine"": ""Grinder 7"", ""problem"": ""sensor"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q2,notes,note-69,0,minutes_down part_ordered,"{""machine"": ""Mill 18"", ""problem"": ""noise"", ""minutes_down"": ""30"", ""part_ordered"": ""true""}"
+1.5b-q2,notes,note-70,0,problem minutes_down,"{""machine"": ""Conveyor 13"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-71,0,problem part_ordered,"{""machine"": ""Conveyor 17"", ""problem"": ""dead pressure"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-72,1,,"{""machine"": ""Packer 18"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-q2,notes,note-73,0,problem minutes_down,"{""machine"": ""Packer 14"", ""problem"": ""sensor"", ""minutes_down"": ""10"", ""part_ordered"": false}"
+1.5b-q2,notes,note-74,0,minutes_down,"{""machine"": ""Press 14"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-75,0,minutes_down,"{""machine"": ""Lathe 20"", ""problem"": ""leak"", ""minutes_down"": ""13"", ""part_ordered"": false}"
+1.5b-q2,notes,note-76,0,problem minutes_down,"{""machine"": ""Press 17"", ""problem"": ""sensor"", ""minutes_down"": ""10"", ""part_ordered"": false}"
+1.5b-q2,notes,note-77,1,,"{""machine"": ""Conveyor 9"", ""problem"": ""noise"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-q2,notes,note-78,0,minutes_down part_ordered,"{""machine"": ""Lathe 4"", ""problem"": ""jam"", ""minutes_down"": 100, ""part_ordered"": true}"
+1.5b-q2,notes,note-79,0,minutes_down,"{""machine"": ""Packer 8"", ""problem"": ""overheating"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-80,1,,"{""machine"": ""Mill 14"", ""problem"": ""sensor"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-q2,notes,note-81,0,problem minutes_down,"{""machine"": ""Press 6"", ""problem"": ""sensor"", ""minutes_down"": ""120"", ""part_ordered"": false}"
+1.5b-q2,notes,note-82,1,,"{""machine"": ""Lathe 11"", ""problem"": ""overheating"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q2,notes,note-83,0,problem,"{""machine"": ""Conveyor 9"", ""problem"": ""sensor"", ""minutes_down"": 40, ""part_ordered"": true}"
+1.5b-q2,notes,note-84,1,,"{""machine"": ""Grinder 14"", ""problem"": ""sensor"", ""minutes_down"": 30, ""part_ordered"": false}"
+1.5b-q2,notes,note-85,0,minutes_down part_ordered,"{""machine"": ""Grinder 14"", ""problem"": ""sensor"", ""minutes_down"": 130, ""part_ordered"": true}"
+1.5b-q2,notes,note-86,0,problem,"{""machine"": ""Press 7"", ""problem"": ""sensor"", ""minutes_down"": 120, ""part_ordered"": false}"
+1.5b-q2,notes,note-87,0,part_ordered,"{""machine"": ""Lathe 12"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q2,notes,note-88,0,minutes_down part_ordered,"{""machine"": ""Conveyor 10"", ""problem"": ""jam"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-89,0,problem minutes_down,"{""machine"": ""Mill 1"", ""problem"": ""jam"", ""minutes_down"": 135, ""part_ordered"": true}"
+1.5b-q2,notes,note-90,0,problem,"{""machine"": ""Grinder 19"", ""problem"": ""sensor"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q2,notes,note-91,0,problem minutes_down,"{""machine"": ""Press 17"", ""problem"": ""noise"", ""minutes_down"": ""45"", ""part_ordered"": false}"
+1.5b-q2,notes,note-92,0,part_ordered,"{""machine"": ""Press 18"", ""problem"": ""sensor"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q2,notes,note-93,0,problem,"{""machine"": ""Packer 11"", ""problem"": ""sensor"", ""minutes_down"": 45, ""part_ordered"": true}"
+1.5b-q2,notes,note-94,0,minutes_down,"{""machine"": ""Packer 16"", ""problem"": ""jam"", ""minutes_down"": ""100"", ""part_ordered"": false}"
+1.5b-q2,notes,note-95,1,,"{""machine"": ""Mill 16"", ""problem"": ""sensor"", ""minutes_down"": 30, ""part_ordered"": true}"
+1.5b-q2,notes,note-96,0,minutes_down,"{""machine"": ""Press 3"", ""problem"": ""sensor"", ""minutes_down"": ""25"", ""part_ordered"": false}"
+1.5b-q2,notes,note-97,0,minutes_down,"{""machine"": ""Conveyor 5"", ""problem"": ""overheating"", ""minutes_down"": 120, ""part_ordered"": true}"
+1.5b-q2,notes,note-98,0,part_ordered,"{""machine"": ""Conveyor 17"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": true}"
+1.5b-q2,notes,note-99,0,problem,"{""machine"": ""Mill 6"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": false}"
+1.5b-q2,notes,note-100,0,problem minutes_down,"{""machine"": ""Press 6"", ""problem"": ""sensor"", ""minutes_down"": ""120"", ""part_ordered"": false}"
+1.5b-q2,questions,Mercury_7251720,1,,D
+1.5b-q2,questions,Mercury_7033530,0,,D
+1.5b-q2,questions,Mercury_179218,1,,D
+1.5b-q2,questions,Mercury_7094675,0,,D
+1.5b-q2,questions,Mercury_7206010,0,,C
+1.5b-q2,questions,Mercury_SC_402270,0,,C
+1.5b-q2,questions,Mercury_415684,0,,A
+1.5b-q2,questions,VASoL_2009_5_22,1,,D
+1.5b-q2,questions,MCAS_2004_5_14,1,,A
+1.5b-q2,questions,VASoL_2008_5_5,1,,C
+1.5b-q2,questions,MCAS_2004_9_4,0,,C
+1.5b-q2,questions,Mercury_SC_400306,1,,B
+1.5b-q2,questions,CSZ_2004_5_CSZ10100,0,,A
+1.5b-q2,questions,Mercury_7037380,0,,D
+1.5b-q2,questions,MCAS_8_2015_17,1,,C
+1.5b-q2,questions,AIMS_2009_8_26,1,,D
+1.5b-q2,questions,VASoL_2007_3_15,1,,C
+1.5b-q2,questions,VASoL_2009_5_3,1,,A
+1.5b-q2,questions,NYSEDREGENTS_2010_4_7,1,,A
+1.5b-q2,questions,ACTAAP_2009_5_1,0,,D
+1.5b-q2,questions,Mercury_7211505,1,,A
+1.5b-q2,questions,Mercury_SC_407507,1,,B
+1.5b-q2,questions,NYSEDREGENTS_2013_8_41,1,,D
+1.5b-q2,questions,Mercury_SC_408425,1,,B
+1.5b-q2,questions,Mercury_SC_400298,1,,A
+1.5b-q2,questions,MCAS_2011_5_15,1,,C
+1.5b-q2,questions,Mercury_SC_405200,1,,D
+1.5b-q2,questions,Mercury_7198993,0,,D
+1.5b-q2,questions,NYSEDREGENTS_2008_4_7,1,,D
+1.5b-q2,questions,Mercury_7216668,1,,C
+1.5b-q2,questions,NCEOGA_2013_8_36,1,,D
+1.5b-q2,questions,Mercury_SC_401838,1,,C
+1.5b-q2,questions,OHAT_2008_8_15,1,,B
+1.5b-q2,questions,Mercury_7248150,1,,A
+1.5b-q2,questions,NYSEDREGENTS_2010_8_30,0,,A
+1.5b-q2,questions,CSZ20334,1,,A
+1.5b-q2,questions,Mercury_400574,1,,D
+1.5b-q2,questions,Mercury_SC_415352,1,,A
+1.5b-q2,questions,Mercury_417569,0,,D
+1.5b-q2,questions,TIMSS_2007_8_pg130,0,,A
+1.5b-q2,questions,Mercury_7205363,0,,D
+1.5b-q2,questions,MEAP_2004_8_1,1,,B
+1.5b-q2,questions,Mercury_183925,1,,D
+1.5b-q2,questions,Mercury_SC_400987,1,,B
+1.5b-q2,questions,Mercury_7114923,1,,C
+1.5b-q2,questions,Mercury_SC_415071,1,,B
+1.5b-q2,questions,MCAS_1999_8_33,1,,B
+1.5b-q2,questions,NYSEDREGENTS_2012_4_7,0,,D
+1.5b-q2,questions,CSZ20228,0,,B
+1.5b-q2,questions,Mercury_7239138,1,,A
+1.5b-q2,questions,Mercury_7120820,1,,C
+1.5b-q2,questions,MCAS_2006_9_38,1,,B
+1.5b-q2,questions,Mercury_SC_405199,1,,B
+1.5b-q2,questions,NYSEDREGENTS_2008_8_2,0,,D
+1.5b-q2,questions,MSA_2012_8_36,1,,C
+1.5b-q2,questions,MCAS_2000_8_23,1,,A
+1.5b-q2,questions,MCAS_2000_4_32,0,,D
+1.5b-q2,questions,Mercury_SC_401307,1,,C
+1.5b-q2,questions,Mercury_SC_410877,1,,D
+1.5b-q2,questions,Mercury_7212940,0,,D
+1.5b-q2,questions,MCAS_2004_8_20,1,,A
+1.5b-q2,questions,Mercury_7145950,1,,A
+1.5b-q2,questions,Mercury_406785,0,,D
+1.5b-q2,questions,Mercury_7222408,1,,B
+1.5b-q2,questions,Mercury_7206605,1,,B
+1.5b-q2,questions,Mercury_404107,0,,A
+1.5b-q2,questions,NYSEDREGENTS_2008_4_6,0,,A
+1.5b-q2,questions,Mercury_7034773,0,,D
+1.5b-q2,questions,Mercury_7016415,1,,C
+1.5b-q2,questions,Mercury_SC_401143,0,,B
+1.5b-q2,questions,Mercury_SC_401288,1,,A
+1.5b-q2,questions,Mercury_7148155,1,,B
+1.5b-q2,questions,Mercury_7071610,0,,C
+1.5b-q2,questions,Mercury_7108063,0,,A
+1.5b-q2,questions,MCAS_1999_4_25,1,,B
+1.5b-q2,questions,Mercury_7128660,1,,C
+1.5b-q2,questions,MCAS_2000_8_9,1,,B
+1.5b-q2,questions,Mercury_7282135,1,,C
+1.5b-q2,questions,Mercury_7056648,0,,A
+1.5b-q2,questions,Mercury_7161298,1,,B
+1.5b-q2,questions,NYSEDREGENTS_2010_8_34,1,,C
+1.5b-q2,questions,Mercury_7238928,1,,D
+1.5b-q2,questions,Mercury_7017185,1,,A
+1.5b-q2,questions,Mercury_7122973,0,,D
+1.5b-q2,questions,Mercury_SC_405935,1,,B
+1.5b-q2,questions,NYSEDREGENTS_2013_8_22,1,,A
+1.5b-q2,questions,Mercury_401215,1,,C
+1.5b-q2,questions,MCAS_2005_5_12,0,,A
+1.5b-q2,questions,Mercury_7043085,1,,B
+1.5b-q2,questions,Mercury_7230423,1,,A
+1.5b-q2,questions,Mercury_7283693,1,,A
+1.5b-q2,questions,Mercury_7015890,1,,B
+1.5b-q2,questions,Mercury_SC_416096,1,,A
+1.5b-q2,questions,Mercury_184380,1,,A
+1.5b-q2,questions,Mercury_7247853,1,,A
+1.5b-q2,questions,Mercury_7205748,1,,D
+1.5b-q2,questions,Mercury_SC_400529,0,,D
+1.5b-q2,questions,NYSEDREGENTS_2008_8_4,1,,C
+1.5b-q2,questions,Mercury_SC_400848,1,,D
+1.5b-q2,questions,NYSEDREGENTS_2012_4_8,1,,A
+1.5b-q2,questions,NYSEDREGENTS_2013_4_4,1,,A
+1.5b-q2,questions,VASoL_2009_3_28,1,,B
+1.5b-q2,questions,MCAS_2004_8_25,0,,C
+1.5b-q2,questions,Mercury_400363,1,,A
+1.5b-q2,questions,Mercury_SC_400173,1,,A
+1.5b-q2,questions,Mercury_7191520,1,,B
+1.5b-q2,questions,NYSEDREGENTS_2015_8_8,1,,D
+1.5b-q2,questions,MEAP_2005_5_16,0,,D
+1.5b-q2,questions,Mercury_179200,1,,A
+1.5b-q2,questions,Mercury_SC_402079,1,,D
+1.5b-q2,questions,Mercury_7106785,1,,C
+1.5b-q2,questions,TIMSS_2011_4_pg42,0,,A
+1.5b-q2,questions,Mercury_7128870,1,,A
+1.5b-q2,questions,Mercury_7222863,0,,A
+1.5b-q2,questions,MCAS_2010_8_12019,1,,B
+1.5b-q2,questions,Mercury_7041528,1,,B
+1.5b-q2,questions,Mercury_7199045,1,,A
+1.5b-q2,questions,CSZ_2008_8_29,1,,C
+1.5b-q2,questions,Mercury_SC_400663,1,,A
+1.5b-q2,questions,Mercury_SC_407692,0,,C
+1.5b-q2,questions,Mercury_7009573,1,,B
+1.5b-q2,questions,TIMSS_2003_4_pg20,1,,A
+1.5b-q2,questions,ACTAAP_2012_7_14,1,,A
+1.5b-q2,questions,Mercury_7041300,1,,D
+1.5b-q2,questions,TIMSS_2007_8_pg33,0,,A
+1.5b-q2,questions,Mercury_7009608,1,,C
+1.5b-q2,questions,Mercury_SC_407608,1,,C
+1.5b-q2,questions,Mercury_SC_414155,1,,D
+1.5b-q2,questions,Mercury_SC_402124,1,,A
+1.5b-q2,questions,Mercury_400099,1,,C
+1.5b-q2,questions,NYSEDREGENTS_2013_4_24,1,,A
+1.5b-q2,questions,Mercury_7210158,1,,B
+1.5b-q2,questions,Mercury_SC_402241,1,,D
+1.5b-q2,questions,Mercury_LBS10795,0,,C
+1.5b-q2,questions,Mercury_SC_408857,1,,B
+1.5b-q2,questions,OHAT_2009_5_42,0,,D
+1.5b-q2,questions,Mercury_7093013,1,,D
+1.5b-q2,questions,TIMSS_2011_8_pg74,1,,B
+1.5b-q2,questions,Mercury_SC_402261,1,,C
+1.5b-q2,questions,Mercury_SC_LBS10688,1,,C
+1.5b-q2,questions,Mercury_400837,1,,A
+1.5b-q2,questions,NYSEDREGENTS_2010_4_25,0,,A
+1.5b-q2,questions,Mercury_7206063,1,,D
+1.5b-q2,questions,Mercury_7267908,1,,A
+1.5b-q2,questions,Mercury_7092365,1,,B
+1.5b-q2,questions,Mercury_7217980,1,,D
+1.5b-q2,questions,VASoL_2007_5_30,1,,D
+1.5b-q2,questions,Mercury_SC_400851,1,,D
+1.5b-q2,questions,VASoL_2008_5_14,1,,B
+1.5b-q2,questions,Mercury_7217333,1,,C
+1.5b-q2,questions,MCAS_2004_8_5,0,,D
+1.5b-q2,questions,VASoL_2009_3_21,1,,C
+1.5b-q2,questions,Mercury_SC_410619,1,,C
+1.5b-q2,questions,NYSEDREGENTS_2012_4_20,1,,D
+1.5b-q2,questions,NYSEDREGENTS_2008_8_16,1,,B
+1.5b-q2,questions,Mercury_7234115,1,,A
+1.5b-q2,questions,Mercury_7188213,1,,D
+1.5b-q2,questions,TIMSS_2003_8_pg44,0,,A
+1.5b-q2,questions,Mercury_SC_402077,1,,C
+1.5b-q2,questions,NYSEDREGENTS_2010_8_7,1,,C
+1.5b-q2,questions,NYSEDREGENTS_2015_8_33,1,,D
+1.5b-q2,questions,Mercury_401762,1,,D
+1.5b-q2,questions,Mercury_7228305,1,,D
+1.5b-q2,questions,Mercury_405771,1,,C
+1.5b-q2,questions,Mercury_7092208,1,,A
+1.5b-q2,questions,Mercury_7217683,1,,D
+1.5b-q2,questions,Mercury_7086765,1,,B
+1.5b-q2,questions,TIMSS_1995_8_K15,1,,D
+1.5b-q2,questions,Mercury_410598,1,,B
+1.5b-q2,questions,LEAP__8_10368,1,,C
+1.5b-q2,questions,Mercury_406923,1,,C
+1.5b-q2,questions,Mercury_SC_400186,1,,D
+1.5b-q2,questions,AKDE&ED_2008_4_33,0,,B
+1.5b-q2,questions,Mercury_7171535,1,,D
+1.5b-q2,questions,MCAS_2004_5_8,0,,A
+1.5b-q2,questions,ACTAAP_2014_5_4,1,,C
+1.5b-q2,questions,TIMSS_1995_8_L5,1,,B
+1.5b-q2,questions,ACTAAP_2010_5_5,1,,C
+1.5b-q2,questions,Mercury_7179865,1,,B
+1.5b-q2,questions,Mercury_416468,0,,A
+1.5b-q2,questions,MCAS_2012_8_23650,0,,D
+1.5b-q2,questions,Mercury_7100748,1,,D
+1.5b-q2,questions,TIMSS_2007_4_pg64,1,,A
+1.5b-q2,questions,LEAP__5_10319,0,,A
+1.5b-q2,questions,Mercury_7247048,1,,B
+1.5b-q2,questions,MDSA_2009_8_37,1,,C
+1.5b-q2,questions,MSA_2015_5_34,1,,D
+1.5b-q2,questions,Mercury_7110215,1,,D
+1.5b-q2,questions,Mercury_SC_410624,1,,A
+1.5b-q2,questions,Mercury_SC_416110,1,,D
+1.5b-q2,questions,Mercury_7201040,1,,D
+1.5b-q2,questions,Mercury_7008155,0,,D
+1.5b-q2,questions,NYSEDREGENTS_2010_4_2,1,,B
+1.5b-q2,questions,Mercury_SC_401642,1,,A
+1.5b-q2,questions,ACTAAP_2013_7_10,1,,C
+1.5b-q2,questions,MEA_2013_5_7,1,,A
+1.5b-q2,questions,MDSA_2011_8_13,1,,D
+1.5b-q2,questions,Mercury_7217875,1,,C
+1.5b-q2,questions,Mercury_401240,1,,C
+1.5b-q2,questions,Mercury_7026810,1,,C
+1.5b-q2,questions,Mercury_SC_407441,0,,B
+1.5b-q2,questions,MEA_2016_8_2,1,,B
+1.5b-q2,questions,Mercury_7056910,0,,D
+1.5b-q2,questions,Mercury_7090755,1,,A
+1.5b-q2,questions,Mercury_LBS10778,1,,A
+1.5b-q2,questions,Mercury_SC_401817,0,,C
+1.5b-q2,questions,Mercury_7071663,1,,B
+1.5b-q2,questions,MDSA_2009_8_36,0,,C
+1.5b-q2,questions,Mercury_405895,0,,A
+1.5b-q2,questions,Mercury_7270130,0,,D
+1.5b-q2,questions,Mercury_7200148,0,,B
+1.5b-q2,questions,ACTAAP_2010_7_10,0,,D
+1.5b-q2,questions,Mercury_SC_408439,1,,A
+1.5b-q2,questions,Mercury_7037678,1,,D
+1.5b-q2,questions,Mercury_SC_409038,1,,A
+1.5b-q2,questions,MCAS_2005_5_33,1,,D
+1.5b-q2,questions,Mercury_7179340,1,,D
+1.5b-q2,questions,NYSEDREGENTS_2013_8_16,0,,D
+1.5b-q2,questions,Mercury_SC_401211,1,,B
+1.5b-q2,questions,Mercury_7233345,1,,B
+1.5b-q2,questions,MCAS_2000_4_11,1,,A
+1.5b-q2,questions,Mercury_7008383,0,,D
+1.5b-q2,questions,Mercury_7024745,1,,D
+1.5b-q2,questions,Mercury_7024938,1,,D
+1.5b-q2,questions,Mercury_SC_400871,0,,C
+1.5b-q2,questions,AKDE&ED_2008_8_51,1,,A
+1.5b-q2,questions,AKDE&ED_2008_8_50,1,,B
+1.5b-q2,questions,Mercury_7235848,1,,D
+1.5b-q2,questions,Mercury_7283885,0,,C
+1.5b-q2,questions,MSA_2012_8_29,1,,A
+1.5b-q2,questions,Mercury_7216983,0,,D
+1.5b-q2,questions,MDSA_2011_8_39,1,,A
+1.5b-q2,questions,Mercury_7008593,1,,A
+1.5b-q2,questions,Mercury_7057243,0,,D
+1.5b-q2,questions,Mercury_7160528,0,,A
+1.5b-q2,questions,MCAS_2003_8_10,0,,D
+1.5b-q2,questions,Mercury_7043978,0,,C
+1.5b-q2,questions,Mercury_7239733,1,,D
+1.5b-q2,questions,Mercury_7172813,0,,A
+1.5b-q2,questions,Mercury_415267,0,,A
+1.5b-q2,questions,NYSEDREGENTS_2013_8_7,1,,B
+1.5b-q2,questions,Mercury_412695,1,,A
+1.5b-q2,questions,Mercury_180863,1,,D
+1.5b-q2,questions,Mercury_7032848,0,,A
+1.5b-q2,questions,Mercury_SC_401774,1,,B
+1.5b-q2,questions,NYSEDREGENTS_2012_8_14,1,,A
+1.5b-q2,questions,Mercury_7214428,0,,A
+1.5b-q2,questions,Mercury_SC_410835,1,,C
+1.5b-q2,questions,MCAS_2004_5_25,1,,C
+1.5b-q2,questions,Mercury_7007770,1,,D
+1.5b-q2,questions,Mercury_7014385,1,,C
+1.5b-q2,questions,NYSEDREGENTS_2015_8_6,1,,A
+1.5b-q2,questions,Mercury_SC_400115,1,,C
+1.5b-q2,questions,MCAS_1999_8_32,0,,B
+1.5b-q2,questions,Mercury_7008698,1,,A
+1.5b-q2,questions,Mercury_190190,0,,A
+1.5b-q2,questions,VASoL_2009_3_7,1,,A
+1.5b-q2,questions,Mercury_7092278,1,,C
+1.5b-q2,questions,LEAP__5_10309,1,,A
+1.5b-q2,questions,Mercury_7252263,1,,B
+1.5b-q2,questions,Mercury_416405,0,,D
+1.5b-q2,questions,TIMSS_2003_4_pg34,0,,A
+1.5b-q2,questions,Mercury_SC_413632,1,,B
+1.5b-q2,questions,Mercury_SC_401238,1,,D
+1.5b-q2,questions,VASoL_2008_3_33,1,,C
+1.5b-q2,questions,NYSEDREGENTS_2015_4_8,1,,D
+1.5b-q2,questions,Mercury_7041930,1,,D
+1.5b-q2,questions,ACTAAP_2008_5_15,1,,A
+1.5b-q2,questions,Mercury_7212048,1,,A
+1.5b-q2,questions,Mercury_7115098,1,,A
+1.5b-q2,questions,Mercury_417589,1,,C
+1.5b-q2,questions,Mercury_7145583,1,,B
+1.5b-q2,questions,VASoL_2007_3_18,0,,A
+1.5b-q2,questions,VASoL_2010_5_15,1,,C
+1.5b-q2,questions,NYSEDREGENTS_2015_4_14,1,,C
+1.5b-q2,questions,MCAS_2009_5_6512,1,,C
+1.5b-q2,questions,Mercury_7219118,1,,C
+1.5b-q2,questions,Mercury_SC_409574,0,,A
+1.5b-q2,questions,VASoL_2008_5_40,1,,A
+1.5b-q2,questions,Mercury_7140298,0,,A
+1.5b-q2,questions,Mercury_SC_401283,0,,D
+1.5b-q2,questions,Mercury_405948,1,,A
+1.5b-q2,questions,Mercury_7174003,1,,B
+1.5b-q2,questions,Mercury_SC_402630,1,,D
+1.5b-q2,questions,Mercury_7015680,0,,D
+1.5b-q2,questions,TAKS_2009_5_21,0,,C
+1.5b-q2,questions,Mercury_7084595,0,,A
+1.5b-q2,questions,Mercury_7179288,1,,B
+1.5b-q2,questions,Mercury_7263428,1,,C
+1.5b-q2,questions,VASoL_2011_5_25,1,,D
+1.5b-q2,questions,TAKS_2009_8_12,1,,B
+1.5b-q2,questions,TAKS_2009_8_17,1,,C
+1.5b-q2,questions,MCAS_2003_8_26,0,,D
+1.5b-q2,questions,NYSEDREGENTS_2008_8_14,1,,D
+1.5b-q2,questions,Mercury_LBS10287,1,,D
+1.5b-q2,questions,Mercury_SC_409142,1,,D
+1.5b-q2,questions,Mercury_416672,1,,B
+1.5b-q2,questions,Mercury_7170643,0,,D
+1.5b-q2,questions,Mercury_SC_401253,1,,C
+1.5b-q2,questions,Mercury_SC_402614,1,,A
+0.5b-q8,notes,note-1,0,problem minutes_down,"{""machine"": ""Conveyor 15"", ""problem"": ""leak"", ""minutes_down"": 1.5, ""part_ordered"": true}"
+0.5b-q8,notes,note-2,1,,"{""machine"": ""Press 10"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": false}"
+0.5b-q8,notes,note-3,1,,"{""machine"": ""Grinder 17"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": true}"
+0.5b-q8,notes,note-4,0,problem minutes_down,"{""machine"": ""Conveyor 15"", ""problem"": ""leak"", ""minutes_down"": 180, ""part_ordered"": false}"
+0.5b-q8,notes,note-5,0,problem,"{""machine"": ""Packer 15"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-6,0,problem,"{""machine"": ""Grinder 1"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-7,0,problem minutes_down,"{""machine"": ""Conveyor 1"", ""problem"": ""leak"", ""minutes_down"": 1.5, ""part_ordered"": true}"
+0.5b-q8,notes,note-8,0,problem minutes_down,"{""machine"": ""Packer 14"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-9,1,,"{""machine"": ""Mill 1"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+0.5b-q8,notes,note-10,0,machine problem minutes_down,"{""machine"": ""Conveyor 6"", ""problem"": ""leak"", ""minutes_down"": 180, ""part_ordered"": false}"
+0.5b-q8,notes,note-11,0,problem minutes_down,"{""machine"": ""Conveyor 4"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+0.5b-q8,notes,note-12,0,machine problem minutes_down,"{""machine"": ""Lathes"", ""problem"": ""leak"", ""minutes_down"": 15, ""part_ordered"": true}"
+0.5b-q8,notes,note-13,0,problem minutes_down,"{""machine"": ""Conveyor 1"", ""problem"": ""leak"", ""minutes_down"": 2, ""part_ordered"": false}"
+0.5b-q8,notes,note-14,0,minutes_down,"{""machine"": ""Press 19"", ""problem"": ""leak"", ""minutes_down"": 50, ""part_ordered"": false}"
+0.5b-q8,notes,note-15,0,problem,"{""machine"": ""Grinder 19"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+0.5b-q8,notes,note-16,0,problem,"{""machine"": ""Grinder 7"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": false}"
+0.5b-q8,notes,note-17,0,minutes_down,"{""machine"": ""Conveyor 4"", ""problem"": ""leak"", ""minutes_down"": 240, ""part_ordered"": true}"
+0.5b-q8,notes,note-18,0,problem minutes_down part_ordered,"{""machine"": ""Conveyor 16"", ""problem"": ""leak"", ""minutes_down"": 3, ""part_ordered"": false}"
+0.5b-q8,notes,note-19,0,minutes_down,"{""machine"": ""Conveyor 20"", ""problem"": ""leak"", ""minutes_down"": 3, ""part_ordered"": true}"
+0.5b-q8,notes,note-20,0,problem,"{""machine"": ""Press 14"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": true}"
+0.5b-q8,notes,note-21,1,,"{""machine"": ""Mill 19"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": true}"
+0.5b-q8,notes,note-22,0,problem,"{""machine"": ""Packer 19"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": true}"
+0.5b-q8,notes,note-23,0,problem,"{""machine"": ""Packer 2"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-24,0,problem minutes_down,"{""machine"": ""Mill 3"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+0.5b-q8,notes,note-25,0,problem,"{""machine"": ""Mill 16"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": false}"
+0.5b-q8,notes,note-26,0,part_ordered,"{""machine"": ""Conveyor 1"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-27,0,problem minutes_down,"{""machine"": ""Conveyor 13"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": false}"
+0.5b-q8,notes,note-28,0,minutes_down,"{""machine"": ""Mill 3"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+0.5b-q8,notes,note-29,0,problem minutes_down,"{""machine"": ""Mill 12"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+0.5b-q8,notes,note-30,0,problem minutes_down,"{""machine"": ""Conveyor 11"", ""problem"": ""leak"", ""minutes_down"": 3, ""part_ordered"": false}"
+0.5b-q8,notes,note-31,0,problem,"{""machine"": ""Conveyor 19"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+0.5b-q8,notes,note-32,0,minutes_down,"{""machine"": ""Press 9"", ""problem"": ""leak"", ""minutes_down"": 60, ""part_ordered"": false}"
+0.5b-q8,notes,note-33,0,problem minutes_down,"{""machine"": ""Conveyor 17"", ""problem"": ""leak"", ""minutes_down"": 110, ""part_ordered"": false}"
+0.5b-q8,notes,note-34,0,problem minutes_down,"{""machine"": ""Mill 2"", ""problem"": ""leak"", ""minutes_down"": 50, ""part_ordered"": false}"
+0.5b-q8,notes,note-35,0,problem minutes_down,"{""machine"": ""Conveyor 7"", ""problem"": ""leak"", ""minutes_down"": 180, ""part_ordered"": true}"
+0.5b-q8,notes,note-36,1,,"{""machine"": ""Conveyor 18"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": true}"
+0.5b-q8,notes,note-37,1,,"{""machine"": ""Lathe 16"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+0.5b-q8,notes,note-38,0,problem minutes_down,"{""machine"": ""Grinder 17"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+0.5b-q8,notes,note-39,0,problem,"{""machine"": ""Packer 5"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": true}"
+0.5b-q8,notes,note-40,1,,"{""machine"": ""Conveyor 7"", ""problem"": ""leak"", ""minutes_down"": 90, ""part_ordered"": true}"
+0.5b-q8,notes,note-41,0,minutes_down,"{""machine"": ""Mill 11"", ""problem"": ""leak"", ""minutes_down"": 50, ""part_ordered"": true}"
+0.5b-q8,notes,note-42,0,problem,"{""machine"": ""Mill 14"", ""problem"": ""squeal"", ""minutes_down"": 25, ""part_ordered"": true}"
+0.5b-q8,notes,note-43,0,problem minutes_down,"{""machine"": ""Press 18"", ""problem"": ""leak"", ""minutes_down"": 10, ""part_ordered"": true}"
+0.5b-q8,notes,note-44,0,problem minutes_down,"{""machine"": ""Grinder 8"", ""problem"": ""leak"", ""minutes_down"": 2, ""part_ordered"": true}"
+0.5b-q8,notes,note-45,1,,"{""machine"": ""Packer 20"", ""problem"": ""jam"", ""minutes_down"": 45, ""part_ordered"": false}"
+0.5b-q8,notes,note-46,0,minutes_down,"{""machine"": ""Conveyor 4"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+0.5b-q8,notes,note-47,1,,"{""machine"": ""Grinder 4"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+0.5b-q8,notes,note-48,0,problem,"{""machine"": ""Conveyor 8"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": false}"
+0.5b-q8,notes,note-49,0,problem,"{""machine"": ""Grinder 4"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": false}"
+0.5b-q8,notes,note-50,0,minutes_down,"{""machine"": ""Press 5"", ""problem"": ""leak"", ""minutes_down"": 2, ""part_ordered"": false}"
+0.5b-q8,notes,note-51,0,problem minutes_down,"{""machine"": ""Grinder 4"", ""problem"": ""leak"", ""minutes_down"": 3, ""part_ordered"": false}"
+0.5b-q8,notes,note-52,0,problem minutes_down,"{""machine"": ""Press 14"", ""problem"": ""leak"", ""minutes_down"": 3, ""part_ordered"": true}"
+0.5b-q8,notes,note-53,0,problem minutes_down,"{""machine"": ""Grinder 19"", ""problem"": ""leak"", ""minutes_down"": 50, ""part_ordered"": true}"
+0.5b-q8,notes,note-54,0,problem minutes_down,"{""machine"": ""Lathe 7"", ""problem"": ""leak"", ""minutes_down"": 180, ""part_ordered"": true}"
+0.5b-q8,notes,note-55,0,problem,"{""machine"": ""Conveyor 14"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+0.5b-q8,notes,note-56,0,problem minutes_down,"{""machine"": ""Press 19"", ""problem"": ""leak"", ""minutes_down"": 3, ""part_ordered"": false}"
+0.5b-q8,notes,note-57,0,problem minutes_down,"{""machine"": ""Conveyor 1"", ""problem"": ""leak"", ""minutes_down"": 130, ""part_ordered"": true}"
+0.5b-q8,notes,note-58,0,machine problem,"{""machine"": ""Lathe 6"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+0.5b-q8,notes,note-59,0,problem minutes_down,"{""machine"": ""Press 11"", ""problem"": ""leak"", ""minutes_down"": 15, ""part_ordered"": false}"
+0.5b-q8,notes,note-60,0,problem,"{""machine"": ""Grinder 1"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": false}"
+0.5b-q8,notes,note-61,0,problem,"{""machine"": ""Packer 13"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+0.5b-q8,notes,note-62,0,problem minutes_down,"{""machine"": ""Press 19"", ""problem"": ""leak"", ""minutes_down"": 50, ""part_ordered"": false}"
+0.5b-q8,notes,note-63,0,minutes_down,"{""machine"": ""Packer 13"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-64,0,problem minutes_down,"{""machine"": ""Lathe 3"", ""problem"": ""leak"", ""minutes_down"": 110, ""part_ordered"": true}"
+0.5b-q8,notes,note-65,0,problem minutes_down,"{""machine"": ""Packer 2"", ""problem"": ""leak"", ""minutes_down"": 3, ""part_ordered"": false}"
+0.5b-q8,notes,note-66,0,problem minutes_down,"{""machine"": ""Grinder 18"", ""problem"": ""leak"", ""minutes_down"": 40, ""part_ordered"": true}"
+0.5b-q8,notes,note-67,0,minutes_down,"{""machine"": ""Grinder 4"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-68,1,,"{""machine"": ""Grinder 7"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-69,0,problem,"{""machine"": ""Mill 18"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-70,0,problem minutes_down,"{""machine"": ""Conveyor 13"", ""problem"": ""leak"", ""minutes_down"": 110, ""part_ordered"": true}"
+0.5b-q8,notes,note-71,0,problem minutes_down,"{""machine"": ""Conveyor 17"", ""problem"": ""leak"", ""minutes_down"": 2, ""part_ordered"": false}"
+0.5b-q8,notes,note-72,1,,"{""machine"": ""Packer 18"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": true}"
+0.5b-q8,notes,note-73,0,minutes_down,"{""machine"": ""Packer 14"", ""problem"": ""leak"", ""minutes_down"": 50, ""part_ordered"": false}"
+0.5b-q8,notes,note-74,0,problem minutes_down,"{""machine"": ""Press 14"", ""problem"": ""blocked up"", ""minutes_down"": 30, ""part_ordered"": true}"
+0.5b-q8,notes,note-75,0,minutes_down,"{""machine"": ""Lathe 20"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-76,0,minutes_down,"{""machine"": ""Press 17"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-77,0,problem minutes_down,"{""machine"": ""Conveyor 9"", ""problem"": ""leak"", ""minutes_down"": 50, ""part_ordered"": true}"
+0.5b-q8,notes,note-78,0,minutes_down part_ordered,"{""machine"": ""Lathe 4"", ""problem"": ""jam"", ""minutes_down"": 50, ""part_ordered"": true}"
+0.5b-q8,notes,note-79,0,problem minutes_down,"{""machine"": ""Packer 8"", ""problem"": ""leak"", ""minutes_down"": 180, ""part_ordered"": true}"
+0.5b-q8,notes,note-80,0,problem,"{""machine"": ""Mill 14"", ""problem"": ""leak"", ""minutes_down"": 25, ""part_ordered"": true}"
+0.5b-q8,notes,note-81,0,problem minutes_down,"{""machine"": ""Press 6"", ""problem"": ""leak"", ""minutes_down"": 50, ""part_ordered"": false}"
+0.5b-q8,notes,note-82,0,problem,"{""machine"": ""Lathe 11"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+0.5b-q8,notes,note-83,0,problem minutes_down,"{""machine"": ""Conveyor 9"", ""problem"": ""leak"", ""minutes_down"": 50, ""part_ordered"": true}"
+0.5b-q8,notes,note-84,0,problem,"{""machine"": ""Grinder 14"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-85,0,problem minutes_down,"{""machine"": ""Grinder 14"", ""problem"": ""leak"", ""minutes_down"": 60, ""part_ordered"": false}"
+0.5b-q8,notes,note-86,0,minutes_down,"{""machine"": ""Press 7"", ""problem"": ""leak"", ""minutes_down"": 2, ""part_ordered"": false}"
+0.5b-q8,notes,note-87,1,,"{""machine"": ""Lathe 12"", ""problem"": ""jam"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-88,0,problem minutes_down,"{""machine"": ""Conveyor 10"", ""problem"": ""leak"", ""minutes_down"": 3, ""part_ordered"": false}"
+0.5b-q8,notes,note-89,0,problem minutes_down,"{""machine"": ""Mill 1"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+0.5b-q8,notes,note-90,0,problem,"{""machine"": ""Grinder 19"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+0.5b-q8,notes,note-91,0,machine problem,"{""machine"": ""Lathe 2"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": false}"
+0.5b-q8,notes,note-92,0,machine problem,"{""machine"": ""Grinder 10"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": false}"
+0.5b-q8,notes,note-93,1,,"{""machine"": ""Packer 11"", ""problem"": ""leak"", ""minutes_down"": 45, ""part_ordered"": true}"
+0.5b-q8,notes,note-94,0,minutes_down,"{""machine"": ""Packer 16"", ""problem"": ""jam"", ""minutes_down"": 10, ""part_ordered"": false}"
+0.5b-q8,notes,note-95,0,problem,"{""machine"": ""Mill 16"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+0.5b-q8,notes,note-96,0,problem,"{""machine"": ""Press 3"", ""problem"": ""guard switch fault"", ""minutes_down"": 25, ""part_ordered"": false}"
+0.5b-q8,notes,note-97,0,problem minutes_down,"{""machine"": ""Conveyor 5"", ""problem"": ""leak"", ""minutes_down"": 30, ""part_ordered"": true}"
+0.5b-q8,notes,note-98,1,,"{""machine"": ""Conveyor 17"", ""problem"": ""jam"", ""minutes_down"": 25, ""part_ordered"": false}"
+0.5b-q8,notes,note-99,0,problem,"{""machine"": ""Mill 6"", ""problem"": ""squeal"", ""minutes_down"": 25, ""part_ordered"": false}"
+0.5b-q8,notes,note-100,0,machine problem minutes_down,"{""machine"": ""Lathe 12"", ""problem"": ""leak"", ""minutes_down"": 3, ""part_ordered"": false}"
+0.5b-q8,questions,Mercury_7251720,0,,C
+0.5b-q8,questions,Mercury_7033530,1,,A
+0.5b-q8,questions,Mercury_179218,1,,D
+0.5b-q8,questions,Mercury_7094675,1,,A
+0.5b-q8,questions,Mercury_7206010,1,,B
+0.5b-q8,questions,Mercury_SC_402270,1,,D
+0.5b-q8,questions,Mercury_415684,0,,A
+0.5b-q8,questions,VASoL_2009_5_22,1,,D
+0.5b-q8,questions,MCAS_2004_5_14,1,,A
+0.5b-q8,questions,VASoL_2008_5_5,1,,C
+0.5b-q8,questions,MCAS_2004_9_4,0,,D
+0.5b-q8,questions,Mercury_SC_400306,1,,B
+0.5b-q8,questions,CSZ_2004_5_CSZ10100,1,,D
+0.5b-q8,questions,Mercury_7037380,1,,B
+0.5b-q8,questions,MCAS_8_2015_17,1,,C
+0.5b-q8,questions,AIMS_2009_8_26,1,,D
+0.5b-q8,questions,VASoL_2007_3_15,0,,D
+0.5b-q8,questions,VASoL_2009_5_3,1,,A
+0.5b-q8,questions,NYSEDREGENTS_2010_4_7,1,,A
+0.5b-q8,questions,ACTAAP_2009_5_1,0,,D
+0.5b-q8,questions,Mercury_7211505,0,,C
+0.5b-q8,questions,Mercury_SC_407507,1,,B
+0.5b-q8,questions,NYSEDREGENTS_2013_8_41,1,,D
+0.5b-q8,questions,Mercury_SC_408425,1,,B
+0.5b-q8,questions,Mercury_SC_400298,1,,A
+0.5b-q8,questions,MCAS_2011_5_15,0,,D
+0.5b-q8,questions,Mercury_SC_405200,0,,B
+0.5b-q8,questions,Mercury_7198993,1,,C
+0.5b-q8,questions,NYSEDREGENTS_2008_4_7,1,,D
+0.5b-q8,questions,Mercury_7216668,1,,C
+0.5b-q8,questions,NCEOGA_2013_8_36,1,,D
+0.5b-q8,questions,Mercury_SC_401838,1,,C
+0.5b-q8,questions,OHAT_2008_8_15,1,,B
+0.5b-q8,questions,Mercury_7248150,1,,A
+0.5b-q8,questions,NYSEDREGENTS_2010_8_30,0,,A
+0.5b-q8,questions,CSZ20334,1,,A
+0.5b-q8,questions,Mercury_400574,1,,D
+0.5b-q8,questions,Mercury_SC_415352,0,,D
+0.5b-q8,questions,Mercury_417569,0,,C
+0.5b-q8,questions,TIMSS_2007_8_pg130,0,,A
+0.5b-q8,questions,Mercury_7205363,0,,D
+0.5b-q8,questions,MEAP_2004_8_1,1,,B
+0.5b-q8,questions,Mercury_183925,1,,D
+0.5b-q8,questions,Mercury_SC_400987,1,,B
+0.5b-q8,questions,Mercury_7114923,0,,A
+0.5b-q8,questions,Mercury_SC_415071,1,,B
+0.5b-q8,questions,MCAS_1999_8_33,1,,B
+0.5b-q8,questions,NYSEDREGENTS_2012_4_7,0,,B
+0.5b-q8,questions,CSZ20228,1,,C
+0.5b-q8,questions,Mercury_7239138,1,,A
+0.5b-q8,questions,Mercury_7120820,1,,C
+0.5b-q8,questions,MCAS_2006_9_38,1,,B
+0.5b-q8,questions,Mercury_SC_405199,1,,B
+0.5b-q8,questions,NYSEDREGENTS_2008_8_2,0,,D
+0.5b-q8,questions,MSA_2012_8_36,1,,C
+0.5b-q8,questions,MCAS_2000_8_23,0,,B
+0.5b-q8,questions,MCAS_2000_4_32,1,,C
+0.5b-q8,questions,Mercury_SC_401307,1,,C
+0.5b-q8,questions,Mercury_SC_410877,1,,D
+0.5b-q8,questions,Mercury_7212940,1,,B
+0.5b-q8,questions,MCAS_2004_8_20,0,,D
+0.5b-q8,questions,Mercury_7145950,0,,C
+0.5b-q8,questions,Mercury_406785,0,,D
+0.5b-q8,questions,Mercury_7222408,1,,B
+0.5b-q8,questions,Mercury_7206605,1,,B
+0.5b-q8,questions,Mercury_404107,1,,B
+0.5b-q8,questions,NYSEDREGENTS_2008_4_6,0,,C
+0.5b-q8,questions,Mercury_7034773,1,,C
+0.5b-q8,questions,Mercury_7016415,1,,C
+0.5b-q8,questions,Mercury_SC_401143,1,,C
+0.5b-q8,questions,Mercury_SC_401288,1,,A
+0.5b-q8,questions,Mercury_7148155,1,,B
+0.5b-q8,questions,Mercury_7071610,1,,D
+0.5b-q8,questions,Mercury_7108063,1,,B
+0.5b-q8,questions,MCAS_1999_4_25,1,,B
+0.5b-q8,questions,Mercury_7128660,1,,C
+0.5b-q8,questions,MCAS_2000_8_9,1,,B
+0.5b-q8,questions,Mercury_7282135,1,,C
+0.5b-q8,questions,Mercury_7056648,1,,B
+0.5b-q8,questions,Mercury_7161298,1,,B
+0.5b-q8,questions,NYSEDREGENTS_2010_8_34,0,,B
+0.5b-q8,questions,Mercury_7238928,1,,D
+0.5b-q8,questions,Mercury_7017185,1,,A
+0.5b-q8,questions,Mercury_7122973,1,,B
+0.5b-q8,questions,Mercury_SC_405935,1,,B
+0.5b-q8,questions,NYSEDREGENTS_2013_8_22,1,,A
+0.5b-q8,questions,Mercury_401215,1,,C
+0.5b-q8,questions,MCAS_2005_5_12,0,,D
+0.5b-q8,questions,Mercury_7043085,1,,B
+0.5b-q8,questions,Mercury_7230423,1,,A
+0.5b-q8,questions,Mercury_7283693,0,,D
+0.5b-q8,questions,Mercury_7015890,1,,B
+0.5b-q8,questions,Mercury_SC_416096,1,,A
+0.5b-q8,questions,Mercury_184380,1,,A
+0.5b-q8,questions,Mercury_7247853,1,,A
+0.5b-q8,questions,Mercury_7205748,1,,D
+0.5b-q8,questions,Mercury_SC_400529,0,,B
+0.5b-q8,questions,NYSEDREGENTS_2008_8_4,1,,C
+0.5b-q8,questions,Mercury_SC_400848,1,,D
+0.5b-q8,questions,NYSEDREGENTS_2012_4_8,0,,D
+0.5b-q8,questions,NYSEDREGENTS_2013_4_4,1,,A
+0.5b-q8,questions,VASoL_2009_3_28,1,,B
+0.5b-q8,questions,MCAS_2004_8_25,1,,A
+0.5b-q8,questions,Mercury_400363,1,,A
+0.5b-q8,questions,Mercury_SC_400173,0,,C
+0.5b-q8,questions,Mercury_7191520,0,,C
+0.5b-q8,questions,NYSEDREGENTS_2015_8_8,1,,D
+0.5b-q8,questions,MEAP_2005_5_16,1,,C
+0.5b-q8,questions,Mercury_179200,1,,A
+0.5b-q8,questions,Mercury_SC_402079,1,,D
+0.5b-q8,questions,Mercury_7106785,1,,C
+0.5b-q8,questions,TIMSS_2011_4_pg42,0,,A
+0.5b-q8,questions,Mercury_7128870,1,,A
+0.5b-q8,questions,Mercury_7222863,1,,D
+0.5b-q8,questions,MCAS_2010_8_12019,0,,A
+0.5b-q8,questions,Mercury_7041528,1,,B
+0.5b-q8,questions,Mercury_7199045,1,,A
+0.5b-q8,questions,CSZ_2008_8_29,0,,B
+0.5b-q8,questions,Mercury_SC_400663,1,,A
+0.5b-q8,questions,Mercury_SC_407692,1,,B
+0.5b-q8,questions,Mercury_7009573,0,,A
+0.5b-q8,questions,TIMSS_2003_4_pg20,0,,D
+0.5b-q8,questions,ACTAAP_2012_7_14,1,,A
+0.5b-q8,questions,Mercury_7041300,1,,D
+0.5b-q8,questions,TIMSS_2007_8_pg33,1,,B
+0.5b-q8,questions,Mercury_7009608,1,,C
+0.5b-q8,questions,Mercury_SC_407608,1,,C
+0.5b-q8,questions,Mercury_SC_414155,1,,D
+0.5b-q8,questions,Mercury_SC_402124,1,,A
+0.5b-q8,questions,Mercury_400099,1,,C
+0.5b-q8,questions,NYSEDREGENTS_2013_4_24,0,,B
+0.5b-q8,questions,Mercury_7210158,1,,B
+0.5b-q8,questions,Mercury_SC_402241,1,,D
+0.5b-q8,questions,Mercury_LBS10795,0,,A
+0.5b-q8,questions,Mercury_SC_408857,1,,B
+0.5b-q8,questions,OHAT_2009_5_42,0,,C
+0.5b-q8,questions,Mercury_7093013,0,,C
+0.5b-q8,questions,TIMSS_2011_8_pg74,1,,B
+0.5b-q8,questions,Mercury_SC_402261,1,,C
+0.5b-q8,questions,Mercury_SC_LBS10688,1,,C
+0.5b-q8,questions,Mercury_400837,1,,A
+0.5b-q8,questions,NYSEDREGENTS_2010_4_25,1,,C
+0.5b-q8,questions,Mercury_7206063,0,,B
+0.5b-q8,questions,Mercury_7267908,1,,A
+0.5b-q8,questions,Mercury_7092365,1,,B
+0.5b-q8,questions,Mercury_7217980,1,,D
+0.5b-q8,questions,VASoL_2007_5_30,1,,D
+0.5b-q8,questions,Mercury_SC_400851,0,,B
+0.5b-q8,questions,VASoL_2008_5_14,1,,B
+0.5b-q8,questions,Mercury_7217333,1,,C
+0.5b-q8,questions,MCAS_2004_8_5,1,,B
+0.5b-q8,questions,VASoL_2009_3_21,1,,C
+0.5b-q8,questions,Mercury_SC_410619,1,,C
+0.5b-q8,questions,NYSEDREGENTS_2012_4_20,1,,D
+0.5b-q8,questions,NYSEDREGENTS_2008_8_16,1,,B
+0.5b-q8,questions,Mercury_7234115,0,,B
+0.5b-q8,questions,Mercury_7188213,0,,A
+0.5b-q8,questions,TIMSS_2003_8_pg44,1,,D
+0.5b-q8,questions,Mercury_SC_402077,1,,C
+0.5b-q8,questions,NYSEDREGENTS_2010_8_7,1,,C
+0.5b-q8,questions,NYSEDREGENTS_2015_8_33,1,,D
+0.5b-q8,questions,Mercury_401762,1,,D
+0.5b-q8,questions,Mercury_7228305,0,,B
+0.5b-q8,questions,Mercury_405771,1,,C
+0.5b-q8,questions,Mercury_7092208,1,,A
+0.5b-q8,questions,Mercury_7217683,1,,D
+0.5b-q8,questions,Mercury_7086765,1,,B
+0.5b-q8,questions,TIMSS_1995_8_K15,1,,D
+0.5b-q8,questions,Mercury_410598,1,,B
+0.5b-q8,questions,LEAP__8_10368,0,,D
+0.5b-q8,questions,Mercury_406923,1,,C
+0.5b-q8,questions,Mercury_SC_400186,1,,D
+0.5b-q8,questions,AKDE&ED_2008_4_33,0,,A
+0.5b-q8,questions,Mercury_7171535,1,,D
+0.5b-q8,questions,MCAS_2004_5_8,1,,C
+0.5b-q8,questions,ACTAAP_2014_5_4,1,,C
+0.5b-q8,questions,TIMSS_1995_8_L5,1,,B
+0.5b-q8,questions,ACTAAP_2010_5_5,1,,C
+0.5b-q8,questions,Mercury_7179865,1,,B
+0.5b-q8,questions,Mercury_416468,0,,A
+0.5b-q8,questions,MCAS_2012_8_23650,1,,B
+0.5b-q8,questions,Mercury_7100748,1,,D
+0.5b-q8,questions,TIMSS_2007_4_pg64,1,,A
+0.5b-q8,questions,LEAP__5_10319,0,,A
+0.5b-q8,questions,Mercury_7247048,1,,B
+0.5b-q8,questions,MDSA_2009_8_37,1,,C
+0.5b-q8,questions,MSA_2015_5_34,1,,D
+0.5b-q8,questions,Mercury_7110215,1,,D
+0.5b-q8,questions,Mercury_SC_410624,1,,A
+0.5b-q8,questions,Mercury_SC_416110,1,,D
+0.5b-q8,questions,Mercury_7201040,1,,D
+0.5b-q8,questions,Mercury_7008155,1,,B
+0.5b-q8,questions,NYSEDREGENTS_2010_4_2,1,,B
+0.5b-q8,questions,Mercury_SC_401642,0,,B
+0.5b-q8,questions,ACTAAP_2013_7_10,1,,C
+0.5b-q8,questions,MEA_2013_5_7,1,,A
+0.5b-q8,questions,MDSA_2011_8_13,1,,D
+0.5b-q8,questions,Mercury_7217875,1,,C
+0.5b-q8,questions,Mercury_401240,1,,C
+0.5b-q8,questions,Mercury_7026810,1,,C
+0.5b-q8,questions,Mercury_SC_407441,0,,B
+0.5b-q8,questions,MEA_2016_8_2,1,,B
+0.5b-q8,questions,Mercury_7056910,1,,B
+0.5b-q8,questions,Mercury_7090755,1,,A
+0.5b-q8,questions,Mercury_LBS10778,1,,A
+0.5b-q8,questions,Mercury_SC_401817,0,,A
+0.5b-q8,questions,Mercury_7071663,1,,B
+0.5b-q8,questions,MDSA_2009_8_36,1,,B
+0.5b-q8,questions,Mercury_405895,0,,D
+0.5b-q8,questions,Mercury_7270130,0,,C
+0.5b-q8,questions,Mercury_7200148,0,,B
+0.5b-q8,questions,ACTAAP_2010_7_10,0,,A
+0.5b-q8,questions,Mercury_SC_408439,1,,A
+0.5b-q8,questions,Mercury_7037678,1,,D
+0.5b-q8,questions,Mercury_SC_409038,0,,D
+0.5b-q8,questions,MCAS_2005_5_33,1,,D
+0.5b-q8,questions,Mercury_7179340,1,,D
+0.5b-q8,questions,NYSEDREGENTS_2013_8_16,0,,D
+0.5b-q8,questions,Mercury_SC_401211,1,,B
+0.5b-q8,questions,Mercury_7233345,0,,C
+0.5b-q8,questions,MCAS_2000_4_11,1,,A
+0.5b-q8,questions,Mercury_7008383,1,,C
+0.5b-q8,questions,Mercury_7024745,1,,D
+0.5b-q8,questions,Mercury_7024938,1,,D
+0.5b-q8,questions,Mercury_SC_400871,1,,D
+0.5b-q8,questions,AKDE&ED_2008_8_51,1,,A
+0.5b-q8,questions,AKDE&ED_2008_8_50,1,,B
+0.5b-q8,questions,Mercury_7235848,1,,D
+0.5b-q8,questions,Mercury_7283885,0,,C
+0.5b-q8,questions,MSA_2012_8_29,1,,A
+0.5b-q8,questions,Mercury_7216983,0,,D
+0.5b-q8,questions,MDSA_2011_8_39,1,,A
+0.5b-q8,questions,Mercury_7008593,1,,A
+0.5b-q8,questions,Mercury_7057243,0,,B
+0.5b-q8,questions,Mercury_7160528,0,,B
+0.5b-q8,questions,MCAS_2003_8_10,1,,B
+0.5b-q8,questions,Mercury_7043978,1,,B
+0.5b-q8,questions,Mercury_7239733,1,,D
+0.5b-q8,questions,Mercury_7172813,1,,C
+0.5b-q8,questions,Mercury_415267,0,,C
+0.5b-q8,questions,NYSEDREGENTS_2013_8_7,1,,B
+0.5b-q8,questions,Mercury_412695,1,,A
+0.5b-q8,questions,Mercury_180863,0,,B
+0.5b-q8,questions,Mercury_7032848,0,,D
+0.5b-q8,questions,Mercury_SC_401774,1,,B
+0.5b-q8,questions,NYSEDREGENTS_2012_8_14,1,,A
+0.5b-q8,questions,Mercury_7214428,0,,C
+0.5b-q8,questions,Mercury_SC_410835,0,,D
+0.5b-q8,questions,MCAS_2004_5_25,1,,C
+0.5b-q8,questions,Mercury_7007770,1,,D
+0.5b-q8,questions,Mercury_7014385,1,,C
+0.5b-q8,questions,NYSEDREGENTS_2015_8_6,1,,A
+0.5b-q8,questions,Mercury_SC_400115,1,,C
+0.5b-q8,questions,MCAS_1999_8_32,0,,B
+0.5b-q8,questions,Mercury_7008698,0,,B
+0.5b-q8,questions,Mercury_190190,0,,C
+0.5b-q8,questions,VASoL_2009_3_7,1,,A
+0.5b-q8,questions,Mercury_7092278,1,,C
+0.5b-q8,questions,LEAP__5_10309,1,,A
+0.5b-q8,questions,Mercury_7252263,1,,B
+0.5b-q8,questions,Mercury_416405,1,,C
+0.5b-q8,questions,TIMSS_2003_4_pg34,1,,B
+0.5b-q8,questions,Mercury_SC_413632,1,,B
+0.5b-q8,questions,Mercury_SC_401238,1,,D
+0.5b-q8,questions,VASoL_2008_3_33,1,,C
+0.5b-q8,questions,NYSEDREGENTS_2015_4_8,1,,D
+0.5b-q8,questions,Mercury_7041930,1,,D
+0.5b-q8,questions,ACTAAP_2008_5_15,1,,A
+0.5b-q8,questions,Mercury_7212048,1,,A
+0.5b-q8,questions,Mercury_7115098,1,,A
+0.5b-q8,questions,Mercury_417589,1,,C
+0.5b-q8,questions,Mercury_7145583,1,,B
+0.5b-q8,questions,VASoL_2007_3_18,0,,A
+0.5b-q8,questions,VASoL_2010_5_15,1,,C
+0.5b-q8,questions,NYSEDREGENTS_2015_4_14,1,,C
+0.5b-q8,questions,MCAS_2009_5_6512,0,,D
+0.5b-q8,questions,Mercury_7219118,0,,B
+0.5b-q8,questions,Mercury_SC_409574,1,,B
+0.5b-q8,questions,VASoL_2008_5_40,0,,D
+0.5b-q8,questions,Mercury_7140298,1,,B
+0.5b-q8,questions,Mercury_SC_401283,1,,B
+0.5b-q8,questions,Mercury_405948,1,,A
+0.5b-q8,questions,Mercury_7174003,0,,D
+0.5b-q8,questions,Mercury_SC_402630,1,,D
+0.5b-q8,questions,Mercury_7015680,0,,D
+0.5b-q8,questions,TAKS_2009_5_21,1,,B
+0.5b-q8,questions,Mercury_7084595,1,,D
+0.5b-q8,questions,Mercury_7179288,0,,A
+0.5b-q8,questions,Mercury_7263428,0,,D
+0.5b-q8,questions,VASoL_2011_5_25,1,,D
+0.5b-q8,questions,TAKS_2009_8_12,1,,B
+0.5b-q8,questions,TAKS_2009_8_17,1,,C
+0.5b-q8,questions,MCAS_2003_8_26,0,,D
+0.5b-q8,questions,NYSEDREGENTS_2008_8_14,1,,D
+0.5b-q8,questions,Mercury_LBS10287,1,,D
+0.5b-q8,questions,Mercury_SC_409142,0,,C
+0.5b-q8,questions,Mercury_416672,1,,B
+0.5b-q8,questions,Mercury_7170643,1,,A
+0.5b-q8,questions,Mercury_SC_401253,1,,C
+0.5b-q8,questions,Mercury_SC_402614,1,,A
