@@ -2,7 +2,7 @@
 
 **Run three copies of a model behind a router, break them on purpose, and measure what callers notice.**
 
-**[Open the interactive replay](studio/index.html)** (recorded results, runs offline in the browser). The companion **[Queue Lab](queue-lab/README.md)** asks the next question: what happens when requests arrive faster than a small language model on a CPU can answer them? ([Queue Lab replay](queue-lab/studio/index.html))
+**[Open the interactive replay](https://mpsystemslab.github.io/replica-watch/studio/index.html)** (recorded results, runs in the browser). The companion **[Queue Lab](queue-lab/README.md)** asks the next question: what happens when requests arrive faster than a small language model on a CPU can answer them? ([Queue Lab replay](https://mpsystemslab.github.io/replica-watch/queue-lab/studio/index.html)) Both pages are also in the repo under `studio/` and `queue-lab/studio/`.
 
 One copy of a service is easy to reason about: it is up or it is down. With several, new questions appear. Who gets the next request? What if one copy dies halfway through an answer? When is trying again helpful, and when does it make things worse? This lab answers them with a small router written for the purpose (Java) and with raw data for every claim.
 
